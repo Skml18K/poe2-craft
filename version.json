@@ -1,0 +1,5 @@
+{
+  "version": "MK21",
+  "url_installateur": "",
+  "notes": "Hébergement des mises à jour prêt. L'installateur .exe sera ajouté en pièce jointe d'une Release GitHub ; en attendant, aucune installation automatique n'est proposée."
+}
