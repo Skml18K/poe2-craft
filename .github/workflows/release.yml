@@ -1,0 +1,126 @@
+name: Construire et publier l'installateur
+
+# Automatisation demandée par Sebastien le 30 décembre 2026 : plus de
+# construction ni de Release manuelles. À chaque poussée de code sur main
+# (nouvelle version MKxx dans overlay.py), GitHub construit l'installateur
+# Windows (PyInstaller + Inno Setup), crée la Release MKxx avec le .exe en
+# pièce jointe, puis met à jour version.json : l'application propose alors
+# la mise à jour toute seule.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - version.json
+      - README.md
+  workflow_dispatch:
+    inputs:
+      forcer:
+        description: "Reconstruire même si la Release existe déjà"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-poe2-craft
+  cancel-in-progress: false
+
+jobs:
+  construire:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Lire la version (overlay.py)
+        id: version
+        shell: pwsh
+        run: |
+          $m = Select-String -Path overlay.py -Pattern 'VERSION\s*=\s*"(MK\d+)"' | Select-Object -First 1
+          if (-not $m) { throw "VERSION introuvable dans overlay.py" }
+          $v = $m.Matches[0].Groups[1].Value
+          "version=$v" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+          Write-Host "Version : $v"
+
+      - name: Release déjà publiée ?
+        id: existante
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = "${{ steps.version.outputs.version }}"
+          gh release view $v *> $null
+          $existe = ($LASTEXITCODE -eq 0)
+          "existe=$($existe.ToString().ToLower())" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+          if ($existe) { Write-Host "Release $v déjà là : rien à refaire (forcer via Run workflow si besoin)." }
+          exit 0
+
+      - uses: actions/setup-python@v5
+        if: steps.existante.outputs.existe != 'true' || inputs.forcer
+        with:
+          python-version: "3.13"
+
+      - name: Préparer les icônes et PyInstaller
+        if: steps.existante.outputs.existe != 'true' || inputs.forcer
+        shell: pwsh
+        run: |
+          # Les icônes voyagent en texte (icones.zip.b64) : le connecteur
+          # qui pousse le code ne transporte que du texte UTF-8.
+          python -c "import base64,zipfile,io; zipfile.ZipFile(io.BytesIO(base64.b64decode(open('icones.zip.b64').read()))).extractall('.')"
+          if (-not (Test-Path icones)) { throw "icones/ absent après décodage" }
+          python -m pip install --upgrade pyinstaller
+          python app.py --test
+
+      - name: Construire les exécutables (PyInstaller)
+        if: steps.existante.outputs.existe != 'true' || inputs.forcer
+        shell: pwsh
+        working-directory: installateur
+        run: |
+          python -m PyInstaller --noconfirm --clean PoE2-Craft.spec
+          if (-not (Test-Path "dist\PoE2-Craft\PoE2-Craft.exe")) { throw "PoE2-Craft.exe absent" }
+          if (-not (Test-Path "dist\PoE2-Craft\OverlayPoE2.exe")) { throw "OverlayPoE2.exe absent" }
+
+      - name: Construire l'installateur (Inno Setup)
+        if: steps.existante.outputs.existe != 'true' || inputs.forcer
+        shell: pwsh
+        working-directory: installateur
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) {
+            choco install innosetup --no-progress -y
+          }
+          if (-not (Test-Path $iscc)) { throw "Inno Setup introuvable sur le runner" }
+          & $iscc installateur.iss
+          if ($LASTEXITCODE -ne 0) { throw "Inno Setup a échoué ($LASTEXITCODE)" }
+          if (-not (Test-Path "sortie\PoE2-Craft-Installation.exe")) { throw "Installateur absent" }
+
+      - name: Publier la Release et brancher la mise à jour
+        if: steps.existante.outputs.existe != 'true' || inputs.forcer
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = "${{ steps.version.outputs.version }}"
+          $exe = "installateur/sortie/PoE2-Craft-Installation.exe"
+          gh release view $v *> $null
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload $v $exe --clobber
+          } else {
+            gh release create $v $exe --title $v --notes "PoE2 Craft $v — installateur Windows construit automatiquement par GitHub Actions."
+          }
+          if ($LASTEXITCODE -ne 0) { throw "Publication de la Release échouée" }
+          $infos = [ordered]@{
+            version = $v
+            url_installateur = "https://github.com/${{ github.repository }}/releases/download/$v/PoE2-Craft-Installation.exe"
+            notes = "Mise à jour $v construite et publiée automatiquement (GitHub Actions)."
+          }
+          $infos | ConvertTo-Json | Out-File -FilePath version.json -Encoding utf8
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add version.json
+          git diff --cached --quiet
+          if ($LASTEXITCODE -ne 0) {
+            git commit -m "$v : installateur publié automatiquement, mise à jour branchée"
+            git push
+          }
+          Write-Host "Release $v publiée, version.json à jour."
