@@ -1,0 +1,72 @@
+INSTALLATEUR .EXE — ÉTAT HONNÊTE (MK16, 30 décembre 2026)
+==========================================================
+
+Ce que Sebastien veut : application locale sur son PC, un vrai
+installateur .exe, double-clic, ça s'installe, raccourci, ça se
+lance sans Python à installer à la main.
+
+Ce qui est prêt dans ce dossier :
+- PoE2-Craft.spec : recette PyInstaller qui produit PoE2-Craft.exe
+  (application complète) et OverlayPoE2.exe (overlay) dans un même
+  dossier, avec données, icônes et astuces embarquées. Le code sait
+  déjà vivre en .exe : données lues dans le paquet, historique.json
+  et reglages.json écrits à côté de l'exécutable, l'application
+  lance OverlayPoE2.exe frère pour l'activation automatique.
+- installateur.iss : recette Inno Setup 6 qui produit
+  PoE2-Craft-Installation.exe (installation locale, raccourci
+  bureau et menu Démarrer, lancement à la fin).
+- construire-exe.bat : un double-clic sur un PC Windows avec
+  Python 3 fait tout : installe PyInstaller, construit les deux
+  .exe, puis l'installateur si Inno Setup 6 est présent.
+
+Ce qui n'a PAS pu être fait depuis la machine de développement :
+produire et vérifier le .exe Windows final. Cette machine est sous
+Linux, sans Wine ni compilateur Windows ; PyInstaller ne produit
+que des exécutables pour le système où il roule. Promettre un .exe
+Windows non produit et non vérifié serait malhonnête.
+
+Ce qu'il reste à faire, une seule fois :
+1. Sur un PC Windows avec Python 3 : dézipper, ouvrir le dossier
+   installateur, double-cliquer construire-exe.bat.
+2. Installer Inno Setup 6 (jrsoftware.org, gratuit) et relancer le
+   .bat pour obtenir sortie\PoE2-Craft-Installation.exe.
+3. Tester l'installation sur le PC de Sebastien : raccourci,
+   lancement sans Python, activation automatique de l'overlay.
+4. Signature : l'installateur n'est pas signé, Windows SmartScreen
+   affichera un avertissement au premier lancement. Une signature
+   demande un certificat payant ; à décider avant mise en ligne,
+   avec la politique fans GGG pour les icônes.
+
+En attendant, le zip MK16 se lance comme avant : LANCER-APP.bat
+(application complète) et LANCER.bat (overlay), Python requis.
+
+MK15, après le premier échec chez Sebastien (dist vide, erreur
+perdue avec la fenêtre) : chemins de données absolus dans le spec
+(cause probable : cherchées dans installateur\ au lieu du dossier
+parent), AppId Inno valide, ISCC cherché dans Program Files, et
+construire-exe.bat écrit tout dans construction.log à côté, en plus
+de l'écran, avec SUCCES ou ECHEC clair à la fin. Si ça échoue
+encore, construction.log contient l'erreur exacte.
+
+MK16, après le MK15 chez Sebastien : construction des exécutables
+réussie (« Build complete »), mais « Inno Setup introuvable »
+alors qu'Inno Setup est installé. construire-exe.bat cherche
+maintenant ISCC.exe dans le PATH, Program Files, Program Files
+(x86), AppData Local Programs et le registre Windows (clés
+Uninstall « Inno Setup 6_is1 » HKCU, HKLM, WOW6432Node ;
+InstallLocation, UninstallString, DisplayIcon). Chaque
+emplacement cherché, trouvé ou absent est écrit dans
+construction.log. Si toujours introuvable, le message final dit
+où chercher ISCC.exe manuellement (menu Démarrer, Ouvrir
+l'emplacement du fichier, dossiers Program Files et AppData).
+
+MK17, cause enfin trouvée chez Sebastien : Inno Setup Compiler
+7.1.1 installé, pas la 6. construire-exe.bat cherche Inno Setup 7
+puis 6 (Program Files, x86, 64 bits, AppData Local Programs,
+AppData Local, AppData Roaming Programs, registre « Inno Setup
+7_is1 » et « Inno Setup 6_is1 » HKCU/HKLM/WOW6432Node), journalise
+chaque emplacement, et si rien n'est trouvé, journalise les clés
+Uninstall contenant « Inno Setup ». installateur.iss : directives
+standard compatibles 6 et 7, aucune dépréciée repérée, version
+MK17 ; compilation réelle avec Inno 7.1.1 à confirmer chez lui.
+Zip MK22, prochain MK23.

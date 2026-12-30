@@ -1,0 +1,11 @@
+Item Class: Boots
+Rarity: Rare
+Storm Striders
+Sekhema Sandals
+--------
+Item Level: 82
+--------
+35% increased Movement Speed
++78 to maximum Life
++38% to Fire Resistance
++31% to Lightning Resistance

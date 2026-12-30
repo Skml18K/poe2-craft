@@ -1,0 +1,15 @@
+Item Class: Two Hand Swords
+Rarity: Rare
+Doom Song
+Hungering Longsword
+--------
+Physical Damage: 158-265
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.45
+--------
+Item Level: 82
+--------
+112% increased Physical Damage
+Adds 18 to 34 Physical Damage
++27 to Strength
+18% increased Attack Speed

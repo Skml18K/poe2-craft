@@ -1,0 +1,13 @@
+Item Class: Amulets
+Rarity: Rare
+Doom Locket
+Stellar Amulet
+--------
+Item Level: 79
+--------
++18 to maximum Mana
+32% increased Mana Regeneration Rate
++12% to Fire Resistance
+15% increased Rarity of Items found
++9 to Intelligence
+Light Radius is increased by 15%

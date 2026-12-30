@@ -1,0 +1,2560 @@
+{
+ "builds": [
+  {
+   "ascendance": "Knight -> Master at Arms",
+   "auteur": "FGKorbyn21 (snapshots niveau 28 à 73) / Ronarray (version endgame physique)",
+   "classe": "Duelist",
+   "id": "cyclone-duelist-fgkorbyn21",
+   "nom": "Cyclone Duelist (Master at Arms)",
+   "pieces": [
+    {
+     "base": "Two Hand Sword, item level 82 visé pour le craft endgame",
+     "etapes": [
+      {
+       "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si le 1er mod est un mod cible",
+       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+      },
+      {
+       "action": "Orb of Augmentation pour le 2e mod Magic",
+       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
+      },
+      {
+       "action": "Essence (Greater) pour passer Rare avec un mod garanti, ou Regal Orb si les 2 mods Magic sont déjà bons",
+       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
+      },
+      {
+       "action": "Exalted Orbs pour remplir, avec Omen of Sinistral/Dextral Exaltation pour forcer prefix ou suffix",
+       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
+      },
+      {
+       "action": "Chaos Orb (+ Omen of Whittling / Erasure) seulement s'il reste un seul mauvais mod et que les bons sont déjà là",
+       "pourquoi": "ça remplace un mod au hasard ; on ne l'utilise que quand presque tout est bon, sinon on risque de perdre un bon mod."
+      },
+      {
+       "action": "Perfect Essence of Battle en finition si un prefix peut être sacrifié (+niveaux Attack Skills)",
+       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
+      }
+     ],
+     "id": "epee-2m",
+     "mods_a_eviter": [
+      "% increased Spell Damage",
+      "Adds \\d+ to \\d+ Fire Damage to Spells",
+      "increased Mana Regeneration"
+     ],
+     "mods_cibles": [
+      {
+       "id": "phys_pct",
+       "libelle": "% increased Physical Damage",
+       "min": 80,
+       "motifs": [
+        "% increased Physical Damage"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "flat_phys",
+       "libelle": "Adds # to # Physical Damage",
+       "motifs": [
+        "Adds \\d+ to \\d+ Physical Damage"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "attack_speed",
+       "libelle": "% increased Attack Speed",
+       "min": 15,
+       "motifs": [
+        "% increased Attack Speed"
+       ],
+       "obligatoire": true,
+       "type": "suffix"
+      },
+      {
+       "id": "crit_chance",
+       "libelle": "% increased Critical Hit Chance",
+       "motifs": [
+        "% increased Critical Hit Chance"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      },
+      {
+       "id": "levels_attack",
+       "libelle": "+# to Level of all Attack Skills",
+       "motifs": [
+        "to Level of all Attack Skills"
+       ],
+       "note": "Perfect Essence of Battle sur arme melee 2 mains (source games.gg)",
+       "obligatoire": false,
+       "type": "prefix"
+      }
+     ],
+     "priorite": 1,
+     "slot": "Weapon (set 1)"
+    },
+    {
+     "base": "Armour Boots, ilvl élevé",
+     "etapes": [
+      {
+       "action": "Transmutation -> garder seulement si Movement Speed ou Life",
+       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+      },
+      {
+       "action": "Augmentation -> Regal/Essence",
+       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
+      },
+      {
+       "action": "Exalted avec omens pour viser suffixes de résistance",
+       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
+      },
+      {
+       "action": "Chaos seulement si 3+ bons mods et 1 mauvais",
+       "pourquoi": "ça remplace un mod au hasard ; on ne l'utilise que quand presque tout est bon, sinon on risque de perdre un bon mod."
+      }
+     ],
+     "id": "bottes",
+     "mods_a_eviter": [
+      "increased Mana Regeneration",
+      "increased Energy Shield"
+     ],
+     "mods_cibles": [
+      {
+       "id": "move_speed",
+       "libelle": "% increased Movement Speed",
+       "min": 25,
+       "motifs": [
+        "% increased Movement Speed"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "life",
+       "libelle": "+# to maximum Life",
+       "min": 60,
+       "motifs": [
+        "to maximum Life"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "resist",
+       "libelle": "Résistances (Fire/Cold/Lightning)",
+       "motifs": [
+        "% to (Fire|Cold|Lightning) Resistance"
+       ],
+       "obligatoire": true,
+       "type": "suffix"
+      },
+      {
+       "id": "armour",
+       "libelle": "Armour",
+       "motifs": [
+        "% increased Armour",
+        "\\+\\d+ to Armour"
+       ],
+       "obligatoire": false,
+       "type": "prefix"
+      }
+     ],
+     "priorite": 2,
+     "slot": "Boots"
+    },
+    {
+     "base": "Iron Ring (dégâts physiques plats implicites, recommandé par le guide)",
+     "etapes": [
+      {
+       "action": "Transmutation/Augmentation : garder seulement si flat physical ou life",
+       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+      },
+      {
+       "action": "Essence/Regal puis Exalted ciblés par omens",
+       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
+      },
+      {
+       "action": "Abandonner tôt : un anneau sans flat physical après le Regal ne vaut pas des Exalted",
+       "pourquoi": "ça transforme l'item Magic en rare et ajoute un mod ; on ne le fait que si les mods déjà là sont bons."
+      }
+     ],
+     "id": "anneau",
+     "mods_a_eviter": [
+      "increased Mana Regeneration",
+      "Spell Damage"
+     ],
+     "mods_cibles": [
+      {
+       "id": "flat_phys_atk",
+       "libelle": "Adds # to # Physical Damage to Attacks",
+       "motifs": [
+        "Physical Damage to Attacks"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "life",
+       "libelle": "+# to maximum Life",
+       "motifs": [
+        "to maximum Life"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "resist",
+       "libelle": "Résistances",
+       "motifs": [
+        "% to (Fire|Cold|Lightning|Chaos) Resistance"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      },
+      {
+       "id": "attributes",
+       "libelle": "Force/Dextérité",
+       "motifs": [
+        "to (Strength|Dexterity)"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      }
+     ],
+     "priorite": 3,
+     "slot": "Ring"
+    },
+    {
+     "base": "Armour Gloves",
+     "etapes": [
+      {
+       "action": "Même recette : Transmutation -> Augmentation -> Essence/Regal -> Exalted + omens",
+       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+      }
+     ],
+     "id": "gants",
+     "mods_a_eviter": [
+      "Spell Damage",
+      "Mana Regeneration"
+     ],
+     "mods_cibles": [
+      {
+       "id": "flat_dmg_atk",
+       "libelle": "Flat damage to Attacks",
+       "motifs": [
+        "Damage to Attacks"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "attack_speed",
+       "libelle": "% increased Attack Speed",
+       "motifs": [
+        "% increased Attack Speed"
+       ],
+       "obligatoire": true,
+       "type": "suffix"
+      },
+      {
+       "id": "life",
+       "libelle": "+# to maximum Life",
+       "motifs": [
+        "to maximum Life"
+       ],
+       "obligatoire": false,
+       "type": "prefix"
+      },
+      {
+       "id": "resist",
+       "libelle": "Résistances",
+       "motifs": [
+        "% to (Fire|Cold|Lightning) Resistance"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      }
+     ],
+     "priorite": 4,
+     "slot": "Gloves"
+    },
+    {
+     "id": "casque",
+     "slot": "Helmet",
+     "priorite": 5,
+     "base": "Helmet Armour/Evasion (Str/Dex), ilvl élevé. Note endgame : plusieurs guides visent l'unique Blood Price (Blood Magic) vers le niveau 70 — le craft rare sert avant / en alternative.",
+     "etapes": [
+      {
+       "action": "Transmutation -> garder seulement si Life ou une résistance",
+       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+      },
+      {
+       "action": "Augmentation -> Essence of the Body (Greater : +120-139 Life sur helmet) ou Regal si les 2 mods Magic sont bons",
+       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
+      },
+      {
+       "action": "Exalted avec Omen of Dextral Exaltation pour forcer des suffixes de résistance",
+       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
+      },
+      {
+       "action": "Chaos + Omen of Whittling seulement si 3+ bons mods et 1 mauvais",
+       "pourquoi": "ça remplace un mod au hasard ; on ne l'utilise que quand presque tout est bon, sinon on risque de perdre un bon mod."
+      },
+      {
+       "action": "Finition : socket (Artificer's Orb) + Body Rune / Iron Rune, qualité",
+       "pourquoi": "qualité, socket et rune sont des bonus sûrs, sans hasard, une fois les mods réglés."
+      }
+     ],
+     "mods_cibles": [
+      {
+       "id": "life",
+       "libelle": "+# to maximum Life",
+       "min": 80,
+       "motifs": [
+        "to maximum Life"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "resist",
+       "libelle": "Résistances (Fire/Cold/Lightning)",
+       "motifs": [
+        "% to (Fire|Cold|Lightning) Resistance"
+       ],
+       "obligatoire": true,
+       "type": "suffix"
+      },
+      {
+       "id": "defences",
+       "libelle": "% increased Armour and Evasion",
+       "motifs": [
+        "% increased Armour",
+        "% increased Evasion"
+       ],
+       "obligatoire": false,
+       "type": "prefix"
+      },
+      {
+       "id": "strength",
+       "libelle": "+# to Strength",
+       "motifs": [
+        "to Strength"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      }
+     ],
+     "mods_a_eviter": [
+      "increased Energy Shield",
+      "increased Mana Regeneration",
+      "Spell Damage"
+     ]
+    },
+    {
+     "id": "armure",
+     "slot": "Body Armour",
+     "priorite": 6,
+     "base": "Body armour Armour/Evasion (Str/Dex, ex. Gladiator Armour), ilvl élevé. Iron Reflexes convertit l'Evasion en Armour. Cible endgame des guides : ~40 Spirit + Life.",
+     "etapes": [
+      {
+       "action": "Transmutation -> garder seulement si Life, Spirit ou % défenses",
+       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+      },
+      {
+       "action": "Augmentation -> Essence of the Body (Greater : +120-139 Life) pour passer Rare, ou Regal",
+       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
+      },
+      {
+       "action": "Perfect Essence of the Body en finition possible : (8-10)% increased maximum Life sur body armour (remplace un mod aléatoire : protéger les bons avec Omen of Sinistral/Dextral Crystallisation)",
+       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
+      },
+      {
+       "action": "Exalted + omens pour les suffixes de résistance",
+       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
+      },
+      {
+       "action": "Finition : 2 sockets possibles (Artificer's Orb) + Body Rune (+Life), qualité",
+       "pourquoi": "qualité, socket et rune sont des bonus sûrs, sans hasard, une fois les mods réglés."
+      }
+     ],
+     "mods_cibles": [
+      {
+       "id": "life",
+       "libelle": "+# to maximum Life",
+       "min": 80,
+       "motifs": [
+        "to maximum Life"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "spirit",
+       "libelle": "+# to Spirit",
+       "min": 30,
+       "motifs": [
+        "to Spirit"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "resist",
+       "libelle": "Résistances (Fire/Cold/Lightning)",
+       "motifs": [
+        "% to (Fire|Cold|Lightning) Resistance"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      },
+      {
+       "id": "defences",
+       "libelle": "% increased Armour and Evasion",
+       "motifs": [
+        "% increased Armour",
+        "% increased Evasion"
+       ],
+       "obligatoire": false,
+       "type": "prefix"
+      }
+     ],
+     "mods_a_eviter": [
+      "increased Energy Shield",
+      "increased Mana Regeneration",
+      "Spell Damage"
+     ]
+    },
+    {
+     "id": "amulette",
+     "slot": "Amulet",
+     "priorite": 7,
+     "base": "Stellar Amulet (+ attributs implicites) ou Solar Amulet selon le guide. Cible : +niveaux aux Melee Skills, Life, attributs manquants. Note : les +niveaux viennent souvent d'un craft/essence/desecration, pas d'un roll facile — budget élevé, vérifier le prix d'achat avant de crafter.",
+     "etapes": [
+      {
+       "action": "Transmutation -> garder seulement si Life, attributs ou +niveaux",
+       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+      },
+      {
+       "action": "Augmentation -> Essence of the Body (Greater : +100-119 Life sur amulet) ou Regal",
+       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
+      },
+      {
+       "action": "Exalted + Omen of Dextral Exaltation pour attributs/résistances en suffix",
+       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
+      },
+      {
+       "action": "Desecration (Collarbone au Well of Souls) pour tenter un mod desecrated, Omen of Light pour l'enlever si mauvais",
+       "pourquoi": "ça ajoute un mod spécial caché et tu choisis parmi 3 options ; si c'est mauvais, l'Omen of Light l'enlève sans toucher au reste."
+      },
+      {
+       "action": "Catalyst de qualité selon le type de mod à bonifier (vérifier le tooltip en jeu)",
+       "pourquoi": "la qualité de bijou bonifie les mods du type visé ; à mettre quand l'item est presque fini."
+      }
+     ],
+     "mods_cibles": [
+      {
+       "id": "levels_melee",
+       "libelle": "+# to Level of all Melee Skills",
+       "motifs": [
+        "to Level of all Melee Skills"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "life",
+       "libelle": "+# to maximum Life",
+       "min": 60,
+       "motifs": [
+        "to maximum Life"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "attributes",
+       "libelle": "Force/Dextérité/tous attributs",
+       "motifs": [
+        "to (Strength|Dexterity|all Attributes)"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      },
+      {
+       "id": "resist",
+       "libelle": "Résistances",
+       "motifs": [
+        "% to (Fire|Cold|Lightning|Chaos) Resistance"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      }
+     ],
+     "mods_a_eviter": [
+      "Spell Damage",
+      "increased Mana Regeneration",
+      "to Level of all Spell Skills"
+     ]
+    },
+    {
+     "id": "ceinture",
+     "slot": "Belt",
+     "priorite": 8,
+     "base": "Heavy Belt (stun threshold implicite) ou Plate Belt (armour), ilvl élevé. Note endgame : Ryslatha's Coil (unique) dans plusieurs guides — le craft rare sert avant / en alternative.",
+     "etapes": [
+      {
+       "action": "Transmutation -> garder seulement si Life ou résistance",
+       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+      },
+      {
+       "action": "Augmentation -> Essence of the Body (Greater : +120-139 Life sur belt) ou Regal",
+       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
+      },
+      {
+       "action": "Exalted + Omen of Dextral Exaltation pour les suffixes (résistances, Strength)",
+       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
+      },
+      {
+       "action": "Chaos + Omen of Whittling seulement si 3+ bons mods et 1 mauvais",
+       "pourquoi": "ça remplace un mod au hasard ; on ne l'utilise que quand presque tout est bon, sinon on risque de perdre un bon mod."
+      },
+      {
+       "action": "Perfect Essence of Insulation possible en finition : (26-30)% of Fire Damage taken Recouped as Life sur belt (remplace un mod aléatoire)",
+       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
+      }
+     ],
+     "mods_cibles": [
+      {
+       "id": "life",
+       "libelle": "+# to maximum Life",
+       "min": 90,
+       "motifs": [
+        "to maximum Life"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
+      {
+       "id": "resist",
+       "libelle": "Résistances (Fire/Cold/Lightning)",
+       "motifs": [
+        "% to (Fire|Cold|Lightning) Resistance"
+       ],
+       "obligatoire": true,
+       "type": "suffix"
+      },
+      {
+       "id": "strength",
+       "libelle": "+# to Strength",
+       "motifs": [
+        "to Strength"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      },
+      {
+       "id": "armour",
+       "libelle": "+# to Armour",
+       "motifs": [
+        "to Armour"
+       ],
+       "obligatoire": false,
+       "type": "prefix"
+      }
+     ],
+     "mods_a_eviter": [
+      "increased Mana Regeneration",
+      "increased Energy Shield",
+      "Spell Damage"
+     ]
+    }
+   ],
+   "sources": [
+    "https://poeatlasplanner.com/poe2/builds/fgkorbyn21-cyclone",
+    "https://www.vietrpg.com/en/guides/path-of-exile-2/builds/cyclone-master-at-arms-duelist-build",
+    "https://mobalytics.gg/poe-2/profile/mobauser-hl9ebl/builds/0221d211-5db5-4602-ba58-560d465b8a2d",
+    "https://raiddex.com/en/path-of-exile-2/builds/cyclone-master-at-arms?variant=2",
+    "https://worstguidesever.com/poe2-cyclone-duelist-build/",
+    "https://exilesbase.com/poe2/build/trinity-cyclone-charged-slash-master-at-arms-duelist-B9NqAaj19t"
+   ]
+  }
+ ],
+ "note": "Schéma : builds -> pièces -> mods cibles -> étapes de craft. Ajouter un build = ajouter une entrée dans builds, même structure.",
+ "patch": "1.0.0 (Conquerors of Wraeclast, 11 décembre 2026)",
+ "version": "0.3.0",
+ "note_debutant": "Chaque étape dit QUOI faire et POURQUOI, en langage simple : l'application doit être utilisable même si on n'a jamais fait de crafting dans PoE2.",
+ "cibles_revente": {
+  "note": "Cibles de craft POUR REVENTE : items qui ne servent pas au build de Sebastien mais que d'autres joueurs achètent. 28 cibles (pièce + archétype) couvrant les builds les plus joués du patch 1.0 / Conquerors of Wraeclast (ladder poe.ninja fin décembre 2026 : Master at Arms ~23 %, Acolyte of Chayula ~14 %, Infiltrator ~8-9 %, Knight, Deadeye, Gemling, Infernalist ~5-7 % chacun) plus les pièces universelles en demande. Aucun prix en Divine n'est promis : un item peut valoir cher SI les mods visés sortent, et le vrai prix se vérifie sur le site de trade officiel avant de vendre.",
+  "archetypes": [
+   {
+    "id": "minion",
+    "nom": "Minion (Infernalist / Spirit Walker)",
+    "pourquoi_populaire": "la vague « minion army » de la semaine 2 de la league : Infernalist et Spirit Walker parmi les builds les plus joués",
+    "pieces": [
+     {
+      "id": "revente-minion-sceptre",
+      "slot": "Minion Sceptre",
+      "base": "Rattling Sceptre (donne Skeletal Warriors), ilvl 82 visé",
+      "classes": [
+       "Sceptres"
+      ],
+      "bases": [
+       "Rattling Sceptre"
+      ],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "c'est LA pièce des builds minion : +niveaux de minion skills est le mod qui donne le plus de dégâts à l'armée, et le Spirit permet plus de minions en même temps ; les joueurs paient cher un bon sceptre plutôt que de le crafter eux-mêmes",
+      "mods_cibles": [
+       {
+        "id": "levels_minion",
+        "libelle": "+# to Level of all Minion Skills",
+        "motifs": [
+         "to Level of all Minion Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "spirit_pct",
+        "libelle": "#% increased Spirit",
+        "motifs": [
+         "% increased Spirit"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "allies_dmg",
+        "libelle": "Allies in your Presence deal #% increased Damage",
+        "motifs": [
+         "Allies in your Presence deal"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "minion_life",
+        "libelle": "Minions have #% increased maximum Life",
+        "motifs": [
+         "Minions have .* increased maximum Life"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal Rattling Sceptre ilvl 82 -> Orb of Transmutation ; garder seulement si +niveaux de minion skills ou % Spirit sort",
+        "pourquoi": "c'est l'orb le moins cher pour tester la base ; sans un de ces deux mods au départ, le sceptre ne vaudra pas grand-chose à la revente, on jette et on recommence pour presque rien."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-minion-casque",
+      "slot": "Minion Helmet",
+      "base": "Casque Energy Shield (ex. Kamasan Tiara), ilvl 82 visé",
+      "classes": [
+       "Helmets"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "+niveaux de minion skills roule aussi sur le casque : c'est un des trois endroits où les builds minion cherchent ce mod, donc un casque qui l'a avec de l'Energy Shield trouve preneur",
+      "mods_cibles": [
+       {
+        "id": "levels_minion",
+        "libelle": "+# to Level of all Minion Skills",
+        "motifs": [
+         "to Level of all Minion Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "es",
+        "libelle": "Energy Shield",
+        "motifs": [
+         "% increased Energy Shield",
+         "\\+\\d+ to maximum Energy Shield"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "resist",
+        "libelle": "Résistances",
+        "motifs": [
+         "% to (Fire|Cold|Lightning) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter un casque blanc au hasard : partir seulement d'un casque qui a déjà +niveaux de minion skills",
+        "pourquoi": "le mod qui fait la valeur est rare ; sans lui au départ, tu dépenserais des orbs pour un casque ordinaire que personne ne paie cher."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-minion-amulette",
+      "slot": "Minion Amulet",
+      "base": "Solar Amulet (+Spirit) ou autre amulette ilvl 75+",
+      "classes": [
+       "Amulets"
+      ],
+      "bases": [],
+      "ilvl_min": 75,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "+niveaux de minion skills + Spirit sur l'amulette : plus de dégâts pour l'armée et plus de minions en même temps, deux choses que tout joueur minion cherche",
+      "mods_cibles": [
+       {
+        "id": "levels_minion",
+        "libelle": "+# to Level of all Minion Skills",
+        "motifs": [
+         "to Level of all Minion Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "spirit",
+        "libelle": "+# to Spirit",
+        "motifs": [
+         "to Spirit"
+        ],
+        "type": "suffix",
+        "obligatoire": true
+       },
+       {
+        "id": "life",
+        "libelle": "+# to maximum Life",
+        "motifs": [
+         "to maximum Life"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Partir seulement d'une amulette qui a déjà +niveaux de minion skills ou +Spirit ; une amulette blanche recherchée se vend telle quelle",
+        "pourquoi": "les crafteurs paient pour la base ; crafter une amulette au hasard coûte cher pour un résultat incertain, mieux vaut vendre la base ou partir d'un bon mod déjà là."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chaos",
+    "nom": "Chaos (Essence Drain Lich / Acolyte of Chayula)",
+    "pourquoi_populaire": "Acolyte of Chayula chaos est le 2e build le plus joué de la league et Essence Drain Lich est le starter chaos de référence",
+    "pieces": [
+     {
+      "id": "revente-chaos-baguette",
+      "slot": "Chaos Wand",
+      "base": "Withered Wand ou autre baguette ilvl 82 visé",
+      "classes": [
+       "Wands"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "la baguette est la pièce offensive numéro 1 des builds chaos : +niveaux de chaos skills d'abord, puis dégâts chaos/spell et cast speed ; un bon roll se vend parce que tout joueur chaos la veut",
+      "mods_cibles": [
+       {
+        "id": "levels_chaos",
+        "libelle": "+# to Level of all Chaos Spell Skills",
+        "motifs": [
+         "to Level of all Chaos",
+         "to Level of all Spell Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "chaos_dmg",
+        "libelle": "#% increased Chaos/Spell Damage",
+        "motifs": [
+         "% increased Chaos Damage",
+         "% increased Spell Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "cast_speed",
+        "libelle": "#% increased Cast Speed",
+        "motifs": [
+         "% increased Cast Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si +niveaux de chaos/spell skills ou gros % dégâts sort",
+        "pourquoi": "c'est l'orb le moins cher pour tester ; sans un gros mod offensif au départ, la baguette ne se revendra pas assez cher pour justifier les orbs suivants."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod offensif si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-chaos-focus",
+      "slot": "Chaos Focus",
+      "base": "Focus Energy Shield, ilvl 82 visé",
+      "classes": [
+       "Foci"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "le focus est la deuxième pièce offensive des builds chaos : +niveaux de chaos skills, dégâts et Energy Shield, la défense principale de ces builds",
+      "mods_cibles": [
+       {
+        "id": "levels_chaos",
+        "libelle": "+# to Level of all Chaos Spell Skills",
+        "motifs": [
+         "to Level of all Chaos",
+         "to Level of all Spell Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "chaos_dmg",
+        "libelle": "#% increased Chaos/Spell Damage",
+        "motifs": [
+         "% increased Chaos Damage",
+         "% increased Spell Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "es",
+        "libelle": "Energy Shield",
+        "motifs": [
+         "% increased Energy Shield",
+         "\\+\\d+ to maximum Energy Shield"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "cast_speed",
+        "libelle": "#% increased Cast Speed",
+        "motifs": [
+         "% increased Cast Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Partir seulement d'un focus qui a déjà +niveaux de chaos/spell skills",
+        "pourquoi": "c'est ce mod qui fait la valeur à la revente ; sans lui, tu craftes un focus ordinaire."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-chaos-amulette",
+      "slot": "Chaos Amulet",
+      "base": "Amulette ilvl 75+ (à ilvl 75+, +3 niveaux de skills peut rouler)",
+      "classes": [
+       "Amulets"
+      ],
+      "bases": [],
+      "ilvl_min": 75,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "+niveaux de chaos skills sur l'amulette est une des priorités offensives des builds chaos, avec Energy Shield ; les amulettes +niveaux sont recherchées par plein de builds de sorts",
+      "mods_cibles": [
+       {
+        "id": "levels_chaos",
+        "libelle": "+# to Level of all Chaos Spell Skills",
+        "motifs": [
+         "to Level of all Chaos",
+         "to Level of all Spell Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "es",
+        "libelle": "Energy Shield",
+        "motifs": [
+         "% increased Energy Shield",
+         "\\+\\d+ to maximum Energy Shield"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "cast_speed",
+        "libelle": "#% increased Cast Speed",
+        "motifs": [
+         "% increased Cast Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Partir seulement d'une amulette qui a déjà +niveaux ; une amulette blanche recherchée (Gold/Solar/Stellar ilvl 75+) se vend telle quelle",
+        "pourquoi": "les crafteurs paient pour la base ; le hasard d'un craft d'amulette complet coûte souvent plus cher que ce que la revente rapporte."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "arc",
+    "nom": "Arc (Ice Shot Deadeye)",
+    "pourquoi_populaire": "Ice Shot Deadeye est un des starters les plus joués de la league (environ 6 % du ladder)",
+    "pieces": [
+     {
+      "id": "revente-arc-arc",
+      "slot": "Bow",
+      "base": "Arc ilvl 82 visé",
+      "classes": [
+       "Bows"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "l'arme est le plus gros levier de dégâts d'un build arc : % dégâts physiques, dégâts plats (froid/physique) et +niveaux de projectile skills ; un bon arc trouve toujours preneur",
+      "mods_cibles": [
+       {
+        "id": "phys_pct",
+        "libelle": "% increased Physical Damage",
+        "motifs": [
+         "% increased Physical Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true,
+        "min": 80
+       },
+       {
+        "id": "flat_dmg",
+        "libelle": "Adds # to # (Cold/Physical) Damage",
+        "motifs": [
+         "Adds \\d+ to \\d+ (Cold|Physical) Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "levels_proj",
+        "libelle": "+# to Level of all Projectile Skills",
+        "motifs": [
+         "to Level of all Projectile Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si % dégâts physiques ou un gros flat sort",
+        "pourquoi": "c'est l'orb le moins cher pour tester ; un arc sans gros mod de dégâts au départ ne se revendra pas cher."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod de dégâts si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-arc-carquois",
+      "slot": "Quiver",
+      "base": "Carquois ilvl 82 visé",
+      "classes": [
+       "Quivers"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "le carquois ajoute dégâts plats, % dégâts avec les bow skills, attack speed et même +niveaux de projectile skills : c'est une vraie pièce de dégâts pour les builds arc",
+      "mods_cibles": [
+       {
+        "id": "flat_dmg_atk",
+        "libelle": "Adds # to # Damage to Attacks",
+        "motifs": [
+         "Damage to Attacks"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "bow_dmg",
+        "libelle": "#% increased Damage with Bow Skills",
+        "motifs": [
+         "% increased Damage with Bow Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "levels_proj",
+        "libelle": "+# to Level of all Projectile Skills",
+        "motifs": [
+         "to Level of all Projectile Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Partir seulement d'un carquois qui a déjà un gros flat damage ou +niveaux de projectile skills",
+        "pourquoi": "ce sont ces mods qui font la valeur ; un carquois ordinaire ne vaut pas les orbs."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pieges",
+    "nom": "Pièges (Trap Infiltrator)",
+    "pourquoi_populaire": "Trap Infiltrator est le 3e build le plus joué de la league (environ 9 % du ladder)",
+    "pieces": [
+     {
+      "id": "revente-pieges-arme",
+      "slot": "Trap Tool",
+      "base": "Masterwork Trap / Mechanised Trap / Heavy Trap, ilvl 82 visé",
+      "classes": [
+       "Traps",
+       "Trap Tools"
+      ],
+      "bases": [
+       "Masterwork Trap",
+       "Mechanised Trap",
+       "Heavy Trap",
+       "Jaw Trap"
+      ],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "l'arme de piège fait presque tout le budget du build : dégâts physiques et +niveaux de trap skills décident de la force de chaque piège, donc les joueurs paient cher une bonne arme plutôt que de la crafter",
+      "mods_cibles": [
+       {
+        "id": "phys_pct",
+        "libelle": "% increased Physical Damage",
+        "motifs": [
+         "% increased Physical Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true,
+        "min": 80
+       },
+       {
+        "id": "flat_phys",
+        "libelle": "Adds # to # Physical Damage",
+        "motifs": [
+         "Adds \\d+ to \\d+ Physical Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "levels_trap",
+        "libelle": "+# to Level of all Trap Skills",
+        "motifs": [
+         "to Level of all Trap Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si % dégâts physiques ou flat physique sort",
+        "pourquoi": "c'est l'orb le moins cher pour tester ; sans gros dégâts physiques au départ, l'arme de piège ne vaudra pas cher à la revente."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod de dégâts si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-pieges-amulette",
+      "slot": "Trap Amulet",
+      "base": "Amulette ilvl 75+",
+      "classes": [
+       "Amulets"
+      ],
+      "bases": [],
+      "ilvl_min": 75,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "+niveaux de trap skills sur l'amulette est une cible endgame des builds pièges, en plus de l'arme",
+      "mods_cibles": [
+       {
+        "id": "levels_trap",
+        "libelle": "+# to Level of all Trap Skills",
+        "motifs": [
+         "to Level of all Trap Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "life",
+        "libelle": "+# to maximum Life",
+        "motifs": [
+         "to maximum Life"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "resist",
+        "libelle": "Résistances",
+        "motifs": [
+         "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Partir seulement d'une amulette qui a déjà +niveaux de trap skills ; sinon vendre la base telle quelle si elle est recherchée",
+        "pourquoi": "c'est ce mod qui fait la valeur ; crafter une amulette au hasard pour le trouver coûte trop cher par rapport à la revente."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on veut limiter le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; dépenser un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "pour la revente, un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "melee-2m",
+    "nom": "Mêlée 2 mains (Master at Arms / Knight / Titan)",
+    "pourquoi_populaire": "Master at Arms est l'ascendance la plus jouée de la league (~23 % du ladder trade fin décembre 2026, poe.ninja), Knight ~7 % et Titan ~5 % : les armes à deux mains physiques et les amulettes +niveaux melee sont parmi les pièces les plus demandées.",
+    "pieces": [
+     {
+      "id": "revente-melee-epee2m",
+      "slot": "Two Hand Sword",
+      "base": "Two Hand Sword ilvl 82 visé (ex. Vampiric Longsword)",
+      "classes": [
+       "Two Hand Swords"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "c'est l'arme du build le plus joué (Cyclone/Eviscerate Master at Arms) : % physical damage + flat physical font les dégâts, et presque tous ces joueurs achètent leur épée au lieu de la crafter",
+      "mods_cibles": [
+       {
+        "id": "phys_pct",
+        "libelle": "% increased Physical Damage",
+        "motifs": [
+         "% increased Physical Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true,
+        "min": 80
+       },
+       {
+        "id": "flat_phys",
+        "libelle": "Adds # to # Physical Damage",
+        "motifs": [
+         "Adds \\d+ to \\d+ Physical Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "levels_melee",
+        "libelle": "+# to Level of all Melee Skills",
+        "motifs": [
+         "to Level of all Melee Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si % physical damage ou flat physical sort",
+        "pourquoi": "c'est l'orb le moins cher pour tester la base ; sans dégâts physiques au départ, l'épée ne vaudra pas grand-chose à la revente, on recommence pour presque rien."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-melee-masse2m",
+      "slot": "Two Hand Mace (Titan)",
+      "base": "Masse à deux mains ilvl 82 visé",
+      "classes": [
+       "Two Hand Maces"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "les Slam Titan (Sunder/Earthshatter) veulent une grosse masse physique, souvent deux avec Giant's Blood, et +niveaux de melee skills par-dessus : la demande suit la montée du Titan dans le meta",
+      "mods_cibles": [
+       {
+        "id": "phys_pct",
+        "libelle": "% increased Physical Damage",
+        "motifs": [
+         "% increased Physical Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true,
+        "min": 80
+       },
+       {
+        "id": "flat_phys",
+        "libelle": "Adds # to # Physical Damage",
+        "motifs": [
+         "Adds \\d+ to \\d+ Physical Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "levels_melee",
+        "libelle": "+# to Level of all Melee Skills",
+        "motifs": [
+         "to Level of all Melee Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si % physical damage ou flat physical sort",
+        "pourquoi": "même logique que l'épée : on teste la base pour presque rien, et on ne dépense les gros orbs que si les dégâts physiques sont là."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-melee-amulette",
+      "slot": "Melee Amulet",
+      "base": "Amulette ilvl 75+ (Stellar/Solar/Amber visées)",
+      "classes": [
+       "Amulets"
+      ],
+      "bases": [],
+      "ilvl_min": 75,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "+niveaux de melee skills sur l'amulette est un des mods qui donnent le plus de dégâts aux builds melee les plus joués (Master at Arms, Titan, Knight) ; tout le monde le cherche, peu de gens le craftent",
+      "mods_cibles": [
+       {
+        "id": "levels_melee",
+        "libelle": "+# to Level of all Melee Skills",
+        "motifs": [
+         "to Level of all Melee Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "life",
+        "libelle": "+# to maximum Life",
+        "motifs": [
+         "to maximum Life"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "resist",
+        "libelle": "% to Fire/Cold/Lightning Resistance",
+        "motifs": [
+         "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "strength",
+        "libelle": "+# to Strength",
+        "motifs": [
+         "to Strength"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter une amulette blanche au hasard : partir seulement d'une amulette qui a déjà +niveaux de melee skills, sinon la vendre telle quelle",
+        "pourquoi": "le mod qui fait la valeur est rare ; sans lui au départ, tu dépenserais des orbs chers pour un item que les acheteurs ne regarderont pas."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "arbalete",
+    "nom": "Arbalète (Tactician / Gemling / Witchhunter)",
+    "pourquoi_populaire": "les builds crossbow (Permafrost Bolts Tactician, grenades Gemling ~6 % du ladder) restent un pilier du meta 1.0 ; l'arbalète est leur pièce de dégâts principale et les gants +niveaux de projectile skills servent aussi aux builds arc et lance.",
+    "pieces": [
+     {
+      "id": "revente-arbalete",
+      "slot": "Crossbow",
+      "base": "Arbalète ilvl 82 visé (Engraved Crossbow recherchée : charge un bolt de plus)",
+      "classes": [
+       "Crossbows"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "l'arbalète fait tous les dégâts du build : % physical, flat damage (souvent froid pour Permafrost Bolts) et +niveaux de projectile skills sont exactement ce que les guides demandent en priorité",
+      "mods_cibles": [
+       {
+        "id": "phys_pct",
+        "libelle": "% increased Physical Damage",
+        "motifs": [
+         "% increased Physical Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true,
+        "min": 80
+       },
+       {
+        "id": "flat_dmg",
+        "libelle": "Adds # to # Cold/Physical Damage",
+        "motifs": [
+         "Adds \\d+ to \\d+ (Cold|Physical) Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "levels_proj",
+        "libelle": "+# to Level of all Projectile Skills",
+        "motifs": [
+         "to Level of all Projectile Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si % physical damage ou flat damage sort",
+        "pourquoi": "on teste la base pour presque rien ; sans dégâts au départ, l'arbalète ne se vendra pas, on recommence."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-gants-projectile",
+      "slot": "Projectile Gloves",
+      "base": "Gants ilvl 82 visé (bases Evasion/ES recherchées)",
+      "classes": [
+       "Gloves"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "+niveaux de projectile skills roule sur les gants et sert aux builds arc, arbalète et lance en même temps : trois clientèles pour la même paire de gants",
+      "mods_cibles": [
+       {
+        "id": "levels_proj",
+        "libelle": "+# to Level of all Projectile Skills",
+        "motifs": [
+         "to Level of all Projectile Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "flat_dmg_atk",
+        "libelle": "Adds # to # Damage to Attacks",
+        "motifs": [
+         "Damage to Attacks"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "rarity",
+        "libelle": "% increased Rarity of Items found",
+        "motifs": [
+         "increased Rarity of Items"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter des gants blancs au hasard : partir seulement de gants qui ont déjà +niveaux de projectile skills, sinon les vendre tels quels",
+        "pourquoi": "sans le mod de niveaux au départ, ce sont des gants ordinaires ; c'est lui que les acheteurs paient."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "lance",
+    "nom": "Lance (Lightning Spear Amazon)",
+    "pourquoi_populaire": "Lightning Spear Amazon est un des builds ranged établis du meta 1.0 (A sur les listes de starters) ; sa lance veut des dégâts plats et beaucoup d'accuracy, que l'ascendance convertit en dégâts et en crit.",
+    "pieces": [
+     {
+      "id": "revente-lance",
+      "slot": "Spear",
+      "base": "Lance ilvl 82 visé",
+      "classes": [
+       "Spears"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "les guides Amazon demandent en priorité : dégâts physiques/foudre plats, accuracy (l'ascendance Penetrate la convertit en dégâts) et attack speed ; une lance avec les trois se vend à tous les joueurs Amazon",
+      "mods_cibles": [
+       {
+        "id": "flat_dmg",
+        "libelle": "Adds # to # Lightning/Physical Damage",
+        "motifs": [
+         "Adds \\d+ to \\d+ (Lightning|Physical) Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "accuracy",
+        "libelle": "+# to Accuracy Rating",
+        "motifs": [
+         "to Accuracy Rating"
+        ],
+        "type": "suffix",
+        "obligatoire": true
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "crit",
+        "libelle": "% increased Critical Hit Chance",
+        "motifs": [
+         "increased Critical Hit Chance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si flat lightning/physical ou accuracy sort",
+        "pourquoi": "on teste pour presque rien ; sans dégâts plats ni accuracy, la lance n'intéresse pas les Amazon."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dague",
+    "nom": "Dague chaos/crit (Acolyte of Chayula / Assassin)",
+    "pourquoi_populaire": "Acolyte of Chayula est la 2e ascendance la plus jouée (~14 %) et ses versions dague (chaos, Decay, Shadow Assault) sont S-tier ; Assassin joue aussi des dagues crit. Deux dagues par personnage = double demande.",
+    "pieces": [
+     {
+      "id": "revente-dague",
+      "slot": "Dagger",
+      "base": "Dague ilvl 82 visé (base crit élevée recherchée)",
+      "classes": [
+       "Daggers"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "les builds dague veulent des dégâts plats (chaos ou physiques), de l'attack speed et du crit ; comme ils portent deux dagues, chaque joueur est un acheteur en double",
+      "mods_cibles": [
+       {
+        "id": "flat_dmg",
+        "libelle": "Adds # to # Chaos/Physical Damage",
+        "motifs": [
+         "Adds \\d+ to \\d+ (Chaos|Physical) Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "attack_speed_obl",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": true
+       },
+       {
+        "id": "crit",
+        "libelle": "% increased Critical Hit Chance",
+        "motifs": [
+         "increased Critical Hit Chance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "levels_attack",
+        "libelle": "+# to Level of all Attack Skills",
+        "motifs": [
+         "to Level of all Attack Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si flat chaos/physical ou attack speed sort",
+        "pourquoi": "on teste la base pour presque rien ; une dague lente sans dégâts plats ne se vendra pas."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "quarterstaff",
+    "nom": "Quarterstaff (Monk Invoker / Martial Artist)",
+    "pourquoi_populaire": "les Monks quarterstaff (Invoker, Martial Artist) restent présents dans le meta ; leur arme veut les mêmes mods physiques que les autres armes melee, donc une clientèle régulière.",
+    "pieces": [
+     {
+      "id": "revente-quarterstaff",
+      "slot": "Quarterstaff",
+      "base": "Quarterstaff ilvl 82 visé",
+      "classes": [
+       "Quarterstaves"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "% physical damage + flat damage + attack speed : c'est la recette de dégâts des Monks melee, et les bonnes bases ilvl 82 ne courent pas les rues",
+      "mods_cibles": [
+       {
+        "id": "phys_pct",
+        "libelle": "% increased Physical Damage",
+        "motifs": [
+         "% increased Physical Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true,
+        "min": 80
+       },
+       {
+        "id": "flat_dmg",
+        "libelle": "Adds # to # Physical/Elemental Damage",
+        "motifs": [
+         "Adds \\d+ to \\d+ (Physical|Fire|Cold|Lightning) Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "levels_melee",
+        "libelle": "+# to Level of all Melee Skills",
+        "motifs": [
+         "to Level of all Melee Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si % physical damage ou flat damage sort",
+        "pourquoi": "on teste pour presque rien avant de dépenser ; sans dégâts au départ, on recommence."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "caster",
+    "nom": "Caster sorts (Stormweaver / Lich / Blood Mage)",
+    "pourquoi_populaire": "les casters Energy Shield (Spark/Comet Stormweaver, Lich, Blood Mage) achètent trois pièces chères : bâton +niveaux de spell skills, armure ES + Spirit, amulette +niveaux de spell skills. Ce sont des crafts documentés et très demandés.",
+    "pieces": [
+     {
+      "id": "revente-caster-baton",
+      "slot": "Caster Staff",
+      "base": "Bâton ilvl 82 visé",
+      "classes": [
+       "Staves"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "+niveaux de spell skills est LE mod des casters (les crafts visent +4 et plus), avec % spell damage et cast speed ; un bon bâton se vend à tous les builds de sorts",
+      "mods_cibles": [
+       {
+        "id": "levels_spell",
+        "libelle": "+# to Level of all Spell Skills",
+        "motifs": [
+         "to Level of all (\\w+ )?Spell Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "spell_dmg",
+        "libelle": "% increased/more Spell Damage",
+        "motifs": [
+         "% (increased|more) Spell Damage"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "cast_speed",
+        "libelle": "% increased Cast Speed",
+        "motifs": [
+         "% increased Cast Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "crit_spell",
+        "libelle": "% increased Critical Hit Chance for Spells",
+        "motifs": [
+         "Critical Hit Chance for Spells"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Partir d'un bâton qui a déjà +niveaux de spell skills (blanc ou magique) ; sans ce mod, ne pas investir",
+        "pourquoi": "c'est le mod qui fait presque toute la valeur du bâton ; le reste ne fait que bonifier un bâton déjà intéressant."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-caster-armure",
+      "slot": "Body Armour ES + Spirit",
+      "base": "Armure Energy Shield ilvl 82 visé (Vile Robe recherchée)",
+      "classes": [
+       "Body Armours"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "les casters ES veulent une grosse armure Energy Shield avec +Spirit (pour leurs auras/heralds) : c'est un craft classique et la demande est constante",
+      "mods_cibles": [
+       {
+        "id": "spirit",
+        "libelle": "+# to Spirit",
+        "motifs": [
+         "to Spirit",
+         "% increased Spirit"
+        ],
+        "type": "suffix",
+        "obligatoire": true
+       },
+       {
+        "id": "es",
+        "libelle": "Energy Shield",
+        "motifs": [
+         "% increased Energy Shield",
+         "\\+\\d+ to maximum Energy Shield"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "resist",
+        "libelle": "% to Fire/Cold/Lightning Resistance",
+        "motifs": [
+         "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "life",
+        "libelle": "+# to maximum Life",
+        "motifs": [
+         "to maximum Life"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter une armure blanche au hasard : partir d'une armure qui a déjà +Spirit, sinon la vendre telle quelle",
+        "pourquoi": "le Spirit est la raison d'acheter cette armure plutôt qu'une autre ; sans lui, c'est une armure ES ordinaire."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-caster-amulette",
+      "slot": "Caster Amulet",
+      "base": "Amulette ilvl 75+ (Stellar/Solar visées)",
+      "classes": [
+       "Amulets"
+      ],
+      "bases": [],
+      "ilvl_min": 75,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "+niveaux de spell skills sur l'amulette, avec Spirit et cast speed, est la pièce bijou des casters ; les crafts documentés visent +3/+4 niveaux",
+      "mods_cibles": [
+       {
+        "id": "levels_spell",
+        "libelle": "+# to Level of all Spell Skills",
+        "motifs": [
+         "to Level of all (\\w+ )?Spell Skills"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "spirit",
+        "libelle": "+# to Spirit",
+        "motifs": [
+         "to Spirit",
+         "% increased Spirit"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "cast_speed",
+        "libelle": "% increased Cast Speed",
+        "motifs": [
+         "% increased Cast Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "es",
+        "libelle": "Energy Shield",
+        "motifs": [
+         "% increased Energy Shield",
+         "\\+\\d+ to maximum Energy Shield"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter une amulette blanche au hasard : partir seulement d'une amulette qui a déjà +niveaux de spell skills",
+        "pourquoi": "sans les niveaux de sorts, les casters ne la regarderont pas ; c'est le mod qui fait le prix."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "universel",
+    "nom": "Pièces universelles en demande (tous builds)",
+    "pourquoi_populaire": "certaines pièces se vendent à presque tout le monde, peu importe le build : bottes movement speed, gants et anneaux de dégâts plats, ceinture Life/résistances, casque Spirit/rareté, bouclier défensif. C'est la demande la plus large du trade.",
+    "pieces": [
+     {
+      "id": "revente-bottes-universel",
+      "slot": "Boots movement speed",
+      "base": "Bottes ilvl 82 visé (top tier movement speed)",
+      "classes": [
+       "Boots"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "tout le monde veut des bottes rapides : 30-35 % movement speed avec Life et résistances, c'est la pièce la plus universelle du jeu, tous builds confondus",
+      "mods_cibles": [
+       {
+        "id": "move_speed",
+        "libelle": "% increased Movement Speed",
+        "motifs": [
+         "% increased Movement Speed"
+        ],
+        "type": "prefix",
+        "obligatoire": true,
+        "min": 25
+       },
+       {
+        "id": "life",
+        "libelle": "+# to maximum Life",
+        "motifs": [
+         "to maximum Life"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "resist",
+        "libelle": "% to Fire/Cold/Lightning Resistance",
+        "motifs": [
+         "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "rarity",
+        "libelle": "% increased Rarity of Items found",
+        "motifs": [
+         "increased Rarity of Items"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter des bottes blanches au hasard : partir de bottes qui ont déjà movement speed, sinon les vendre telles quelles",
+        "pourquoi": "la vitesse est la raison d'acheter ces bottes ; sans elle, même avec de bons autres mods, la plupart des acheteurs passent leur tour."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-gants-attaque",
+      "slot": "Attack Gloves",
+      "base": "Gants ilvl 82 visé",
+      "classes": [
+       "Gloves"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "dégâts plats aux attaques + attack speed sur les gants servent à tous les builds d'attaque (melee, arc, arbalète, lance) : énorme clientèle",
+      "mods_cibles": [
+       {
+        "id": "flat_dmg_atk",
+        "libelle": "Adds # to # Damage to Attacks",
+        "motifs": [
+         "Damage to Attacks"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "attack_speed_obl",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": true
+       },
+       {
+        "id": "life",
+        "libelle": "+# to maximum Life",
+        "motifs": [
+         "to maximum Life"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "rarity",
+        "libelle": "% increased Rarity of Items found",
+        "motifs": [
+         "increased Rarity of Items"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si flat damage to attacks ou attack speed sort",
+        "pourquoi": "on teste pour presque rien ; des gants sans dégâts ni vitesse ne se vendront pas."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-anneau-attaque",
+      "slot": "Attack Ring (Gold/Prismatic)",
+      "base": "Gold Ring ou Prismatic Ring ilvl 75+",
+      "classes": [
+       "Rings"
+      ],
+      "bases": [
+       "Gold Ring",
+       "Prismatic Ring"
+      ],
+      "ilvl_min": 75,
+      "craft_depuis_blanc": true,
+      "pourquoi_vente": "un anneau avec dégâts plats aux attaques, sur une base Gold (rareté) ou Prismatic (résistances), intéresse tous les builds d'attaque ; deux flats ou plus et ça devient très recherché",
+      "mods_cibles": [
+       {
+        "id": "flat_dmg_atk",
+        "libelle": "Adds # to # Damage to Attacks",
+        "motifs": [
+         "Damage to Attacks"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "rarity",
+        "libelle": "% increased Rarity of Items found",
+        "motifs": [
+         "increased Rarity of Items"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "resist",
+        "libelle": "% to Fire/Cold/Lightning Resistance",
+        "motifs": [
+         "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "attack_speed",
+        "libelle": "% increased Attack Speed",
+        "motifs": [
+         "% increased Attack Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Base Normal Gold/Prismatic ilvl 75+ -> Orb of Transmutation ; garder seulement si flat damage to attacks sort",
+        "pourquoi": "l'implicite de la base fait déjà la moitié de la valeur ; il ne manque que les dégâts plats pour attirer les acheteurs."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-anneau-caster",
+      "slot": "Caster Ring",
+      "base": "Anneau ilvl 75+",
+      "classes": [
+       "Rings"
+      ],
+      "bases": [],
+      "ilvl_min": 75,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "cast speed sur un anneau, avec mana/résistances/rareté, est ce que les casters cherchent en bijou ; la demande suit tous les builds de sorts",
+      "mods_cibles": [
+       {
+        "id": "cast_speed",
+        "libelle": "% increased Cast Speed",
+        "motifs": [
+         "% increased Cast Speed"
+        ],
+        "type": "suffix",
+        "obligatoire": true
+       },
+       {
+        "id": "mana",
+        "libelle": "+# to maximum Mana",
+        "motifs": [
+         "to maximum Mana"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "resist",
+        "libelle": "% to Fire/Cold/Lightning Resistance",
+        "motifs": [
+         "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "rarity",
+        "libelle": "% increased Rarity of Items found",
+        "motifs": [
+         "increased Rarity of Items"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter un anneau blanc au hasard : partir d'un anneau qui a déjà cast speed, sinon le vendre tel quel",
+        "pourquoi": "sans cast speed, c'est un anneau ordinaire ; c'est le mod que les casters paient."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-ceinture-universel",
+      "slot": "Belt Life/resistances",
+      "base": "Ceinture ilvl 82 visé (Heavy/Plate Belt recherchées)",
+      "classes": [
+       "Belts"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "une ceinture Life + résistances (souvent + Strength) bouche les trous de défense de presque tous les builds melee et attaque",
+      "mods_cibles": [
+       {
+        "id": "life",
+        "libelle": "+# to maximum Life",
+        "motifs": [
+         "to maximum Life"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "resist",
+        "libelle": "% to Fire/Cold/Lightning Resistance",
+        "motifs": [
+         "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": true
+       },
+       {
+        "id": "strength",
+        "libelle": "+# to Strength",
+        "motifs": [
+         "to Strength"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "armour",
+        "libelle": "% increased Armour",
+        "motifs": [
+         "% increased Armour"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter une ceinture blanche au hasard : partir d'une ceinture qui a déjà Life ou une grosse résistance",
+        "pourquoi": "les acheteurs veulent les deux ensemble ; partir d'un des deux évite de payer des orbs pour rien."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-casque-spirit",
+      "slot": "Helmet Spirit/rarity",
+      "base": "Casque ilvl 82 visé, grosse défense",
+      "classes": [
+       "Helmets"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "un casque avec +Spirit (ou % Spirit), Life/résistances et item rarity sert aux builds qui manquent de Spirit et aux magic finders : deux clientèles",
+      "mods_cibles": [
+       {
+        "id": "spirit",
+        "libelle": "+# to Spirit",
+        "motifs": [
+         "to Spirit",
+         "% increased Spirit"
+        ],
+        "type": "suffix",
+        "obligatoire": true
+       },
+       {
+        "id": "life",
+        "libelle": "+# to maximum Life",
+        "motifs": [
+         "to maximum Life"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       },
+       {
+        "id": "resist",
+        "libelle": "% to Fire/Cold/Lightning Resistance",
+        "motifs": [
+         "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "rarity",
+        "libelle": "% increased Rarity of Items found",
+        "motifs": [
+         "increased Rarity of Items"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter un casque blanc au hasard : partir d'un casque qui a déjà Spirit, sinon le vendre tel quel",
+        "pourquoi": "le Spirit est le mod rare qui fait regarder ce casque plutôt qu'un autre ; sans lui, c'est un casque défensif ordinaire."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     },
+     {
+      "id": "revente-bouclier",
+      "slot": "Defensive Shield",
+      "base": "Bouclier ilvl 82 visé, grosse Armour/Evasion",
+      "classes": [
+       "Shields"
+      ],
+      "bases": [],
+      "ilvl_min": 82,
+      "craft_depuis_blanc": false,
+      "pourquoi_vente": "les builds bouclier (Knight, Warbringer, Tactician) veulent Life, résistances et block sur une grosse base défensive ; l'offre de bons boucliers est mince",
+      "mods_cibles": [
+       {
+        "id": "life",
+        "libelle": "+# to maximum Life",
+        "motifs": [
+         "to maximum Life"
+        ],
+        "type": "prefix",
+        "obligatoire": true
+       },
+       {
+        "id": "resist",
+        "libelle": "% to Fire/Cold/Lightning Resistance",
+        "motifs": [
+         "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "block",
+        "libelle": "% increased Block chance",
+        "motifs": [
+         "Block chance"
+        ],
+        "type": "suffix",
+        "obligatoire": false
+       },
+       {
+        "id": "defence",
+        "libelle": "% increased Armour/Evasion",
+        "motifs": [
+         "% increased (Armour|Evasion)"
+        ],
+        "type": "prefix",
+        "obligatoire": false
+       }
+      ],
+      "etapes": [
+       {
+        "action": "Ne pas crafter un bouclier blanc au hasard : partir d'un bouclier qui a déjà Life ou une grosse défense",
+        "pourquoi": "les acheteurs comparent la défense de base d'abord ; sans Life ni défense, personne ne paiera pour le craft."
+       },
+       {
+        "action": "Passer rare avec une Essence qui garantit un mod utile (vérifie son effet dans crafting.json) si elle donne un mod manquant, sinon Regal Orb",
+        "pourquoi": "l'Essence garantit un mod au lieu de laisser le hasard décider ; pour un item de revente, on limite le risque, parce que chaque orb dépensé doit être récupéré dans le prix de vente."
+       },
+       {
+        "action": "Exalted Orb (+ omen Sinistral/Dextral selon le côté manquant), un à la fois, réévaluer après chaque orb",
+        "pourquoi": "on remplit les places libres une par une et on arrête dès que l'item est vendable ; un orb de trop sur un item de revente, c'est du profit en moins."
+       },
+       {
+        "action": "Arrêter dès que les mods obligatoires sont là : mettre en vente, vérifier le prix sur le site de trade officiel",
+        "pourquoi": "un item « assez bon » vendu vaut mieux qu'un item parfait qui a coûté trop d'orbs ; le vrai prix se vérifie sur le trade, il change selon la league."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

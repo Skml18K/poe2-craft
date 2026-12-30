@@ -1,0 +1,9 @@
+Item Class: Boots
+Rarity: Normal
+Iron Greaves
+--------
+Armour: 85
+--------
+Item Level: 45
+--------
+Quality: +6% (augmented)

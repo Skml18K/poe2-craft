@@ -1,0 +1,5 @@
+Item Class: Crossbows
+Rarity: Normal
+Engraved Crossbow
+--------
+Item Level: 82

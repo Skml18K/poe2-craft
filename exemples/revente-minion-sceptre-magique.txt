@@ -1,0 +1,8 @@
+Item Class: Sceptres
+Rarity: Magic
+Rattling Sceptre of the Horde
+--------
+Item Level: 82
+--------
++2 to Level of all Minion Skills
+18% increased Spirit

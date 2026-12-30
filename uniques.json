@@ -1,0 +1,784 @@
+{
+ "description": "Uniques recherchés de Path of Exile 2 (patch 1.0, league Conquerors of Wraeclast), vérifiés le 29 décembre 2026. Noms en anglais comme dans le jeu, explications en français. Aucun prix en Divine n'est promis : les paliers disent seulement lesquels étaient rapportés chers ou en demande à cette date ; le vrai prix se vérifie sur le site de trade officiel avant de vendre. Mise à jour quotidienne prévue (cron maj-quotidienne-poe2-overlay).",
+ "date_verification": "2026-12-29",
+ "paliers": {
+  "chase": "rapporté très cher (gros prix en Divine Orbs) fin décembre 2026",
+  "recherche": "en demande, vaut la peine de vérifier le prix avant de vendre",
+  "a_verifier": "valeur très variable selon les rolls : ne vends pas au vendeur sans vérifier"
+ },
+ "uniques_recherches": [
+  {
+   "nom": "Temporalis",
+   "base": "Silk Robe",
+   "classe": "Body Armour",
+   "palier": "chase",
+   "pourquoi": "Le mod Skills have -(2-1) seconds to Cooldown n'existe sur aucun Rare : les builds Blink, grenades et skills à court cooldown le veulent pour spammer leurs skills. Il ne tombe que du Trial of the Sekhemas sans se faire toucher avec The Last Flame, donc l'offre est minuscule.",
+   "rolls_a_verifier": [
+    {
+     "motif": "Skills have -([\\d.]+) seconds to Cooldown",
+     "libelle": "le roll de cooldown (entre -1 et -2 secondes)",
+     "bon_si": "plus c'est proche de -2, plus ça vaut cher : -1,95 et mieux, c'est le haut du marché"
+    },
+    {
+     "motif": "(\\d+)% of Damage taken Recouped as Mana",
+     "libelle": "Damage taken Recouped as Mana",
+     "bon_si": "25 % et plus, c'est un bonus recherché"
+    }
+   ],
+   "verifier_avant_vendre": "Le roll de cooldown décide presque tout : compare seulement avec des copies au même roll sur le trade. Ne le corromps pas avec un Vaal Orb, tu pourrais détruire une fortune.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 64, 37 Int",
+   "stats": [
+    "+(100-150) to maximum Energy Shield",
+    "+(10-20)% to all Elemental Resistances",
+    "(5-30)% of Damage taken Recouped as Life",
+    "(5-30)% of Damage taken Recouped as Mana",
+    "Skills have -(2-1) seconds to Cooldown"
+   ]
+  },
+  {
+   "nom": "The Last Flame",
+   "base": "Incense Relic",
+   "classe": "Relic",
+   "palier": "chase",
+   "pourquoi": "C'est la Relic qui débloque le run sans se faire toucher du Trial of the Sekhemas qui donne Temporalis : les joueurs qui farm ce run l'achètent.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie le prix du jour sur le trade : très peu de copies en vente, les prix bougent vite.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 64",
+   "stats": [
+    "Zarokh, the Temporal drops Temporalis",
+    "Damage taken cannot be Absorbed",
+    "Maximum Honour is 1",
+    "Cannot be used with Trials below level 80",
+    "This item is destroyed when applied to a Trial"
+   ]
+  },
+  {
+   "nom": "Voices",
+   "base": "Sapphire",
+   "classe": "Jewel",
+   "palier": "chase",
+   "pourquoi": "Il donne des Sinister Jewel sockets supplémentaires dans l'arbre passif : les builds endgame qui veulent empiler les jewels le paient très cher. Il tombe du Simulacrum.",
+   "rolls_a_verifier": [
+    {
+     "motif": "Allocates (\\d+) Sinister Jewel sockets",
+     "libelle": "le nombre de Sinister Jewel sockets (2, 3 ou 4)",
+     "bon_si": "4 sockets, c'est le jackpot ; 3 vaut déjà beaucoup plus que 2"
+    }
+   ],
+   "verifier_avant_vendre": "Le nombre de sockets change tout : compare avec des copies au même nombre de sockets seulement.",
+   "verdict": "UNIQUE RECHERCHE",
+   "stats": [
+    "Limited to: 1",
+    "Allocates (2-4) Sinister Jewel sockets",
+    "Corrupted"
+   ]
+  },
+  {
+   "nom": "Mageblood",
+   "base": "Utility Belt",
+   "classe": "Belt",
+   "palier": "chase",
+   "pourquoi": "La ceinture chase classique : elle rend les effets de tes Utility Flasks permanents, ce qui casse l'équilibre de presque n'importe quel build endgame.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie s'il est Corrupted et compare avec des copies dans le même état. Ne mets aucun orb dessus avant de connaître son prix.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 55",
+   "stats": [
+    "Has (1-2) Charm Slots",
+    "20% of Flask Recovery applied Instantly",
+    "4 Mage's Legacy modifiers (aléatoires, pas de valeurs fixes)",
+    "All Mage's Legacies have (25-50)% increased effect per duplicate Mage's Legacy you have"
+   ]
+  },
+  {
+   "nom": "Headhunter",
+   "base": "Heavy Belt",
+   "classe": "Belt",
+   "palier": "chase",
+   "pourquoi": "Quand tu tues un monstre Rare, tu gagnes ses mods pendant 60 secondes : dans le contenu plein de Rares (Breach, maps juicées), ça snowball en puissance énorme. Presque tous les builds de mapping le veulent.",
+   "rolls_a_verifier": [
+    {
+     "motif": "\\+(\\d+) to Strength",
+     "libelle": "le roll Strength (10-20 depuis le patch 1.0)",
+     "bon_si": "proche de 20, c'est mieux"
+    },
+    {
+     "motif": "\\+(\\d+) to Dexterity",
+     "libelle": "le roll Dexterity (10-20 depuis le patch 1.0)",
+     "bon_si": "proche de 20, c'est mieux"
+    }
+   ],
+   "verifier_avant_vendre": "Attention : un Divine Orb sur une vieille copie d'avant 1.0 peut empirer les rolls. Vérifie le prix avant de toucher à quoi que ce soit.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 50",
+   "stats": [
+    "Has (1-2) Charm Slots",
+    "(20-30)% increased Stun Threshold",
+    "+(40-60) to maximum Life",
+    "+(10-20) to Strength",
+    "+(10-20) to Dexterity",
+    "When you kill a Rare monster, you gain its Modifiers for 60 seconds"
+   ]
+  },
+  {
+   "nom": "Runeseeker's Call",
+   "base": "Runic Fork",
+   "classe": "Wand",
+   "palier": "chase",
+   "pourquoi": "Wand chase de la league Conquerors of Wraeclast, très peu de copies en vente fin décembre 2026.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Très peu d'annonces : vérifie le prix du jour sur le trade avant de vendre, et regarde si la version Runemastered vaut plus.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 65, 114 Int",
+   "stats": [
+    "Grants Skill: Level 15 The Stars Answer",
+    "Only Runes can be Socketed in this item",
+    "100% increased effect of Socketed Runes",
+    "Has 5 Augment Sockets (Hidden)"
+   ]
+  },
+  {
+   "nom": "Rite of Passage",
+   "base": "Golden Charm",
+   "classe": "Charm",
+   "palier": "chase",
+   "pourquoi": "Quand tu tues un ennemi Rare ou Unique, un esprit Azmeri te possède pendant 10 à 20 secondes avec de gros bonus : très porté en endgame.",
+   "rolls_a_verifier": [
+    {
+     "motif": "Possessed by (.+) for (\\d+) seconds",
+     "libelle": "quel esprit te possède et la durée",
+     "bon_si": "l'esprit (Cat, Bear...) et une durée proche de 20 secondes changent la valeur"
+    }
+   ],
+   "verifier_avant_vendre": "Compare seulement avec des copies du même esprit : chaque esprit a son propre prix.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 50",
+   "stats": [
+    "Lasts 1.00 Seconds",
+    "Consumes 80 of 80 Charges on use",
+    "15% increased Rarity of Items found",
+    "Used when you kill a Rare or Unique enemy",
+    "Possessed by Spirit Of The Azmeri Spirit for (10-20) seconds on use"
+   ]
+  },
+  {
+   "nom": "The Gnashing Sash",
+   "base": "Wide Belt",
+   "classe": "Belt",
+   "palier": "chase",
+   "pourquoi": "Ceinture chase très rare (elle vient de The Eater of Flesh à un Corrupted Nexus), très peu de copies en vente.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Très peu d'annonces : vérifie le prix du jour avant de vendre.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 60",
+   "stats": [
+    "Has (1-2) Charm Slots",
+    "(20-30)% increased Flask Charges gained",
+    "(15-35)% increased Flask Life Recovery rate",
+    "+(17-23)% to Chaos Resistance",
+    "Lose 5% of maximum Life per second",
+    "Life Recovery from Flasks can Overflow Maximum Life"
+   ]
+  },
+  {
+   "nom": "Kalandra's Touch",
+   "base": "Ring",
+   "classe": "Ring",
+   "palier": "recherche",
+   "pourquoi": "Il reflète ton autre Ring : c'est la façon de porter ton meilleur anneau Rare en double. Les builds endgame avec un anneau Rare très fort le veulent.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Sa valeur suit celle des bons anneaux Rares : vérifie le prix du jour sur le trade.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 1",
+   "stats": [
+    "Reflects opposite Ring",
+    "Mirrored"
+   ]
+  },
+  {
+   "nom": "The Master's Reach",
+   "base": "Tethering Bands",
+   "classe": "Gloves",
+   "palier": "recherche",
+   "pourquoi": "Gants en forte demande dans la league actuelle, prix en hausse fin décembre 2026.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie les rolls et le prix du jour ; regarde si la version Runemastered vaut plus.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 65, 55 Str, 55 Int",
+   "stats": [
+    "Grants Skill: Level 15 Untether",
+    "(200-300)% increased Armour and Energy Shield",
+    "+(75-125) to maximum Life",
+    "+(15-25) to Intelligence",
+    "Reveal Weaknesses against Rare and Unique enemies",
+    "Eat a Soul when you Hit an enemy with an Open Weakness",
+    "(80-100)% of damage taken from enemies with an Open Weakness Recouped as Life"
+   ]
+  },
+  {
+   "nom": "Pale Sovereign's Demand",
+   "base": "Diamond",
+   "classe": "Jewel",
+   "palier": "recherche",
+   "pourquoi": "Jewel porté par environ un personnage endgame sur quatre : il donne des Affinities aléatoires (une Lesser, une Moderate, parfois une Greater), donc chaque copie est différente.",
+   "rolls_a_verifier": [
+    {
+     "motif": "Greater",
+     "libelle": "la présence d'une Greater Affinity",
+     "bon_si": "avec une Greater Affinity recherchée, ça vaut beaucoup plus que sans"
+    }
+   ],
+   "verifier_avant_vendre": "Les Affinities sont aléatoires : compare avec des copies qui ont les mêmes Affinities, pas avec le prix moyen.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 20, Limited to: 1",
+   "stats": [
+    "Grants a random Lesser Affinity",
+    "Grants a random Moderate Affinity",
+    "Grants (0-1) random Greater Affinity"
+   ]
+  },
+  {
+   "nom": "The Fallen Formation",
+   "base": "Lamellar Mail",
+   "classe": "Body Armour",
+   "palier": "recherche",
+   "pourquoi": "Body Armour en forte demande dans la league actuelle, prix en forte hausse fin décembre 2026.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie les rolls ; la version Runemastered (upgrade à l'Anvil) peut valoir plus, compare les deux prix.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 54, 48 Str, 48 Dex",
+   "stats": [
+    "Grants Skill: Level (1-20) Enduring Legacy",
+    "(15-20)% increased Cooldown Recovery Rate",
+    "(90-125)% increased Armour and Evasion",
+    "+60 to Spirit",
+    "+(10-20) to Strength and Dexterity",
+    "(8-12) Life Regeneration per second",
+    "Variant 1: Allies in your Presence gain added Attack Damage equal to (10-15)% of your main hand Weapon's damage",
+    "Variant 2: Allies in your Presence gain (15-25)% of the total Armour on your equipped Armour Items",
+    "Variant 2: Allies in your Presence gain (15-25)% of the total Evasion on your equipped Armour Items",
+    "Variant 3: Allies in your Presence Regenerate Life equal to (2-4)% of your maximum Life per second",
+    "Variant 3: Allies in your Presence Regenerate Mana equal to (2-4)% of your maximum Mana per second"
+   ]
+  },
+  {
+   "nom": "Safrin's Resolve",
+   "base": "Ring",
+   "classe": "Ring",
+   "palier": "recherche",
+   "pourquoi": "Ring très rare, très peu de copies en vente, en forte demande fin décembre 2026.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Très peu d'annonces : vérifie le prix du jour avant de vendre.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 40",
+   "stats": [
+    "Has 1 Jewel Socket (Hidden)",
+    "You can only Socket Ruby Jewels in this item",
+    "(10-20)% increased Rarity of Items found",
+    "+(10-20) to all Attributes",
+    "+(5-10)% to Cold and Lightning Resistances per Equipped Item with a Fire Resistance Modifier"
+   ]
+  },
+  {
+   "nom": "The Vertex",
+   "base": "Tribal Mask",
+   "classe": "Helmet",
+   "palier": "recherche",
+   "pourquoi": "Casque sans Attribute Requirements, et tes Skill Gems n'ont pas non plus d'Attribute Requirements : il débloque des setups impossibles autrement, avec du Critical Hit Chance et de la Chaos Resistance en bonus.",
+   "rolls_a_verifier": [
+    {
+     "motif": "(\\d+)% increased Critical Hit Chance",
+     "libelle": "le roll Critical Hit Chance (20-30 %)",
+     "bon_si": "proche de 30 %, c'est mieux"
+    },
+    {
+     "motif": "\\+(\\d+)% to Chaos Resistance",
+     "libelle": "le roll Chaos Resistance (13-17 %)",
+     "bon_si": "proche de 17 %, c'est mieux"
+    }
+   ],
+   "verifier_avant_vendre": "Compare avec des copies aux rolls semblables ; la version Runemastered peut valoir plus.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 33",
+   "stats": [
+    "Has no Attribute Requirements",
+    "(100-150)% increased Evasion and Energy Shield",
+    "(20-30)% increased Critical Hit Chance",
+    "+(13-17)% to Chaos Resistance",
+    "Variant: Equipment has no Attribute Requirements",
+    "Variant: Skill Gems have no Attribute Requirements"
+   ]
+  },
+  {
+   "nom": "Morior Invictus",
+   "base": "Grand Regalia",
+   "classe": "Body Armour",
+   "palier": "recherche",
+   "pourquoi": "Body Armour à 4 Augment Sockets avec 3 mods aléatoires qui scalent par socket rempli (Spirit, Life, resistances...) : la bonne combinaison vaut cher, la mauvaise beaucoup moins. Il tombe de The Arbiter of Ash et ne peut pas être Chance.",
+   "rolls_a_verifier": [
+    {
+     "motif": "\\+(\\d+) to Spirit per Socket",
+     "libelle": "le mod Spirit par socket",
+     "bon_si": "le Spirit est un des mods les plus recherchés"
+    },
+    {
+     "motif": "\\+(\\d+) to maximum Life per Socket",
+     "libelle": "le mod Life par socket",
+     "bon_si": "combiné au Spirit ou aux resistances, c'est une copie recherchée"
+    },
+    {
+     "motif": "\\+(\\d+)% to all Elemental Resistances per Socket",
+     "libelle": "le mod resistances par socket",
+     "bon_si": "très recherché avec Spirit ou Life"
+    }
+   ],
+   "verifier_avant_vendre": "Ce sont les 3 mods aléatoires qui décident : cherche sur le trade des copies avec la même combinaison de mods.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 65, 41 Str, 41 Dex, 41 Int",
+   "stats": [
+    "(300-400)% increased Armour, Evasion and Energy Shield",
+    "Has 4 Augment Sockets (Hidden)",
+    "3 random socket modifiers, chosen from:",
+    "(9-12)% increased Global Armour, Evasion and Energy Shield per Socket filled",
+    "+(8-10)% to all Elemental Resistances per Socket filled",
+    "+(45-60) to maximum Life per Socket filled",
+    "+(50-60) to maximum Mana per Socket filled",
+    "+(10-13)% to Chaos Resistance per Socket filled",
+    "+(5-7) to all Attributes per Socket filled",
+    "+(70-90) to Stun Threshold per Socket filled",
+    "(8-12) Life Regeneration per second per Socket filled",
+    "Hits against you have (15-20)% reduced Critical Damage Bonus per Socket filled",
+    "+(10-14) to Spirit per Socket filled"
+   ]
+  },
+  {
+   "nom": "Makoto",
+   "base": "Cursed Blade",
+   "classe": "Sword",
+   "palier": "recherche",
+   "pourquoi": "Épée unique de la league actuelle, recherchée (c'est aussi l'épée de la recette cachée que tu avais vue).",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie les rolls et le prix du jour sur le trade.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 65, 79 Str, 57 Dex",
+   "stats": [
+    "Grants Skill: Level (1-20) Perfect Draw",
+    "(10-20)% increased Parried Debuff Magnitude",
+    "(300-350)% increased Physical Damage",
+    "(13-23)% increased Attack Speed",
+    "Take 100 Chaos Damage per second per Entropic Wasting while not on Low Life",
+    "Gain 1 Entropic Wasting every 1 seconds if you haven't Perfectly Timed a Skill Recently",
+    "Lose all Entropic Wasting when you Perfectly Time a Skill",
+    "Sword Skills Convert 73% of Physical Damage to Chaos Damage"
+   ]
+  },
+  {
+   "nom": "The Wanderer",
+   "base": "Leather Vest",
+   "classe": "Body Armour",
+   "palier": "recherche",
+   "pourquoi": "Il donne du bonus d'Experience gain qui baisse avec ton niveau : les joueurs qui montent un personnage vite le veulent, même en endgame pour les rerolls.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie le prix du jour ; la version Runemastered peut valoir plus.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 1",
+   "stats": [
+    "+(100-150) to Ailment Threshold",
+    "20% increased Experience gain",
+    "1% reduced Experience gained per 5 Player levels",
+    "Ignore all Movement Penalties from Armour",
+    "You cannot increase the Rarity of Items found",
+    "Wayfarer"
+   ]
+  },
+  {
+   "nom": "Heroic Tragedy",
+   "base": "Timeless Jewel",
+   "classe": "Jewel",
+   "palier": "a_verifier",
+   "pourquoi": "Timeless Jewel très porté : chaque copie a un nom et un numéro qui changent ce qu'elle fait aux passifs autour.",
+   "rolls_a_verifier": [
+    {
+     "motif": "Remembrancing (\\d+)",
+     "libelle": "le numéro sur le jewel",
+     "bon_si": "certains numéros précis valent beaucoup plus que les autres"
+    }
+   ],
+   "verifier_avant_vendre": "Le nom et le numéro décident : cherche des copies avec le même nom et un numéro semblable avant de fixer un prix.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 20, Limited to: 1 Historic, Radius: Very Large",
+   "stats": [
+    "Remembrancing (100-8000) songworthy deeds by the line of Vorana",
+    "Remembrancing (100-8000) songworthy deeds by the line of Medved",
+    "Remembrancing (100-8000) songworthy deeds by the line of Olroth",
+    "Passives in radius are Conquered by the Kalguur",
+    "Historic"
+   ]
+  },
+  {
+   "nom": "Against the Darkness",
+   "base": "Time-Lost Diamond",
+   "classe": "Jewel",
+   "palier": "a_verifier",
+   "pourquoi": "Jewel avec 2 mods aléatoires : les bonnes combinaisons (ex. Maximum Fire/Chaos Resistance par Notable) sont recherchées.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Les 2 mods aléatoires décident : compare avec des copies aux mêmes mods.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 20, Limited to: 1, Radius: Small",
+   "stats": [
+    "2 random radius jewel modifiers, chosen from:",
+    "Small Passive Skills in Radius also grant (4-6)% reduced Ignite Duration on you",
+    "Small Passive Skills in Radius also grant (4-6)% reduced Freeze duration on you",
+    "Small Passive Skills in Radius also grant (4-6)% reduced Shock duration on you",
+    "Small Passive Skills in Radius also grant +8 to Maximum Life",
+    "Small Passive Skills in Radius also grant +8 to Maximum Mana",
+    "Small Passive Skills in Radius also grant +(2-4)% to Fire Resistance",
+    "Small Passive Skills in Radius also grant +(2-4)% to Cold Resistance",
+    "Small Passive Skills in Radius also grant +(2-4)% to Lightning Resistance",
+    "Small Passive Skills in Radius also grant +(2-3)% to Chaos Resistance",
+    "Notable Passive Skills in Radius also grant +(6-8) to Spirit",
+    "Notable Passive Skills in Radius also grant (2-3)% increased Strength",
+    "Notable Passive Skills in Radius also grant (2-3)% increased Dexterity",
+    "Notable Passive Skills in Radius also grant (2-3)% increased Intelligence",
+    "Notable Passive Skills in Radius also grant Gain (2-4)% of Damage as Extra Fire Damage",
+    "Notable Passive Skills in Radius also grant Gain (2-4)% of Damage as Extra Cold Damage",
+    "Notable Passive Skills in Radius also grant Gain (2-4)% of Damage as Extra Lightning Damage",
+    "Notable Passive Skills in Radius also grant Gain (2-4)% of Damage as Extra Chaos Damage",
+    "Notable Passive Skills in Radius also grant +1% to Maximum Fire Resistance",
+    "Notable Passive Skills in Radius also grant +1% to Maximum Cold Resistance",
+    "Notable Passive Skills in Radius also grant +1% to Maximum Lightning Resistance",
+    "Notable Passive Skills in Radius also grant +1% to Maximum Chaos Resistance"
+   ]
+  },
+  {
+   "nom": "Grand Spectrum",
+   "base": "Emerald / Sapphire / Ruby",
+   "classe": "Jewel",
+   "palier": "a_verifier",
+   "pourquoi": "Jewel dont la couleur change la valeur : fin décembre 2026, la version Ruby valait beaucoup plus que Sapphire, elle-même plus que Emerald.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie la couleur de ta copie et compare seulement avec la même couleur.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 20, Limited to: 3",
+   "stats": [
+    "Ruby: 2% increased Maximum Life per socketed Grand Spectrum",
+    "Emerald: 2% increased Spirit per socketed Grand Spectrum",
+    "Sapphire: +6% to all Elemental Resistances per socketed Grand Spectrum"
+   ]
+  },
+  {
+   "nom": "Sandstorm Visage",
+   "base": "Chain Tiara",
+   "classe": "Helmet",
+   "palier": "recherche",
+   "pourquoi": "Casque de caster recherché, peu de copies en vente fin décembre 2026.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie le roll principal et le prix du jour ; la version Runemastered peut valoir plus.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 26, 38 Int",
+   "stats": [
+    "+(80-120) to maximum Energy Shield",
+    "+(20-30) to Dexterity",
+    "Enemies in your Presence are Blinded",
+    "Every second, inflicts Critical Weakness on enemies in your Presence for (15-20) seconds"
+   ]
+  },
+  {
+   "nom": "Agnar",
+   "base": "Vampiric Longsword",
+   "classe": "Two Hand Sword",
+   "palier": "recherche",
+   "pourquoi": "Épée à deux mains Cold : dégâts Cold ajoutés par niveau du personnage, Critical Hit Chance, et elle pénètre la Cold Resistance des ennemis Frozen. Forte dès les premiers actes, et la version Runemastered se rend en maps.",
+   "rolls_a_verifier": [
+    {
+     "motif": "\\+(\\d+)% to Critical Hit Chance",
+     "libelle": "le roll Critical Hit Chance (5-8 %)",
+     "bon_si": "proche de 8 %, c'est mieux"
+    }
+   ],
+   "verifier_avant_vendre": "Vérifie si ta copie est Runemastered : ça change le prix. Compare avec des copies dans le même état.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 9, 14 Str, 11 Dex",
+   "stats": [
+    "Grants Skill: Level (1-20) Fangs of Agnar",
+    "Leeches (8-12)% of Physical Damage as Life",
+    "Hits with this Weapon have (2-4) to (5-7) Added Cold Damage per Player Level",
+    "+(5-8)% to Critical Hit Chance",
+    "+(10-20)% to Critical Damage Bonus",
+    "Hits with this Weapon Penetrate 50% Cold Resistance against Frozen Enemies",
+    "(50-100)% increased Immobilisation Buildup",
+    "Life Leech recovers based on your Cold damage as well as Physical damage"
+   ]
+  },
+  {
+   "nom": "Astramentis",
+   "base": "Stellar Amulet",
+   "classe": "Amulet",
+   "palier": "recherche",
+   "pourquoi": "L'amulette qui règle les attributs : +50 à +100 à tous les Attributes. Les builds qui manquent de Strength, Dexterity ou Intelligence l'achètent.",
+   "rolls_a_verifier": [
+    {
+     "motif": "\\+(\\d+) to all Attributes",
+     "libelle": "le roll all Attributes (50-100)",
+     "bon_si": "proche de 100, ça vaut beaucoup plus que proche de 50"
+    }
+   ],
+   "verifier_avant_vendre": "Le roll décide : compare avec des copies au roll semblable, pas avec le prix le plus bas.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 24",
+   "stats": [
+    "+(5-7) to all Attributes",
+    "+(50-100) to all Attributes",
+    "-4 Physical Damage taken from Attack Hits"
+   ]
+  },
+  {
+   "nom": "Ingenuity",
+   "base": "Utility Belt",
+   "classe": "Belt",
+   "palier": "recherche",
+   "pourquoi": "Elle augmente les bonus de tes deux Rings équipés de 20 à 30 % chacun, roulés séparément : plus tes anneaux sont forts, plus elle donne.",
+   "rolls_a_verifier": [
+    {
+     "motif": "(\\d+)% increased bonuses from your left",
+     "libelle": "le roll du Ring de gauche (20-30 %)",
+     "bon_si": "proche de 30 %, c'est mieux"
+    },
+    {
+     "motif": "(\\d+)% increased bonuses from your right",
+     "libelle": "le roll du Ring de droite (20-30 %)",
+     "bon_si": "proche de 30 %, c'est mieux"
+    }
+   ],
+   "verifier_avant_vendre": "Les deux rolls comptent : une copie 30/30 vaut beaucoup plus qu'une 20/20.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 55",
+   "stats": [
+    "Has (1-3) Charm Slots",
+    "20% of Flask Recovery applied Instantly",
+    "(-20-20)% reduced Charm Charges gained",
+    "(-10-10)% reduced Charm Charges used",
+    "(20-30)% increased bonuses gained from left Equipped Ring",
+    "(20-30)% increased bonuses gained from right Equipped Ring"
+   ]
+  },
+  {
+   "nom": "Heart of the Well",
+   "base": "Diamond",
+   "classe": "Jewel",
+   "palier": "a_verifier",
+   "pourquoi": "Le unique le plus porté du ladder (environ un personnage endgame sur trois) : 4 mods Desecrated aléatoires, donc les bonnes combinaisons se vendent bien et les mauvaises presque rien.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Les 4 mods aléatoires décident : compare avec des copies aux mods semblables avant de vendre au vendeur.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 1",
+   "stats": [
+    "Limited to: 1",
+    "2 Desecrated prefixes (mods aléatoires, pas de valeurs fixes)",
+    "2 Desecrated suffixes (mods aléatoires, pas de valeurs fixes)"
+   ]
+  },
+  {
+   "nom": "The Hallowed Monarch",
+   "base": "Lavish Crown",
+   "classe": "Helmet",
+   "palier": "recherche",
+   "pourquoi": "Casque de summoner : tuer un Rare donne ses mods à un minion Linked pendant 60 secondes. Les builds minion Linked le veulent.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie les rolls ; la version Runemastered peut valoir plus.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 54, 42 Str, 42 Int",
+   "stats": [
+    "Grants Skill: Level (1-20) Holyflame Link",
+    "(150-200)% increased Armour and Energy Shield",
+    "+(10-15) to all Attributes",
+    "+(10-15)% to all Elemental Resistances",
+    "50% increased Light Radius",
+    "On Killing a Rare monster, a random Linked Minion gains its Modifiers for 60 seconds"
+   ]
+  },
+  {
+   "nom": "Seven-League Step",
+   "base": "Featherweight Boots",
+   "classe": "Boots",
+   "palier": "recherche",
+   "pourquoi": "40 % increased Movement Speed dès le niveau 1, rien d'autre : les joueurs qui montent un personnage ou farm vite les achètent.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie le prix du jour ; la version Runemastered peut valoir plus.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 1",
+   "stats": [
+    "40% increased Movement Speed"
+   ]
+  },
+  {
+   "nom": "Ventor's Gamble",
+   "base": "Gold Ring",
+   "classe": "Ring",
+   "palier": "a_verifier",
+   "pourquoi": "Anneau dont tous les rolls sont aléatoires (rarity, Life, resistances...) : la plupart valent peu, mais une copie avec de gros rolls positifs partout vaut cher.",
+   "rolls_a_verifier": [
+    {
+     "motif": "(\\d+)% increased Rarity of Items found",
+     "libelle": "le roll Rarity of Items found",
+     "bon_si": "un gros roll positif avec Life et resistances positives, c'est la copie recherchée"
+    }
+   ],
+   "verifier_avant_vendre": "Ne le vends pas au vendeur sans regarder les rolls : compare avec des copies aux rolls semblables.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 64",
+   "stats": [
+    "(6-15)% increased Rarity of Items found",
+    "+(0-80) to maximum Life",
+    "+(0-20) to Spirit",
+    "(-25-25)% reduced Rarity of Items found",
+    "+(-40-40)% to Fire Resistance",
+    "+(-40-40)% to Cold Resistance",
+    "+(-40-40)% to Lightning Resistance"
+   ]
+  },
+  {
+   "nom": "Pillar of the Caged God",
+   "base": "Long Quarterstaff",
+   "classe": "Quarterstaff",
+   "palier": "a_verifier",
+   "pourquoi": "Quarterstaff qui scale avec tes attributs : dégâts par Strength, attack speed par Dexterity, area par Intelligence. Les builds qui empilent les attributs le veulent.",
+   "rolls_a_verifier": [],
+   "verifier_avant_vendre": "Vérifie si ta copie est Runeforged ou Runemastered : ça change le prix.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 4, 9 Dex",
+   "stats": [
+    "16% increased Melee Strike Range with this weapon",
+    "1% increased Area of Effect for Attacks per 10 Intelligence",
+    "1% increased Attack Speed per 10 Dexterity",
+    "10% increased Weapon Damage per 10 Strength"
+   ]
+  },
+  {
+   "nom": "Hand of Wisdom and Action",
+   "base": "Spiral Wraps",
+   "classe": "Gloves",
+   "palier": "a_verifier",
+   "pourquoi": "Gants pour builds d'attaque Lightning qui empilent Dexterity et Intelligence : attack speed par Dexterity, dégâts Lightning ajoutés par Intelligence.",
+   "rolls_a_verifier": [
+    {
+     "motif": "\\+(\\d+) to Dexterity",
+     "libelle": "le roll Dexterity (15-25)",
+     "bon_si": "proche de 25, c'est mieux"
+    },
+    {
+     "motif": "\\+(\\d+) to Intelligence",
+     "libelle": "le roll Intelligence (15-25)",
+     "bon_si": "proche de 25, c'est mieux"
+    }
+   ],
+   "verifier_avant_vendre": "Vérifie les deux rolls d'attributs avant de vendre.",
+   "verdict": "UNIQUE RECHERCHE",
+   "requis": "Level 33, 24 Dex, 24 Int",
+   "stats": [
+    "+(15-25) to Dexterity",
+    "+(15-25) to Intelligence",
+    "1% increased Attack Speed per 20 Dexterity",
+    "Adds 1 to 10 Lightning Damage to Attacks per 20 Intelligence"
+   ]
+  }
+ ],
+ "uniques_communs_connus": [
+  {
+   "nom": "Shiversting",
+   "base": "—",
+   "pourquoi": "Unique de leveling très commun, vendu pour presque rien fin décembre 2026.",
+   "requis": "Level 5, 9 Str, 8 Dex",
+   "stats": [
+    "Grants Skill: Level (1-20) Arctic Cyclone",
+    "(60-90)% increased Physical Damage",
+    "Adds (15-20) to (30-40) Cold Damage",
+    "Leeches (8-10)% of Physical Damage as Mana",
+    "50% increased Freeze Buildup",
+    "Cannot be Frozen"
+   ]
+  },
+  {
+   "nom": "Bluetongue",
+   "base": "—",
+   "pourquoi": "Unique de leveling commun, quelques Exalted Orbs au mieux.",
+   "requis": "Level 1",
+   "stats": [
+    "Grants Skill: Parry",
+    "Adds (6-8) to (10-12) Physical Damage",
+    "+10% to Critical Hit Chance",
+    "10% increased Attack Speed",
+    "Insufficient Mana doesn't prevent your Sword Skills",
+    "100% increased Damage while on Low Mana"
+   ]
+  },
+  {
+   "nom": "Elysium",
+   "base": "Sickle Sword",
+   "pourquoi": "Épée de leveling Duelist commune, quelques Exalted Orbs au mieux.",
+   "requis": "Level 27, 24 Str, 33 Dex",
+   "stats": [
+    "Grants Skill: Parry",
+    "Grants Skill: Level (1-20) Siege of Sands",
+    "25% increased Melee Strike Range with this weapon",
+    "Adds (26-32) to (40-48) Physical Damage",
+    "+(200-300) to Accuracy Rating",
+    "(10-15)% increased Attack Speed",
+    "(20-30)% increased Area of Effect",
+    "Gain Sand-Ingrained after using a Skill from Ready Stance",
+    "Breaks (100-150) Armour on Hit"
+   ]
+  },
+  {
+   "nom": "Ako's Answer",
+   "base": "Barrier Quarterstaff",
+   "pourquoi": "Quarterstaff Monk commun, quelques Exalted Orbs au mieux.",
+   "requis": "Level 37, 52 Dex, 22 Int",
+   "stats": [
+    "+(12-18)% to Block chance",
+    "(130-180)% increased Physical Damage",
+    "+(1-3) to Level of all Melee Skills",
+    "50% increased Stun Buildup",
+    "Strike skills which create Bells are Ancestrally Boosted",
+    "Skills which create Bells have +2 to Limit",
+    "Bells you create are Immune to Elemental Ailments",
+    "Hits with this weapon do not count towards the number of Hits Bells take to destroy"
+   ]
+  },
+  {
+   "nom": "Ashcaller",
+   "base": "Searing Wand",
+   "pourquoi": "Wand Fire commune, quelques Exalted Orbs au mieux.",
+   "requis": "Level 45, 80 Int",
+   "stats": [
+    "Grants Skill: Level (1-20) Burning Effigy",
+    "Grants Skill: Level (1-20) Spirits of Ngamahu",
+    "Gain 50% of Damage as Extra Fire Damage",
+    "(49-59)% more Spell Fire Damage",
+    "The next (2-3) Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted",
+    "Ancestral Boost has (15-25)% increased effect on your skills per summoned Spirit of Ngamahu",
+    "+1 to maximum Fire Infusions"
+   ]
+  },
+  {
+   "nom": "Hand of Weeping Black",
+   "base": "Rattling Sceptre",
+   "pourquoi": "Sceptre zombie commun, quelques Exalted Orbs au mieux.",
+   "requis": "Level 26",
+   "stats": [
+    "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "Has No Spirit",
+    "Allies in your Presence deal (6-10) to (12-17) added Attack Physical Damage",
+    "Raise Zombie does not Consume a Corpse or Power Charge",
+    "Take Physical Damage equal to 20% of your maximum Life plus maximum Energy Shield when you Raise a Zombie",
+    "Raised Zombies are always empowered",
+    "Raised Zombies have infinite Duration"
+   ]
+  }
+ ],
+ "note_commun": "Un unique absent des deux listes n'est pas automatiquement sans valeur : il y a plus de 500 uniques dans le jeu. Le moteur répond alors UNIQUE A VERIFIER : un coup d'oeil au prix sur le trade officiel avant de le vendre au vendeur ou de le disenchanter (disenchanter un unique donne 1 Chance Shard).",
+ "stats_verifiees_le": "2026-12-30",
+ "stats_sources": "poe2db.tw, poe2wiki.net et guides récents, vérifiés le 30 décembre 2026 ; ranges min-max des rolls"
+}

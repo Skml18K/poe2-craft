@@ -1,0 +1,337 @@
+{
+  "autres_mecaniques": [
+    {
+      "effet": "Comme une Perfect Essence : enlève 1 mod aléatoire d'un Rare, ajoute un mod garanti. Omens of Crystallisation applicables.",
+      "nom": "Verisium Alloys (Verisium Anvil)"
+    },
+    {
+      "effet": "Nouveau en Conquerors of Wraeclast : transforme un mod choisi en mod verrouillé Fractured ou Bloodmark (selon les guides 1.0 — vérifier en jeu, mécanique récente).",
+      "nom": "Reforging (Forgemarks / Bloodvials)"
+    },
+    {
+      "effet": "Fractured = mod verrouillé (Fracturing Orb ou Reforging), ne peut pas être enlevé. Synthesised : implicites spéciaux selon la source de l'item — vérifier le tooltip, pas un levier de craft de base.",
+      "nom": "Fractured / Synthesised"
+    },
+    {
+      "effet": "Fin de craft seulement : résultat imprévisible, item ensuite verrouillé pour la currency normale.",
+      "nom": "Corruption (Vaal)"
+    }
+  ],
+  "desecration": {
+    "os": [
+      {
+        "nom": "Jawbone",
+        "pour": "Armes et quivers"
+      },
+      {
+        "nom": "Rib",
+        "pour": "Armure"
+      },
+      {
+        "nom": "Collarbone",
+        "pour": "Amulettes, anneaux, ceintures"
+      },
+      {
+        "nom": "Cranium",
+        "pour": "Jewels"
+      },
+      {
+        "nom": "Vertebrae",
+        "pour": "Waystones"
+      }
+    ],
+    "principe": "Un Abyssal Bone sur un Rare ajoute un mod Desecrated caché ; on le révèle au Well of Souls et on choisit 1 parmi 3 options (certaines ne rollent pas autrement). Les mods desecrated ne peuvent pas être fractured.",
+    "tiers": "Gnawed (items jusqu'à ilvl 64), Preserved (maps), Ancient (tout item, mod de niveau 40+ rapporté).",
+    "pourquoi_debutant": "Un mod bonus spécial, avec un choix parmi 3 : moins de hasard qu'un orb, et réversible avec l'Omen of Light si le choix est mauvais."
+  },
+  "essences": {
+    "familles_utiles_cyclone": [
+      {
+        "garanti": "Life. Greater : +(120-139) sur belt/body/casque/shield, +(100-119) sur amulet/bottes/gants. Perfect sur body armour : (8-10)% increased maximum Life.",
+        "nom": "Essence of the Body"
+      },
+      {
+        "garanti": "Accuracy sur arme martiale. Perfect : +2 niveaux Attack Skills (1 main) / +3 (2 mains, trap, crossbow).",
+        "nom": "Essence of Battle"
+      },
+      {
+        "garanti": "Attack Speed sur arme. Perfect : chance d'Onslaught on kill.",
+        "nom": "Essence of Haste"
+      },
+      {
+        "garanti": "Flat Physical Damage. Greater 2 mains : Adds (21-32) to (36-54) Physical Damage.",
+        "nom": "Essence of Abrasion"
+      },
+      {
+        "garanti": "% increased Armour, Evasion and Energy Shield sur armure. Greater : (68-79)%.",
+        "nom": "Essence of Enhancement"
+      },
+      {
+        "garanti": "Résistance garantie. Greater : +(31-35)% à la résistance visée sur armure/ceinture/jewellery. Perfect Insulation sur belt : (26-30)% of Fire Damage taken Recouped as Life.",
+        "nom": "Essences de résistance (Insulation/Thawing/etc.)"
+      },
+      {
+        "garanti": "Maximum Mana (moins prioritaire pour ce build).",
+        "nom": "Essence of the Mind"
+      }
+    ],
+    "principe": "Mod garanti selon la classe d'item. 19 familles x 4 tiers (Lesser, normale, Greater, Perfect) + essences spéciales/corrompues. 3 essences d'un tier = 1 du tier suivant au Forgemaster's Bench, jusqu'à Greater (pas de Perfect par cette recette).",
+    "tiers": [
+      {
+        "cible": "Magic -> Rare",
+        "effet": "Ajoute le mod garanti, basse range.",
+        "tier": "Lesser"
+      },
+      {
+        "cible": "Magic -> Rare",
+        "effet": "Ajoute le mod garanti, range moyenne.",
+        "tier": "Normale"
+      },
+      {
+        "cible": "Magic -> Rare",
+        "effet": "Ajoute le mod garanti, haute range (endgame).",
+        "tier": "Greater"
+      },
+      {
+        "cible": "Rare",
+        "effet": "Enlève 1 mod aléatoire, ajoute son mod spécial garanti. Omens of Sinistral/Dextral Crystallisation : le mod enlevé est un prefix/suffix.",
+        "tier": "Perfect"
+      },
+      {
+        "cible": "Rare",
+        "effet": "Comme Perfect, effet exclusif (ex. Hysteria : 30% Movement Speed sur bottes ; Essence of the Breach : +20% qualité max fractured sur anneau/amulette ; Essence of the Abyss ; Sanguar/Bloodbound depuis 1.0.1 : Corrupted Blood en suffix sur arme rare).",
+        "tier": "Spéciale / corrompue"
+      }
+    ],
+    "pourquoi_debutant": "L'essence, c'est l'anti-hasard : au lieu d'espérer le bon mod, tu le garantis. C'est l'outil principal pour un débutant."
+  },
+  "note": "Base de données des matériaux et mécaniques de craft PoE2. Chaque fait vient des sources listées dans SOURCES.md ; en cas de doute, le tooltip en jeu fait foi. Les prix ne sont pas inclus (ils bougent) : à ajouter via l'API trade plus tard.",
+  "omens": {
+    "liste": [
+      {
+        "avec": "Exalted Orb",
+        "effet": "Ajoute seulement un prefix / suffix.",
+        "nom": "Omen of Sinistral / Dextral Exaltation"
+      },
+      {
+        "avec": "Exalted Orb",
+        "effet": "Ajoute 2 mods au lieu d'1.",
+        "nom": "Omen of Greater Exaltation"
+      },
+      {
+        "avec": "Exalted Orb",
+        "effet": "Consomme la qualité catalyst pour favoriser ce type de mod.",
+        "nom": "Omen of Catalysing Exaltation"
+      },
+      {
+        "avec": "Exalted Orb",
+        "effet": "Ajoute un mod du même type qu'un mod déjà présent.",
+        "nom": "Omen of Homogenising Exaltation"
+      },
+      {
+        "avec": "Chaos Orb",
+        "effet": "Enlève le mod de plus bas niveau requis (protège les bons mods).",
+        "nom": "Omen of Whittling"
+      },
+      {
+        "avec": "Chaos Orb",
+        "effet": "Enlève seulement un prefix / suffix (le nouveau mod peut tomber des deux côtés).",
+        "nom": "Omen of Sinistral / Dextral Erasure"
+      },
+      {
+        "avec": "Orb of Annulment",
+        "effet": "Enlève seulement un prefix / suffix.",
+        "nom": "Omen of Sinistral / Dextral Annulment"
+      },
+      {
+        "avec": "Orb of Annulment",
+        "effet": "Enlève 2 mods.",
+        "nom": "Omen of Greater Annulment"
+      },
+      {
+        "avec": "Orb of Annulment",
+        "effet": "Enlève seulement un mod Desecrated (re-tenter la desecration sans toucher au reste).",
+        "nom": "Omen of Light"
+      },
+      {
+        "avec": "Perfect/corrupted Essence ou Alloy",
+        "effet": "Le mod enlevé est un prefix / suffix.",
+        "nom": "Omen of Sinistral / Dextral Crystallisation"
+      },
+      {
+        "avec": "Regal Orb",
+        "effet": "Le mod ajouté est un prefix / suffix.",
+        "nom": "Omen of Sinistral / Dextral Coronation"
+      },
+      {
+        "avec": "Orb of Alchemy",
+        "effet": "Roll le maximum de prefixes / suffixes.",
+        "nom": "Omen of Sinistral / Dextral Alchemy"
+      },
+      {
+        "avec": "Desecration (os)",
+        "effet": "Le mod desecrated va du côté prefix / suffix.",
+        "nom": "Omen of Sinistral / Dextral Necromancy"
+      },
+      {
+        "avec": "Révélation au Well of Souls",
+        "effet": "Reroll les 3 choix offerts, une fois.",
+        "nom": "Omen of Abyssal Echoes"
+      },
+      {
+        "avec": "Desecration",
+        "effet": "Remplace tout par jusqu'à 6 mods cachés et corrompt l'item. Extrême.",
+        "nom": "Omen of Putrefaction"
+      },
+      {
+        "avec": "Desecration (arme ou jewellery)",
+        "effet": "Garantit un mod Ulaman / Amanamu / Kurgal respectivement.",
+        "nom": "Omen of the Sovereign / the Liege / the Blackblooded"
+      }
+    ],
+    "principe": "Consommable activé dans l'inventaire : modifie la prochaine currency correspondante, puis est consommé. Sinistral = prefix, Dextral = suffix.",
+    "pourquoi_debutant": "L'omen, c'est le volant : il dit à ton prochain orb de quel côté travailler (prefix ou suffix), pour ne pas gaspiller un orb cher du mauvais côté."
+  },
+  "orbs": [
+    {
+      "cible": "Normal",
+      "effet": "Devient Magic avec 1 mod aléatoire.",
+      "nom": "Orb of Transmutation",
+      "variantes": "Greater (mod niveau min 44) / Perfect (niveau min 70).",
+      "pourquoi_debutant": "Le premier pas, presque gratuit : tu testes la base avant de dépenser quoi que ce soit de cher."
+    },
+    {
+      "cible": "Magic",
+      "effet": "Ajoute 1 mod aléatoire (max 2 sur un Magic).",
+      "nom": "Orb of Augmentation",
+      "variantes": "Greater (44) / Perfect (70).",
+      "pourquoi_debutant": "Le deuxième test pas cher : si les 2 mods Magic sont bons, l'item mérite de passer Rare."
+    },
+    {
+      "cible": "Magic",
+      "effet": "Devient Rare, garde ses mods, en ajoute 1 aléatoire.",
+      "nom": "Regal Orb",
+      "variantes": "Greater (niveau min 35) / Perfect (50). Omens of Sinistral/Dextral Coronation : force prefix/suffix.",
+      "pourquoi_debutant": "Le passage au rare quand tu n'as pas d'essence utile ; le mod ajouté est au hasard, donc seulement sur une bonne base magique."
+    },
+    {
+      "cible": "Normal ou Magic",
+      "effet": "Devient Rare avec 4 mods aléatoires ; les mods existants ne sont PAS gardés.",
+      "nom": "Orb of Alchemy",
+      "variantes": "Omens of Sinistral/Dextral Alchemy : max de prefixes/suffixes.",
+      "pourquoi_debutant": "Un raccourci tout au hasard : 4 mods d'un coup, mais aucun contrôle. Pour tester des bases, pas pour un craft précis."
+    },
+    {
+      "cible": "Rare",
+      "effet": "Ajoute 1 mod aléatoire (max 6).",
+      "nom": "Exalted Orb",
+      "variantes": "Greater/Perfect = niveau minimum de mod. Omens : Sinistral/Dextral Exaltation (côté forcé), Greater Exaltation (2 mods), Catalysing Exaltation (consomme la qualité catalyst pour favoriser ce type de mod), Homogenising Exaltation (même type qu'un mod existant).",
+      "pourquoi_debutant": "Pour remplir les places libres d'un Rare déjà bon ; avec un omen, tu choisis le côté et tu réduis le hasard."
+    },
+    {
+      "cible": "Rare",
+      "effet": "Enlève 1 mod aléatoire, en ajoute 1 nouveau aléatoire.",
+      "nom": "Chaos Orb",
+      "variantes": "Greater/Perfect = niveau minimum du nouveau mod. Omens : Whittling (enlève le mod de plus bas niveau), Sinistral/Dextral Erasure (enlève un prefix/suffix).",
+      "pourquoi_debutant": "Pour corriger UN mauvais mod sur un item presque fini ; dangereux si plusieurs bons mods peuvent partir à sa place."
+    },
+    {
+      "cible": "Magic ou Rare",
+      "effet": "Enlève 1 mod aléatoire.",
+      "nom": "Orb of Annulment",
+      "variantes": "Omens : Sinistral/Dextral Annulment (côté forcé), Greater Annulment (2 mods), Omen of Light (enlève seulement un mod Desecrated).",
+      "pourquoi_debutant": "Pour libérer une place occupée par un mauvais mod ; avec un omen, tu vises le côté ou le mod desecrated."
+    },
+    {
+      "cible": "Tout item",
+      "effet": "Reroll les valeurs numériques des mods existants. Ne change pas quels mods sont là. Depuis 1.0.1, met aussi à jour les anciennes ranges de dégâts des anneaux/amulettes.",
+      "nom": "Divine Orb",
+      "pourquoi_debutant": "Seulement à la fin, quand les bons mods sont là mais leurs chiffres sont bas ; ça ne change pas quels mods tu as."
+    },
+    {
+      "cible": "Tout item",
+      "effet": "Modifie l'item de façon imprévisible et le Corrompt : plus modifiable par la currency normale après. Étape finale seulement.",
+      "nom": "Vaal Orb",
+      "pourquoi_debutant": "Le pari final : ça peut améliorer ou ruiner, et après l'item est verrouillé. Jamais au milieu d'un craft."
+    },
+    {
+      "cible": "Rare avec au moins 4 mods fracturables, aucun déjà fractured",
+      "effet": "Verrouille 1 mod aléatoire en permanence (fractured) : il ne peut plus être enlevé. Les mods Desecrated ne peuvent pas être fractured.",
+      "nom": "Fracturing Orb",
+      "pourquoi_debutant": "Pour protéger ton meilleur mod avant les étapes risquées ; mais le mod verrouillé est choisi au hasard."
+    },
+    {
+      "cible": "Arme martiale, wand, staff ou armure",
+      "effet": "Ajoute un Augment Socket (pour rune / soul core / idol). Les gros items (body armour, crossbow) peuvent en avoir 2.",
+      "nom": "Artificer's Orb",
+      "pourquoi_debutant": "Un bonus sûr : un socket de plus pour une rune, sans toucher aux mods."
+    },
+    {
+      "cible": "Équipement avec augments",
+      "effet": "Détruit l'équipement pour récupérer ses augments non Socket-bound. Les Socket-bound restent perdus avec l'item.",
+      "nom": "Orb of Extraction",
+      "pourquoi_debutant": "Pour récupérer une rune chère d'un item que tu abandonnes, au prix de détruire l'item."
+    },
+    {
+      "cible": "Équipement ou jewel déjà Corrupted",
+      "effet": "Modifie l'item corrompu, ou le détruit. Très risqué.",
+      "nom": "Architect's Orb",
+      "pourquoi_debutant": "Dernier recours sur un item corrompu raté ; ça peut aussi le détruire."
+    },
+    {
+      "cible": "Normal",
+      "effet": "Chance de transformer en Unique de la même base (shards : 10 = 1 orb).",
+      "nom": "Orb of Chance",
+      "pourquoi_debutant": "Un billet de loterie pas cher sur une base d'unique que tu veux."
+    },
+    {
+      "cible": "-",
+      "effet": "Transmutation, Chance, Regal et Artificer's Shards : 10 shards = 1 orb complet.",
+      "nom": "Shards",
+      "pourquoi_debutant": "Des morceaux d'orbs : 10 morceaux = 1 orb complet, rien à décider."
+    }
+  ],
+  "patch": "1.0.0 / 1.0.1 (Conquerors of Wraeclast)",
+  "qualite_sockets_catalysts": {
+    "catalysts": "Qualité de jewellery par type de mod (catalysts) : bonifie les mods du type visé ; consommée par l'Omen of Catalysing Exaltation. Vérifier le type exact en jeu avant d'appliquer.",
+    "qualite": "Qualité sur armes/armures (currency de qualité type whetstone/scrap selon la classe) ; jusqu'à 50% rapporté en 1.0 avec les bons moyens — vérifier le tooltip. Essence of the Breach : +20% qualité max (fractured) sur anneau/amulette.",
+    "sockets": "Artificer's Orb = +1 Augment Socket (arme martiale/wand/staff/armure) ; body armour et crossbow peuvent en avoir 2 ; les maps haut tier peuvent rarement dropper un socket au-dessus du max habituel."
+  },
+  "regles_de_base": {
+    "pas_de_bench": "Pas de crafting bench façon PoE1 : on applique la currency directement sur l'item.",
+    "prefixe_suffix": "Sinistral = prefix, Dextral = suffix (omens). Savoir de quel côté est un mod est la clé du craft orienté.",
+    "rarete": "Normal (0 mod) -> Magic (max 2 mods : 1 prefix + 1 suffix) -> Rare (max 6 mods : 3 prefixes + 3 suffixes).",
+    "recombinator": "ABSENT du jeu : retiré en 0.5.0, pas revenu en 1.0. Ne pas bâtir de recettes dessus."
+  },
+  "runes_soul_cores": {
+    "principe": "Augments dans les Augment Sockets (Artificer's Orb). L'effet dépend du type d'item : même rune, bonus différent en arme vs armure. Familles de base en 4 tiers : Lesser, normale (niv. 15), Greater (30), Perfect (50). Jewellery/flasks/charms : pas de sockets.",
+    "utiles_cyclone": [
+      {
+        "effet": "Arme martiale : % increased Physical Damage (Perfect 20%). Armure : % increased Armour/Evasion/ES (Perfect 20%).",
+        "nom": "Iron Rune"
+      },
+      {
+        "effet": "Armure : +maximum Life (Perfect +90). Arme martiale : leech % du Physical Damage as Life (Perfect 8%).",
+        "nom": "Body Rune"
+      },
+      {
+        "effet": "Résistance élémentaire en armure / dégâts élémentaires ajoutés en arme (selon tier).",
+        "nom": "Desert / Glacial / Storm Rune"
+      },
+      {
+        "effet": "Dextérité.",
+        "nom": "Adept Rune"
+      },
+      {
+        "effet": "Effets spéciaux nommés (Jiquani, Xopec, etc.), souvent Limit 1 ; vérifier le tooltip par slot.",
+        "nom": "Soul Cores"
+      },
+      {
+        "effet": "Autres familles d'augments, effets par slot ; vérifier le tooltip.",
+        "nom": "Idols / Abyssal Eyes"
+      }
+    ],
+    "pourquoi_debutant": "Des bonus sûrs et prévisibles dans les sockets, à mettre à la fin quand les mods sont réglés."
+  },
+  "verifie_le": "2026-12-29"
+}

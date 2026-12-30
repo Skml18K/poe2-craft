@@ -1,0 +1,8 @@
+Item Class: Daggers
+Rarity: Magic
+Spectral Kris of Evisceration
+--------
+Item Level: 82
+--------
+Adds 40 to 85 Chaos Damage
+18% increased Attack Speed

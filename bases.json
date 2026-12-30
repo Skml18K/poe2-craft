@@ -1,0 +1,139 @@
+{
+ "note": "Bases blanches (normales) : quoi en faire. Seuils = réglages ajustables, pas des valeurs officielles. Faits vérifiés 29 déc. 2026 : l'item level décide des tiers de mods possibles ; top movement speed bottes = ilvl 82, top résistances = 81-82, amulettes blanches ilvl 75+ pour +3 niveaux de skills (voir PLAN.md).",
+ "reglages": {
+  "ilvl_min_craft_endgame": 82,
+  "ilvl_min_bijou": 75,
+  "qualite_interessante": 10
+ },
+ "par_piece": {
+  "epee-2m": {
+   "classes": [
+    "Two Hand Swords"
+   ],
+   "bases": [],
+   "ilvl_min": 82,
+   "pourquoi_base": "une épée à deux mains, c'est l'arme de ton build"
+  },
+  "bottes": {
+   "classes": [
+    "Boots"
+   ],
+   "bases": [],
+   "ilvl_min": 82,
+   "pourquoi_base": "des bottes pour ton build (vise Armour/Evasion, pas Energy Shield)"
+  },
+  "anneau": {
+   "classes": [
+    "Rings"
+   ],
+   "bases": [
+    "Iron Ring"
+   ],
+   "ilvl_min": 75,
+   "pourquoi_base": "l'Iron Ring donne des dégâts physiques plats en implicite, ce que ton build veut"
+  },
+  "gants": {
+   "classes": [
+    "Gloves"
+   ],
+   "bases": [],
+   "ilvl_min": 82,
+   "pourquoi_base": "des gants pour ton build (vise Armour/Evasion)"
+  },
+  "casque": {
+   "classes": [
+    "Helmets"
+   ],
+   "bases": [],
+   "ilvl_min": 82,
+   "pourquoi_base": "un casque pour ton build (vise Armour/Evasion)"
+  },
+  "armure": {
+   "classes": [
+    "Body Armours"
+   ],
+   "bases": [],
+   "ilvl_min": 82,
+   "pourquoi_base": "une armure pour ton build (vise Armour/Evasion)"
+  },
+  "amulette": {
+   "classes": [
+    "Amulets"
+   ],
+   "bases": [
+    "Stellar Amulet",
+    "Solar Amulet"
+   ],
+   "ilvl_min": 75,
+   "pourquoi_base": "Stellar (+ tous les attributs) ou Solar (+ Spirit), les bases visées par ton build"
+  },
+  "ceinture": {
+   "classes": [
+    "Belts"
+   ],
+   "bases": [
+    "Heavy Belt",
+    "Plate Belt"
+   ],
+   "ilvl_min": 82,
+   "pourquoi_base": "Heavy Belt ou Plate Belt, les bases visées par ton build"
+  }
+ },
+ "bases_recherchees": [
+  {
+   "base": "Gold Amulet",
+   "ilvl_min": 75,
+   "pourquoi": "l'implicite de item rarity (item rarity) est très demandé, et à ilvl 75+ elle peut rouler +3 niveaux de skills"
+  },
+  {
+   "base": "Solar Amulet",
+   "ilvl_min": 75,
+   "pourquoi": "l'implicite +Spirit sert aux builds minions et autres, et à ilvl 75+ elle peut rouler +3 niveaux de skills"
+  },
+  {
+   "base": "Stellar Amulet",
+   "ilvl_min": 75,
+   "pourquoi": "l'implicite +tous les attributs sert à plein de builds, et à ilvl 75+ elle peut rouler +3 niveaux de skills"
+  },
+  {
+   "base": "Amber Amulet",
+   "ilvl_min": 75,
+   "pourquoi": "base d'amulette recherchée pour le craft à ilvl 75+ (+3 niveaux de skills possible)"
+  },
+  {
+   "base": "Gold Ring",
+   "ilvl_min": 75,
+   "pourquoi": "l'implicite de item rarity est recherché par les crafteurs"
+  },
+  {
+   "base": "Prismatic Ring",
+   "ilvl_min": 75,
+   "pourquoi": "l'implicite de résistances élémentaires est recherché par les crafteurs"
+  },
+  {
+   "base": "Unset Ring",
+   "ilvl_min": 75,
+   "pourquoi": "le socket de skill supplémentaire est recherché par certains builds"
+  },
+  {
+   "base": "Vile Robe",
+   "ilvl_min": 82,
+   "pourquoi": "base Energy Shield de haut niveau recherchée par les builds caster/ES"
+  },
+  {
+   "base": "Warlord Cuirass",
+   "ilvl_min": 82,
+   "pourquoi": "base Armour de haut niveau (niveau 80) recherchée pour le craft endgame"
+  },
+  {
+   "base": "Sekhema Sandals",
+   "ilvl_min": 82,
+   "pourquoi": "base de bottes recherchée ; à ilvl 82 le top tier de movement speed (35%) peut rouler"
+  },
+  {
+   "base": "Ancestral Tiara",
+   "ilvl_min": 82,
+   "pourquoi": "base de casque Energy Shield recherchée par les builds caster/ES"
+  }
+ ]
+}

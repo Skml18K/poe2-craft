@@ -1,0 +1,7 @@
+Item Class: Amulets
+Rarity: Normal
+Gold Amulet
+--------
+Item Level: 78
+--------
+14% increased Rarity of Items found (implicit)

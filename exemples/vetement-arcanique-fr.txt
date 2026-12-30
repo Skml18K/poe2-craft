@@ -1,0 +1,14 @@
+Classe d'objet: Armures de corps
+Rareté: Magique
+Vêtement arcanique Denté de l'Ours polaire
+--------
+Bouclier d'énergie: 138
+--------
+Prérequis: Niveau 73, 121 Int
+--------
+Niveau de l'objet: 78
+--------
++1 au nombre maximum d'Infusions élémentaires (implicite)
+--------
+Les Épines ont 41 à 68 Dégâts Physiques
++33% à la Résistance au froid

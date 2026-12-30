@@ -1,0 +1,512 @@
+OVERLAY DE CRAFT PATH OF EXILE 2
+================================
+
+CLÉ EN MAIN : tu n'as pas à ouvrir douze mille pages ni à te promener
+partout. L'application contient elle-même l'information (crafting,
+builds, bases, quoi crafter pour revendre) et te guide étape par étape,
+avec le pourquoi, en langage simple. Depuis MK4 à MK14, même le prix de
+vente est intégré, comme Awakened PoE Trade : l'application est
+connectée à PoE Trade en permanence et affiche le prix estimé et les
+annonces comparables directement dans son panneau Prix, sous le
+verdict, sans ouvrir le navigateur.
+
+Pensé pour être facile même si tu n'as JAMAIS fait de crafting dans PoE2 :
+à chaque étape, l'application te dit quel matériau utiliser, à quel
+moment, et surtout POURQUOI on l'utilise, en langage simple. Tu n'as pas
+besoin de connaître les prefixes, les suffixes ni les orbs par cœur :
+suis le verdict affiché.
+
+CE QUE ÇA FAIT
+--------------
+Tu choisis ton build et la pièce que tu craftes (Two Hand Sword, Boots,
+Helmet...). Ton jeu est en français : l'application comprend le texte
+copié en français (et en anglais), mais les noms d'items, de mods,
+d'Essences et d'orbs affichés dans l'application restent en anglais,
+comme tu l'as demandé ; les explications sont en français.
+Pendant ton craft, tu copies ton item dans le jeu et l'overlay te dit :
+  - CONTINUER : la marche à suivre complète, numérotée, directement
+    dans la boîte de verdict (MK7) : quel omen exactement par son
+    nom anglais (Omen of Sinistral Exaltation pour un prefix, Omen
+    of Dextral Exaltation pour un suffix), dans quel ordre
+    l'activer puis utiliser quel orb, quel mod on espère, relire
+    l'item avec Ctrl+C + Insert après chaque étape, et quand
+    arrêter. Plus besoin d'ouvrir une autre section.
+    Et si l'item ne vaut pas l'investissement (mods actuels peu
+    recherchés, mod obligatoire manquant), l'application te le dit
+    honnêtement et recommande de vendre tel quel au lieu d'un
+    CONTINUER automatique juste parce qu'il reste de la place.
+  - VENDRE    : ça ne vaut plus la peine d'investir, et pourquoi
+  - RÉUSSI    : les mods obligatoires sont là, finitions possibles
+  - CRAFTER POUR REVENDRE / VENDRE TEL QUEL : si l'item n'est pas pour
+    ton build mais qu'il vaut quelque chose pour d'autres joueurs
+    (28 cibles de revente couvertes : armes des builds populaires,
+    Boots movement speed, anneaux, etc.), avec les étapes et le pourquoi
+  - UNIQUE RECHERCHE / UNIQUE COMMUN / UNIQUE A VERIFIER : si tu copies
+    un item Unique, l'application te dit s'il fait partie des uniques
+    recherchés qui se vendent pour de gros prix (30 couverts :
+    Temporalis, Headhunter, Mageblood, Voices...), pourquoi, quels
+    rolls comptent sur TA copie, et quoi vérifier avant de vendre.
+    Ne vends jamais un unique recherché au vendeur : vérifie son prix
+    sur le site de trade officiel d'abord.
+
+L'application lit seulement le texte que TU copies. Elle ne clique rien,
+ne tape rien dans le jeu, ne surveille rien en continu.
+
+CODE COULEUR (MK2)
+------------------
+- ROUGE = obligatoire : les mods obligatoires de ton build et des
+  cibles de revente (la ligne complète du mod est en rouge), plus les
+  avertissements à ne pas manquer (ex. « Ne le vends surtout pas au
+  vendeur », « Avant de vendre : », « Arrête de dépenser des orbs »).
+- BLEU PÂLE = bonus : les mods bonus, agréables à avoir mais pas
+  obligatoires (ligne complète en bleu pâle), et le mot « bonus »
+  dans les explications.
+La légende « rouge = obligatoire • bleu pâle = bonus » reste visible
+sous la box verdict, dans toutes les sections. Le reste du texte
+reste blanc : si c'est coloré, c'est que ça compte.
+
+TON JEU EN FRANÇAIS (MK3)
+-------------------------
+Trouvé le 29 décembre au soir grâce à ton test de collage : ton jeu
+copie en français (« Rareté: Normal / Espadon / Niveau de l'objet:
+78 ») et l'application cherchait l'anglais, donc elle rejetait tout.
+MK3 comprend les deux langues : étiquettes, raretés (Normal, Magique,
+Rare, Unique), classes d'objets, bases connues, uniques recherchés
+(ex. Chasseur de têtes = Headhunter) et les mods principaux (dégâts
+physiques, vie maximale, résistances, vitesse de déplacement, esprit,
+attributs, niveaux d'aptitudes...). L'affichage des noms reste en
+anglais. Limite honnête : un mod français rare ou une base/un unique
+hors des listes connues peut ne pas être reconnu ; dans ce cas le
+verdict le dit (ex. UNIQUE A VERIFIER) au lieu d'inventer, et une
+capture de la box suffit pour que je l'ajoute.
+
+SI LA LECTURE NE DONNE RIEN (MK3)
+---------------------------------
+Le titre de la fenêtre dit « MK14 » : c'est comme ça que tu sais que
+c'est bien la nouvelle copie qui roule. Et une lecture qui échoue ne
+se tait plus jamais : le bandeau en haut devient rouge et la box
+verdict dit exactement lequel de ces cas c'est :
+- « PRESSE-PAPIERS VIDE » : le Ctrl+C du jeu n'a rien copié (ou le
+  presse-papiers a été vidé depuis). Souris SUR l'item, tooltip
+  visible, Ctrl+C sans cliquer, puis Insert/F10 tout de suite.
+- « PAS UN ITEM PoE2 DANS LE PRESSE-PAPIERS » : il y a du contenu,
+  mais pas un item du jeu. La box montre la longueur et les
+  premières lignes du contenu réel lu : si ça ne vient pas du jeu,
+  le Ctrl+C n'a pas copié ; si ça vient du jeu, envoie une capture.
+- « PRESSE-PAPIERS ILLISIBLE EN TEXTE » : vide, image, ou détenu
+  par un autre programme. Refais Ctrl+C puis Insert tout de suite.
+- « ERREUR D'ANALYSE » : l'item a été copié mais l'application a
+  planté dessus. L'erreur est écrite en rouge dans la box : envoie
+  une capture, c'est un bug à corriger de mon bord, pas de ta faute.
+Dans tous les cas, une capture de la box verdict suffit pour qu'on
+sache quoi réparer.
+
+INSTALLATION (une seule fois)
+-----------------------------
+1. Installe Python depuis https://www.python.org/downloads/
+   IMPORTANT : coche la case « Add python.exe to PATH » pendant
+   l'installation. (tkinter, la fenêtre, est inclus avec Python.)
+2. Garde tous les fichiers de ce dossier ensemble, au même endroit.
+
+LANCEMENT
+---------
+Double-clique sur LANCER.bat. Une fenêtre sombre apparaît : c'est
+l'overlay. Elle reste toujours au-dessus du jeu ; déplace-la où tu veux
+(en jeu, mets PoE2 en « Windowed Fullscreen » pour la voir par-dessus).
+
+IMPORTANT : lance l'overlay UNE seule fois. Si une autre copie est
+déjà ouverte (même cachée avec Home), c'est elle qui détient les
+touches, et la nouvelle copie ne répondra pas au clavier. Dans ce
+cas, l'application te l'écrit en rouge en haut de la fenêtre : ferme
+toute autre copie (voir « SI ÇA NE MARCHE PAS » plus bas), puis
+relance une seule fois.
+
+LES TOUCHES
+-----------
+- Insert : lire l'item copié (après Ctrl+C dans le jeu) et afficher
+  le verdict. (F10 et le 0 du pavé numérique font la même chose.)
+- Home : cacher l'overlay / le ramener, quand tu veux, sans le fermer.
+  (F11 et le . du pavé numérique aussi.)
+  Pendant qu'il est caché, Insert le ramène tout seul avec le verdict.
+- Pourquoi pas F8/F9 ? Sur ton clavier, ce sont des touches média :
+  F8 tout court ne faisait rien et Fn+F8 partait la musique
+  (constaté le 29 décembre 2026). Insert et Home se pèsent d'un
+  doigt, sans Fn, sans Shift, sans Alt.
+- Changer les touches : elles sont en haut du fichier overlay.py
+  (TOUCHES_LIRE et TOUCHES_CACHER), faciles à modifier.
+
+LES SECTIONS (intuitif, pas de long scroll)
+-------------------------------------------
+En haut de la fenêtre, le VERDICT reste toujours visible, peu importe
+la section ouverte. En dessous, 6 boutons de section :
+  1. Mon craft    : ton build, la pièce que tu craftes, les mods
+                    cibles et les étapes dans l'ordre, avec le pourquoi.
+                    C'est aussi là que tu peux coller le texte d'un item.
+  2. Revente      : les 28 cibles à crafter pour revendre. Clique une
+                    cible pour voir les mods qui font la valeur et les
+                    étapes.
+  3. Uniques      : les uniques recherchés (gros prix) et les communs.
+                    Clique un nom pour voir pourquoi il est recherché et
+                    quels rolls comptent.
+  4. Items blancs : quoi faire d'une base Normal ramassée par ton loot
+                    filter, et les bases recherchées par d'autres builds.
+  5. Matériaux    : Orbs, Essences, Omens, Desecration, Runes... Choisis
+                    une catégorie, clique un matériau : effet et pourquoi.
+  6. Idols (bientôt) : la future section qui dira quelle map faire pour
+                    trouver tel Idol. Pas encore construite.
+Chaque section est courte : une petite liste, tu cliques, le détail
+s'affiche en dessous. Pas de page qui scroll sans fin.
+- Mise en page qui ne coupe jamais rien (MK13, ton retour : tu ne
+  voyais plus la troisième zone avec ton build, quelle arme, quels
+  gants) : verdict en haut, prix et file au milieu, sections en bas
+  avec une hauteur minimale garantie, et les boutons du bas toujours
+  visibles, à la taille de base 640x900 comme en plein écran. Quand
+  la marche à suivre, la file ou les annonces dépassent leur boîte,
+  le texte défile DANS sa boîte avec la barre de défilement à droite
+  (ou la molette dessus) au lieu de pousser Mon craft hors fenêtre.
+  Même l'alerte rouge du haut est bornée à deux lignes défilantes.
+  Le texte garde ses tailles approuvées : c'est la répartition de la
+  hauteur qui change, pas la lisibilité.
+
+UTILISATION, ÉTAPE PAR ÉTAPE
+----------------------------
+1. Section « Mon craft » : choisis ton build et la pièce que tu es en
+   train de crafter.
+2. Dans le jeu, passe la souris sur ton item et appuie sur Ctrl+C.
+   (Le jeu copie le texte complet de l'item, ça ne se voit pas.)
+3. Appuie sur Insert. L'overlay lit l'item copié, affiche le verdict en
+   haut, et ouvre tout seul la section qui correspond (un Unique ouvre
+   « Uniques », un item de revente ouvre « Revente », etc.).
+   - Si Insert ne répond pas, clique le bouton « Lire l'item copié ».
+4. Fais l'étape conseillée dans le jeu (ex. appliquer l'Essence),
+   puis refais Ctrl+C + Insert : le verdict se met à jour après chaque orb.
+5. Quand ça dit VENDRE, arrête d'investir sur cet item : vends-le tel
+   quel ou recycle-le, et repars d'une base propre. Le pourquoi est
+   écrit sous le verdict.
+6. Tu veux l'écran libre ? Home cache l'overlay, Home encore le ramène.
+   (Bouton « Cacher (Home) » en bas de la fenêtre aussi.)
+
+PRIX CONNECTÉ À POE TRADE (MK4, panneau intégré MK5, recherche étroite MK6)
+------------------------------
+Demandes de Sebastien le 29 décembre au soir : « Verdict vendre...
+mais il me donne pas le montant. Combien je peux le vendre? »,
+« Faut que ça soit connecté avec POE Trade tout le temps. En
+permanence. », et si un item déjà bon peut se vendre beaucoup plus
+cher une fois crafté, l'application doit dire quoi faire.
+
+- Indicateur permanent : « ● Connecté à PoE Trade » en vert.
+  En limite du site (trop de demandes), il dit en orange
+  « ● Limite PoE Trade : reprise X min Y s » avec le compte à
+  rebours qui descend : ce n'est PAS une déconnexion, et la
+  vérification repart toute seule à zéro. « ● Hors ligne » en
+  rouge veut dire une vraie absence de connexion, seulement.
+  Vérifié légèrement toutes les 60 secondes, sans spammer le
+  site, et aucun contrôle pendant que la file travaille.
+- Dès que tu lis un item (Ctrl+C + Insert), peu importe le verdict
+  — rare, magique, unique ou blanc — le panneau Prix vert sous le
+  verdict se remplit TOUT SEUL, sans rien cliquer et sans ouvrir le
+  navigateur : prix suggéré en gros, fourchette, nombre d'annonces,
+  et la liste des annonces comparables les moins chères (prix,
+  vendeur, mods clés en anglais), depuis les annonces RÉELLES en
+  ligne de PoE Trade (league Conquerors of Wraeclast, changeable en
+  haut de overlay.py, LIGUE_PRIX). Les fausses annonces (prix
+  aberrant, devise farfelue) sont écartées et le nombre écarté est
+  dit. Le prix affiché se rafraîchit tout seul toutes les
+  3 minutes, seulement si la file est vide et le quota du site
+  le permet : il ne vole jamais la place d'un nouvel item.
+- File de vérification (MK10, ton idée de vidage de sacoche) :
+  lis tes items un après l'autre, le verdict s'affiche tout de
+  suite, et chaque prix part en file dans le panneau Prix
+  (en cours, en attente, résultats prêts avec verdict
+  et prix suggéré). Mets les items en attente de côté dans ton
+  stash et continue de vider ta sacoche : l'application vérifie
+  en arrière-plan au rythme permis par PoE Trade (rafale de
+  4 recherches, puis 1 toutes les 12 secondes, sous les limites
+  du site), sans te bloquer item par item. Un même item relu ne
+  relance pas de recherche (doublons fusionnés, cache 3 minutes).
+  Le prix une fois fini et les matériaux passent après les
+  nouveaux items. File pleine à 12 items : c'est écrit en rouge,
+  le verdict reste valable, relis l'item quand la file baisse.
+- Identification sans ambiguïté (MK11) : partout où un item est
+  nommé, tu vois son numéro stable de session, son nom ANGLAIS
+  d'abord, le nom français lu entre parenthèses, sa rareté et son
+  ilvl. Exemple : « #1 · Whirling Crusher (Écraseur
+  tourbillonnant) — Rare, ilvl 77 ». Dans la file et le panneau
+  Prix, deux mods repères suivent pour retrouver l'item exact dans
+  ton stash. Le même item garde le même numéro en attente, en
+  cours, prêt et au rafraîchissement. Si le nom anglais complet
+  n'est pas connu, la base anglaise reconnue passe en premier avec
+  le nom lu ; sinon c'est écrit « nom anglais inconnu ». Aucune
+  traduction n'est inventée. Les mods du verdict sont en anglais
+  d'abord, avec le français lu en secondaire.
+- MK6 : la recherche commence ÉTROITE (ta base précise + tes mods),
+  comme Awakened PoE Trade, et s'élargit par étapes seulement s'il
+  y a trop peu d'annonces ; le panneau dit le niveau utilisé
+  (« recherche précise » ou « recherche élargie »). Toutes les
+  devises s'affichent telles qu'annoncées (même 1 Orb of
+  Augmentation pour un item Magic ordinaire) : s'il existe des
+  annonces, le panneau montre les moins chères, jamais un panneau
+  vide qui te renvoie au navigateur.
+- Plein écran permis (MK8, ton choix) : bouton Maximiser ou
+  double-clic sur la barre de titre, comme n'importe quelle
+  fenêtre. Et le texte GROSSIT avec la fenêtre : au-delà de la
+  taille de base 640x900, toutes les écritures (verdict, marche à
+  suivre, panneau Prix, sections, boutons) augmentent en douceur
+  pour rester lisibles et remplir l'écran, sans devenir géantes.
+  En plein écran sur ton écran très large, le texte du verdict
+  passe de 13 à 23. À la taille de base, rien ne change : ce sont
+  les tailles que tu as approuvées. Home cache la fenêtre et la
+  ramène comme elle était : plein écran si elle était plein écran.
+- Nouveau look (MK9, ton oui après la comparaison avec
+  Mobalytics) : fond sombre bleuté, cartes douces aux coins
+  arrondis, texte blanc cassé, boutons arrondis avec la section
+  active bien visible, et les boîtes verdict et Prix prennent la
+  hauteur de leur contenu au lieu de gros blocs vides. Le rouge
+  obligatoire et le bleu pâle bonus ne changent pas.
+- Curseur de transparence (MK9) : sous la légende, glisse le
+  curseur « Transparence » pour monter ou descendre l'opacité de
+  toute la fenêtre, de 70 % (plus transparent, on voit le jeu au
+  travers) à 100 % (opaque). Défaut 94 %. La valeur s'affiche à
+  côté du curseur, ça s'applique tout de suite, et ton choix est
+  mémorisé pour le prochain lancement. Le minimum est 70 % pour
+  que le texte reste lisible même par-dessus une map claire.
+- Item déjà bon mais incomplet : l'application montre AUSSI le prix
+  estimé une fois fini (annonces avec le mod manquant), les étapes
+  de craft précises dans le verdict (matériau, ordre, pourquoi), le
+  coût approximatif des matériaux, et si c'est un pari (mod
+  aléatoire, risque) ou une amélioration ciblée. Si le gain estimé
+  est faible, elle te dit honnêtement de vendre tel quel.
+- Petit bouton « PoE Trade ↗ » en haut du panneau : repli
+  secondaire seulement, il ouvre la recherche pré-remplie dans ton
+  navigateur si tu veux quand même y aller. Le chemin normal, c'est
+  le panneau dans l'application.
+- Il faut INTERNET pour les prix. Sans connexion, l'indicateur passe
+  au rouge et le panneau Prix le dit clairement ; tout le reste
+  (verdicts, crafting, sections) marche hors ligne comme avant.
+- Lecture seule : l'application lit les annonces publiques, elle ne
+  clique rien dans le jeu, n'achète rien, ne met rien en vente. Tu
+  mets l'item en vente toi-même, au prix suggéré.
+- Jamais de prix inventé : aucune annonce comparable, pas
+  d'Internet, ou limite du site = message clair au lieu d'un
+  chiffre. Si la limite tombe quand même, les annonces déjà
+  trouvées restent affichées, la file attend le compte à
+  rebours sans toucher au réseau, puis reprend toute seule
+  dans l'ordre.
+
+FICHIERS DU DOSSIER
+-------------------
+- LANCER.bat    : double-clic pour démarrer
+- overlay.py    : la fenêtre overlay
+- moteur.py     : le moteur de décision (verdicts + pourquoi)
+- prix.py       : le prix connecté à PoE Trade (lecture seule)
+- builds.json   : les builds, pièces, mods cibles, étapes + pourquoi
+- crafting.json : tous les matériaux et mécaniques, avec le pourquoi
+                  de chaque orb/Essence/omen en langage simple
+- PLAN.md       : le plan complet du projet
+- SOURCES.md    : d'où viennent les faits (guides vérifiés)
+- exemples/     : items de test
+
+SI ÇA NE MARCHE PAS
+-------------------
+- « python n'est pas reconnu » : réinstalle Python en cochant
+  « Add python.exe to PATH ».
+- Insert ou Home ne répond pas au clavier (mais les boutons marchent), ou
+  un message rouge en haut de la fenêtre dit qu'une touche est déjà
+  détenue / qu'une autre copie est ouverte : une autre copie de
+  l'overlay roule encore (peut-être cachée avec Home) et détient les
+  touches, ou un autre programme les a prises. Ferme TOUTE autre
+  copie avant de relancer : cherche l'icône de l'overlay dans la
+  barre des tâches et ferme-la ; si tu ne la trouves pas, ouvre le
+  Gestionnaire des tâches (Ctrl+Maj+Échap), termine les processus
+  « python.exe » de l'overlay, puis relance LANCER.bat UNE seule fois.
+- Insert ne fait rien : clique le bouton « Lire l'item copié ». Depuis
+  MK3, le bouton affiche toujours un résultat dans la box verdict :
+  verdict, ou message rouge disant si le presse-papiers est vide,
+  contient autre chose qu'un item (avec aperçu du contenu), ou si
+  l'analyse a planté (erreur en rouge). Capture cette box et
+  envoie-la-moi. Vérifie aussi que tu as bien fait Ctrl+C sur
+  l'item dans le jeu juste avant.
+- L'overlay est caché derrière le jeu : mets PoE2 en
+  « Windowed Fullscreen » dans les options graphiques.
+- Home ne ramène pas la fenêtre cachée : Insert la ramène aussi,
+  avec le verdict. Essaie aussi les équivalents (F10/F11, pavé
+  numérique 0 et .). Si aucune touche ne répond, c'est le cas
+  « autre copie » ci-dessus : ferme tout, relance une seule fois.
+
+MK13 — APPLICATION COMPLÈTE PC + OVERLAY CONNECTÉ (30 décembre 2026)
+--------------------------------------------------------------------
+Une seule application, deux portes connectées :
+- LANCER-APP.bat ouvre l'application complète, pleine fenêtre, jeu
+  fermé : menu latéral (Analyser un item, Mon craft / Build, Revente,
+  Uniques, Items blancs, Matériaux, Astuces, Ligue, Historique,
+  Idols bientôt), table des matières toujours visible dans le build
+  Cyclone Duelist (aperçu, forces et faiblesses, variantes par
+  progression, équipement pièce par pièce avec priorités, skill gems
+  et supports, arbre passif, récompenses de quête, comment ça se
+  joue, questions-réponses), esthétique douce bleu-gris, curseur de
+  transparence dans le menu.
+- LANCER.bat ouvre l'overlay en jeu, comme avant. Il fonctionne
+  toujours seul.
+- CONNECTÉES : ce que tu vérifies dans l'overlay en jeu est stocké
+  dans historique.json, à côté de l'application, et apparaît dans
+  l'onglet Historique de l'application complète (identification
+  bilingue, verdict, prix suggéré, date, source). L'inverse aussi.
+  Tu peux marquer un item vendu ou gardé, ou vider l'historique.
+  Les réglages (transparence) sont partagés aussi.
+- ACTIVATION AUTOMATIQUE : laisse l'application complète ouverte et
+  lance le jeu : elle détecte la fenêtre du jeu (lecture seule des
+  titres de fenêtres Windows, aucune action dans le jeu) et active
+  l'overlay tout seul, comme Mobalytics. L'état est écrit dans le
+  menu latéral, avec un bouton « Lancer l'overlay » au cas où.
+  Limite honnête : si le jeu tourne sous un titre de fenêtre
+  inattendu, la détection peut le manquer ; le bouton manuel reste.
+- Dans Analyser : colle le texte d'un item ou lis le presse-papiers,
+  enchaîne les items, la file de vérification des prix travaille en
+  arrière-plan au rythme permis, compte à rebours honnête si la
+  limite PoE Trade tombe, jamais de faux hors ligne, annonces dans
+  leur devise, aucun prix inventé.
+- Onglet Ligue : la mécanique Conquerors of Wraeclast expliquée
+  (armée, factions, Stronghold, guerre des châteaux, Reforging),
+  quoi faire dans quel ordre, erreurs à éviter, dates et sources.
+  À chaque nouvelle ligue, cette section sera refaite.
+
+MK14 — APPLICATION COMPLÈTE AUSSI BELLE QUE TON ESPACE (30 décembre 2026)
+--------------------------------------------------------------------
+Ton retour : « la section mon espace que tu m'as faite là, visuellement
+ça claque. C'est beau. C'est le fun à regarder. C'est fun à utiliser.
+Je comprends pas pourquoi t'as pas fait l'application basée un peu
+[dessus]. Ben l'application que ça soit la même chose. » Et : « il
+faut que l'application externe soit visuellement beaucoup mieux que
+l'overlay. Il faut des images, il faut que ça soit visible. Faut que
+ça soit simple puis beau. »
+
+Donc refonte esthétique de l'application complète seulement,
+l'overlay garde son rendu approuvé :
+- Modèle visuel : ton espace « Overlay PoE2 Crafting ». Cartes
+  arrondies qui respirent, en-têtes de section clairs, bleu-gris plus
+  riches, aucun bloc vide, aucun mur de texte.
+- Des images partout : équipement du build pièce par pièce en cartes
+  avec icône, priorité et base ; listes Revente, Uniques, Items
+  blancs, Matériaux, Astuces, Ligue en cartes avec icône, sous-titre
+  et badge ; file d'attente et historique avec icône et état ; détail
+  avec grande icône. Art du jeu © GGG via poe2db.tw, crédit dans le
+  menu, politique fans à vérifier avant mise en ligne.
+- Simple et visible : bandeau VERDICT coloré impossible à manquer,
+  carte Prix verte avec icône Divine Orb, rouge obligatoire et bleu
+  pâle bonus en légende dans le menu, texte gros, aucune zone coupée.
+- Tout le reste inchangé : deux portes connectées, activation
+  automatique de l'overlay, données partagées et historique, file
+  des prix, marche à suivre complète, section Ligue, identification
+  bilingue, aucun prix inventé.
+
+INSTALLATEUR .EXE (ton « point X d'installation »)
+- L'application est locale sur ton PC. Le dossier installateur/
+  contient la recette complète : PoE2-Craft.spec (PyInstaller :
+  PoE2-Craft.exe + OverlayPoE2.exe, données embarquées, historique
+  et réglages à côté de l'exécutable), installateur.iss (Inno Setup :
+  PoE2-Craft-Installation.exe, raccourci bureau et menu Démarrer) et
+  construire-exe.bat (un double-clic fait tout).
+- Honnête : le .exe Windows final n'a pas pu être produit ni vérifié
+  depuis notre machine de développement Linux, sans Wine ni
+  compilateur Windows. Il reste une construction unique sur un PC
+  Windows avec Python 3, puis Inno Setup 6 gratuit, puis ton test
+  d'installation. Détail dans installateur/LISEZ-INSTALLATEUR.txt.
+  Non signé : SmartScreen avertira au premier lancement, certificat
+  payant à décider avant mise en ligne.
+- En attendant : LANCER-APP.bat et LANCER.bat comme avant.
+
+MK15 — CONSTRUCTION .EXE RÉPARÉE ET JOURNAL (30 décembre 2026)
+- Ton premier essai a échoué, dist vide. Cause probable : la recette
+  cherchait les données dans le mauvais dossier. Corrigé, plus deux
+  autres fragilités (identifiant d'installation invalide, Inno Setup
+  pas toujours trouvé).
+- Relance : dézippe le MK15, ouvre installateur, double-clique
+  construire-exe.bat. Tout s'écrit aussi dans construction.log, à
+  côté. À la fin : SUCCES avec l'installateur dans sortie\, ou ECHEC
+  et le journal dit exactement pourquoi.
+
+MK16 — INNO SETUP CHERCHÉ PARTOUT (30 décembre 2026)
+- Bonne nouvelle du MK15 chez toi : les .exe se sont construits.
+  Il manquait seulement l'installateur, parce que le constructeur
+  n'a pas trouvé Inno Setup alors qu'il est sur ton PC.
+- MK16 cherche ISCC.exe partout : PATH, Program Files, Program
+  Files (x86), AppData Local Programs, et le registre Windows.
+  Chaque emplacement cherché ou trouvé s'écrit dans
+  construction.log.
+- Relance : dézippe le MK16, ouvre installateur, double-clique
+  construire-exe.bat. À la fin, l'installateur doit être dans
+  sortie\PoE2-Craft-Installation.exe. Si Inno Setup reste
+  introuvable, le message te dit où chercher ISCC.exe à la main
+  et construction.log montre exactement où ça a cherché.
+
+MK17 — INNO SETUP 7 TROUVÉ AUSSI (30 décembre 2026)
+- Ton Inno Setup est la version 7.1.1, le constructeur ne cherchait
+  que la 6 : voilà pourquoi il disait introuvable.
+- MK17 cherche Inno Setup 7 puis 6, partout (Program Files, x86,
+  AppData, registre), et journalise chaque emplacement.
+- Relance : dézippe le MK17, ouvre installateur, double-clique
+  construire-exe.bat. L'installateur doit sortir dans
+  sortie\PoE2-Craft-Installation.exe.
+
+MK18 — VRAIE APPLICATION, STATS COMPLÈTES, MISE À JOUR (30 décembre 2026)
+- L'application complète est refaite comme ton espace : navigation
+  moderne en onglets en haut (fini la liste sur le côté), noir-brun
+  et or, cartes, icônes partout, texte à taille d'application.
+  L'overlay en jeu ne change pas.
+- Uniques : sous chaque nom, les stats et détails complets avec les
+  valeurs minimale et maximale de chaque roll, vérifiés. Rien
+  d'inventé ; les mods aléatoires sont dits comme tels.
+- Mise à jour automatique : le mécanisme est intégré. Au lancement,
+  l'application pourra vérifier toute seule s'il y a une nouvelle
+  version et te la proposer, sans toucher ton historique. Il reste
+  à choisir l'hébergement (ex. GitHub Releases) et mettre son
+  adresse dans maj.json ; en attendant, le bouton « Mises à jour »
+  en haut te le dit clairement et aucun appel réseau n'est fait.
+- Relance : dézippe le MK18, ouvre installateur, double-clique
+  construire-exe.bat, puis installe sortie\PoE2-Craft-Installation.exe
+  par-dessus l'ancien : historique et réglages restent.
+
+MK19 — APERÇU DU BUILD VISUEL (30 décembre 2026)
+- Mon craft / Build : l'aperçu est maintenant une vraie fiche
+  personnage. Ton équipement est disposé visuellement : arme à
+  gauche, casque et armure au centre, amulette et anneau à droite,
+  gants, ceinture et bottes en bas, avec de grandes images.
+- Chaque pièce montre sa base, sa priorité et ses stats cibles
+  d'un coup d'œil : rouge = obligatoire, bleu pâle = bonus.
+  Clique une pièce pour le détail et la marche à suivre en dessous.
+- Relance : dézippe le MK19, ouvre installateur, double-clique
+  construire-exe.bat, puis installe par-dessus l'ancien :
+  historique et réglages restent.
+
+MK20 — APPLICATION EXTERNE OPAQUE (30 décembre 2026)
+- L'application complète n'a plus d'effet transparent : fenêtre
+  opaque à 100 %, plus de curseur de transparence en haut.
+- L'overlay en jeu garde sa transparence réglable, comme avant.
+- Relance : dézippe le MK20, ouvre installateur, double-clique
+  construire-exe.bat, puis installe par-dessus l'ancien :
+  historique et réglages restent.
+
+MK21 — HÉBERGEMENT DES MISES À JOUR SUR GITHUB (30 décembre 2026)
+- Les mises à jour sont hébergées sur GitHub, dépôt public
+  Skml18K/poe2-craft, créé par Sebastien. L'application lit
+  version.json là-bas pour savoir si une nouvelle version existe.
+- Pour l'instant, version.json annonce MK21 sans installateur :
+  l'application dit « à jour », rien ne se télécharge. Quand un
+  installateur .exe sera téléversé en pièce jointe d'une Release
+  GitHub et son adresse mise dans version.json, l'application
+  proposera la mise à jour toute seule, sans refaire un .exe.
+- Relance : dézippe le MK21, ouvre installateur, double-clique
+  construire-exe.bat, puis installe par-dessus l'ancien :
+  historique et réglages restent.
+
+MK22 — DÉFILEMENT CORRIGÉ (30 décembre 2026)
+- La molette défile maintenant partout dans l'application
+  complète : sur les cartes d'équipement, les titres, les fonds,
+  pas seulement dans la table des matières et les textes.
+- Dans Mon craft / Build, toute la colonne de gauche défile
+  (aperçu du build + détail en dessous) ; la table des matières
+  reste fixe à droite. Des barres de défilement fines sont
+  visibles pour montrer où on est rendu.
+- Relance : dézippe le MK22, ouvre installateur, double-clique
+  construire-exe.bat, puis installe par-dessus l'ancien :
+  historique et réglages restent.

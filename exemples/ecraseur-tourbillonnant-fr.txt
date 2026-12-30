@@ -1,0 +1,10 @@
+Classe d'objet: Masses à deux mains
+Rareté: Rare
+Écraseur tourbillonnant
+Masse à deux mains
+--------
+Niveau de l'objet: 77
+--------
++92 de Vie maximale
+85% d'Augmentation des Dégâts Physiques
++24% à la Résistance au feu

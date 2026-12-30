@@ -1,0 +1,11 @@
+Item Class: Staves
+Rarity: Rare
+Gloom Song
+Withered Staff
+--------
+Item Level: 82
+--------
++4 to Level of all Spell Skills
+92% increased Spell Damage
+28% increased Cast Speed
++120 to maximum Mana

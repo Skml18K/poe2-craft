@@ -1,0 +1,11 @@
+Item Class: Two Hand Swords
+Rarity: Normal
+Hungering Longsword
+--------
+Physical Damage: 95-160
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.45
+--------
+Item Level: 82
+--------
+Sockets: S

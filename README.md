@@ -1,11 +1,23 @@
-# PoE2 Craft — mises à jour
+# PoE2 Craft
 
-Ce dépôt héberge le fichier `version.json` lu par l'application
-PoE2 Craft pour vérifier si une mise à jour est disponible.
+Application d'aide au crafting pour Path of Exile 2 : application complète
+sur PC + overlay en jeu, verdicts clé en main, prix PoE Trade, builds,
+astuces. Noms du jeu en anglais, explications en français.
 
-Quand une nouvelle version sort, `version.json` indique son numéro
-(ex. MK21) et l'adresse de l'installateur `.exe`, téléversé en pièce
-jointe d'une Release de ce dépôt. L'application propose alors la mise
-à jour ; rien ne s'installe sans confirmation.
+## Mises à jour automatiques
 
-Application non affiliée à Grinding Gear Games.
+Plus aucune construction manuelle. À chaque poussée de code sur `main`
+(nouvelle version `MKxx` dans `overlay.py`), GitHub Actions
+(`.github/workflows/release.yml`) :
+
+1. construit les exécutables avec PyInstaller sur un runner Windows ;
+2. construit l'installateur avec Inno Setup ;
+3. crée la Release `MKxx` avec `PoE2-Craft-Installation.exe` en pièce jointe ;
+4. met à jour `version.json`, que l'application lit pour proposer la
+   mise à jour. Rien ne s'installe sans confirmation.
+
+Les icônes voyagent dans `icones.zip.b64` (texte) et sont décodées par le
+workflow avant la construction.
+
+Application non affiliée à Grinding Gear Games. Art des items © Grinding
+Gear Games, via poe2db.tw.

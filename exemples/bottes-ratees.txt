@@ -1,0 +1,15 @@
+Item Class: Boots
+Rarity: Rare
+Gloom Tread
+Iron Greaves
+--------
+Armour: 210
+--------
+Item Level: 78
+--------
++45 to Armour
+12% increased Energy Shield
++18 to maximum Mana
+38% increased Mana Regeneration Rate
++12% to Fire Resistance
+Light Radius is increased by 15%

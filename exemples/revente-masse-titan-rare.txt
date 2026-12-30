@@ -1,0 +1,12 @@
+Item Class: Two Hand Maces
+Rarity: Rare
+Doom Crusher
+Giant Maul
+--------
+Item Level: 82
+--------
+155% increased Physical Damage
+Adds 28 to 45 Physical Damage
++3 to Level of all Melee Skills
+12% increased Attack Speed
++85 to maximum Life

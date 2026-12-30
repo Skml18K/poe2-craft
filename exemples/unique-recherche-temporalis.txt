@@ -1,0 +1,19 @@
+Item Class: Body Armours
+Rarity: Unique
+Temporalis
+Silk Robe
+--------
+Quality: +20%
+Energy Shield: 214
+--------
+Requirements:
+Level: 64
+Int: 37
+--------
+Item Level: 82
+--------
++138 to maximum Energy Shield
++17% to all Elemental Resistances
+24% of Damage taken Recouped as Life
+27% of Damage taken Recouped as Mana
+Skills have -1.92 seconds to Cooldown

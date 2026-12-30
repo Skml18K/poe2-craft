@@ -1,0 +1,8 @@
+Item Class: Rings
+Rarity: Unique
+Exemple Inconnu
+Gold Ring
+--------
+Item Level: 75
+--------
++30 to maximum Life

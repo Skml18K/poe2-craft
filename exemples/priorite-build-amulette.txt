@@ -1,0 +1,13 @@
+Item Class: Amulets
+Rarity: Rare
+Solar Charm
+Solar Amulet
+--------
+Item Level: 80
+--------
++30 to Spirit (implicit)
+--------
++2 to Level of all Melee Skills
++85 to maximum Life
++24 to Spirit
++31% to Lightning Resistance

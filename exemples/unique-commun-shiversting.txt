@@ -1,0 +1,11 @@
+Item Class: One Hand Swords
+Rarity: Unique
+Shiversting
+Barbed Sword
+--------
+Item Level: 12
+--------
+Adds 3 to 6 Physical Damage
+Adds 2 to 5 Cold Damage
+8% of Physical Damage Leeched as Mana
+You cannot be Frozen

@@ -1,0 +1,11 @@
+Item Class: Wands
+Rarity: Rare
+Doom Song
+Withered Wand
+--------
+Item Level: 82
+--------
++3 to Level of all Chaos Spell Skills
+64% increased Chaos Damage
+21% increased Cast Speed
++38 to maximum Mana

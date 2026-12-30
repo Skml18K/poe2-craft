@@ -1,0 +1,8 @@
+Item Class: Spears
+Rarity: Magic
+Seaglass Spear of the Falcon
+--------
+Item Level: 82
+--------
+Adds 15 to 320 Lightning Damage
++410 to Accuracy Rating

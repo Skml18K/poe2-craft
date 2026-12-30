@@ -1,0 +1,13 @@
+Item Class: Body Armours
+Rarity: Rare
+Dread Carapace
+Gladiator Armour
+--------
+Armour: 404
+Evasion Rating: 368
+--------
+Item Level: 80
+--------
++92 to maximum Life
++34 to Spirit
++25% to Lightning Resistance

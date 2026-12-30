@@ -1,0 +1,13 @@
+Item Class: Sceptres
+Rarity: Rare
+Gloom Brand
+Rattling Sceptre
+--------
+Item Level: 82
+--------
++2 to Level of all Minion Skills
++31 to Intelligence
++18% to Cold Resistance
+Minions have 24% increased maximum Life
++12 to maximum Mana
+15% increased Mana Regeneration Rate

@@ -1,0 +1,11 @@
+Item Class: Body Armours
+Rarity: Rare
+Dread Shroud
+Vile Robe
+--------
+Item Level: 82
+--------
++52 to Spirit
+110% increased Energy Shield
++95 to maximum Energy Shield
++34% to Cold Resistance

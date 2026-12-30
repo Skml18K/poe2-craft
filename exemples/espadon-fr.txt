@@ -1,0 +1,14 @@
+Classe d'objet: Épées à deux mains
+Rareté: Normal
+Espadon
+--------
+Dégâts Physiques: 81-190
+Chances de Touche critique: 7.50%
+Attaques par seconde: 1.00
+--------
+Prérequis : Niveau 73, 91 (augmented) For, 33 (augmented) Dex
+--------
+Niveau de l'objet: 78
+--------
+{ Modificateur Implicite — Attaque }
+Les Frappes de Mêlée ont 25% d'Augmentation d'Allonge avec cette arme

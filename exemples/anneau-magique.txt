@@ -1,0 +1,9 @@
+Item Class: Rings
+Rarity: Magic
+Iron Ring of the Bear
+Iron Ring
+--------
+Item Level: 80
+--------
+Adds 7 to 13 Physical Damage to Attacks
++24 to Strength

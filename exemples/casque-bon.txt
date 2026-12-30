@@ -1,0 +1,14 @@
+Item Class: Helmets
+Rarity: Rare
+Grim Visage
+Gallant Helm
+--------
+Armour: 270
+Evasion Rating: 245
+--------
+Item Level: 80
+--------
++95 to maximum Life
+45% increased Armour and Evasion
++32% to Cold Resistance
++28% to Fire Resistance

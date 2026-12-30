@@ -1,0 +1,7 @@
+Item Class: Sceptres
+Rarity: Normal
+Rattling Sceptre
+--------
+Item Level: 82
+--------
+Grants Skill: Skeletal Warriors (implicit)

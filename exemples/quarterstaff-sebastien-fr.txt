@@ -1,0 +1,8 @@
+Classe d'objet: Bâtons de combat
+Rareté: Rare
+Bâton de combat gracieux
+--------
+Ajoute 1(1-6) à 111(85-112) Dégâts de Foudre
+6,03 % des Dégâts Physiques Drained du Mana
+30 % de Réduction du prérequis d'Attributs
+Octroie 5 de Vie par Ennemi Touché
