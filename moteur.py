@@ -242,19 +242,103 @@ def _extraire_base_magic(nom_traduit):
     return None
 
 
-# Noms rares générés dont la correspondance FR -> EN est connue avec
-# certitude. On n'ajoute ici que des cas vérifiés ou fournis par
-# Sebastien : traduire un nom rare généré mot à mot serait inventer.
-NOMS_RARES_FR_EN = {
-    # Item de Sebastien, capture MK10 du 30 décembre 2026.
-    "ecraseur tourbillonnant": "Whirling Crusher",
+# MK27 : vrais noms rares générés, traduits depuis les fichiers du jeu.
+# Sebastien : « les noms de l'item toujours pas présents » (30 déc. 2026,
+# capture Historique : Body Armour / Shield / Gloves / Weapon au lieu des
+# noms). La table Words du jeu (Data/Balance/Words.datc64 et sa version
+# française Data/Balance/French/Words.datc64, patch 1.0.1.2.2, extraites
+# du serveur de patch officiel) contient les pools : Wordlist 1 = premier
+# mot anglais (« Onslaught »), Wordlist 2 = second mot (« Jack »), et le
+# français met le second mot d'abord suivi de la forme accordée du
+# premier : « Veste de l'assaut » = Onslaught Jack, « Bastion du golem »
+# = Golem Bastion, « Doigts apocalyptiques » = Apocalypse Fingers,
+# « Fléau de la goule » = Ghoul Bane, « Écraseur tourbillonnant » =
+# Vortex Crusher (l'ancien registre manuel disait Whirling : corrigé).
+# noms_rares_fr_en.json garde les mots qui peuvent réellement sortir
+# (poids d'apparition > 0) avec leurs tags d'apparition, qui servent à
+# départager les rares formes françaises identiques pour deux mots
+# anglais. Si plusieurs noms anglais restent possibles, on ne devine
+# pas : retour None, l'affichage retombe sur la base exacte en anglais.
+try:
+    _noms_rares = json.loads((ICI / "noms_rares_fr_en.json").read_text(
+        encoding="utf-8"))
+except Exception:
+    _noms_rares = {}
+_SUFFIXES_RARES_PAR_FR = {}
+for _suf in _noms_rares.get("suffixes") or []:
+    _SUFFIXES_RARES_PAR_FR.setdefault(_norm(_suf["fr"]), []).append(_suf)
+_PREFIXES_RARES_PAR_FORME = {}
+for _pref in _noms_rares.get("prefixes") or []:
+    for _code, _forme in (_pref.get("formes") or {}).items():
+        _PREFIXES_RARES_PAR_FORME.setdefault(
+            _norm(_forme), []).append((_pref, _code))
+_GENRE_NOM_RARE = {"M": "MS", "F": "FS", "MP": "MP", "FP": "FP"}
+
+# Classe d'item (anglais, comme parser_item la rend) -> tags
+# d'apparition des mots de nom rare, pour départager les homonymes.
+_TAGS_PAR_CLASSE = {
+    "Body Armours": {"body_armour", "armour"},
+    "Helmets": {"helmet", "armour"},
+    "Gloves": {"gloves", "armour"},
+    "Boots": {"boots", "armour"},
+    "Shields": {"shield", "armour"}, "Bucklers": {"shield", "armour"},
+    "Rings": {"ring"}, "Amulets": {"amulet"}, "Belts": {"belt"},
+    "Quivers": {"quiver"}, "Foci": {"focus"},
+    "Wands": {"wand", "weapon"}, "Sceptres": {"sceptre", "weapon"},
+    "Staves": {"staff", "weapon"},
+    "Quarterstaves": {"warstaff", "weapon"},
+    "Bows": {"bow", "weapon"}, "Crossbows": {"crossbow", "weapon"},
+    "Daggers": {"dagger", "weapon"}, "Claws": {"claw", "weapon"},
+    "Spears": {"spear", "weapon"}, "Flails": {"flail", "weapon"},
+    "Talismans": {"talisman", "weapon"},
+    "One Hand Swords": {"sword", "weapon"},
+    "Two Hand Swords": {"sword", "weapon"},
+    "One Hand Axes": {"axe", "weapon"},
+    "Two Hand Axes": {"axe", "weapon"},
+    "One Hand Maces": {"mace", "weapon"},
+    "Two Hand Maces": {"mace", "weapon"},
+    "Jewels": {"jewel", "strjewel", "dexjewel", "intjewel",
+               "abyss_jewel"},
+    "Traps": {"trap"}, "Trap Tools": {"trap"},
 }
+
+def traduire_nom_rare_fr(nom, classe=None):
+    """Nom rare généré français -> vrai nom anglais du jeu, ou None.
+
+    Décompose « <second mot FR> <forme accordée du premier mot> » avec
+    les pools officiels (voir ci-dessus). Si la classe est connue, les
+    deux mots doivent pouvoir sortir sur cette classe (tags
+    d'apparition). Un seul nom anglais possible : on le rend.
+    Plusieurs : None, jamais un choix au hasard."""
+    mots = _norm(nom).split(" ")
+    if len(mots) < 2:
+        return None
+    tags_classe = _TAGS_PAR_CLASSE.get(classe or "")
+    candidats = set()
+    for k in range(1, len(mots)):
+        for suf in _SUFFIXES_RARES_PAR_FR.get(" ".join(mots[:k]), []):
+            if tags_classe and not tags_classe.intersection(
+                    suf.get("tags") or []):
+                continue
+            for pref, code in _PREFIXES_RARES_PAR_FORME.get(
+                    " ".join(mots[k:]), []):
+                if code != _GENRE_NOM_RARE.get(suf.get("genre")):
+                    continue
+                # Chaque mot sort selon les tags de l'item (un préfixe
+                # « armour » sort sur une armure de corps taguée aussi
+                # body_armour) : pas d'intersection préfixe/suffixe,
+                # mais les deux doivent pouvoir sortir sur la classe.
+                if tags_classe and not tags_classe.intersection(
+                        pref.get("tags") or []):
+                    continue
+                candidats.add(f"{pref['en']} {suf['en']}")
+    if len(candidats) == 1:
+        return candidats.pop()
+    return None
 
 def _traduire_nom(nom):
     if nom and _norm(nom) in UNIQUES_FR_EN:
         return UNIQUES_FR_EN[_norm(nom)]
-    if nom and _norm(nom) in NOMS_RARES_FR_EN:
-        return NOMS_RARES_FR_EN[_norm(nom)]
     return _traduire_base(nom)
 
 _TYPES_DEGATS = {"physiques": "Physical", "de feu": "Fire",
@@ -507,18 +591,24 @@ def parser_item(texte):
         if extraite:
             base = extraite
     nom_en = _traduire_nom(nom_brut)
+    nom_rare_en = None
+    if langue == "fr" and rarete == "Rare":
+        # MK27 : le vrai nom rare en anglais, depuis les pools du jeu.
+        nom_rare_en = traduire_nom_rare_fr(nom_brut, classe)
+        if nom_rare_en:
+            nom_en = nom_rare_en
     base_en_connue = (
         langue == "en" or base != base_brute
         or base in BASES_EN_CONNUES)
     # Un nom Magic dont seule la base est traduite n'est pas un nom
     # anglais complet connu : ses affixes peuvent rester en français.
-    # Même prudence pour un nom rare généré absent du petit registre
-    # vérifié ci-dessus. L'affichage MK11 s'en sert pour ne jamais
-    # présenter une traduction inventée comme certaine.
+    # Un nom rare traduit sans ambiguïté depuis les pools du jeu
+    # (MK27) est, lui, un vrai nom anglais connu. L'affichage s'en
+    # sert pour ne jamais présenter une traduction inventée.
     nom_en_connu = (
         langue == "en"
         or _norm(nom_brut) in UNIQUES_FR_EN
-        or _norm(nom_brut) in NOMS_RARES_FR_EN
+        or bool(nom_rare_en)
         or (rarete == "Normal" and base_en_connue))
     return {"rarete": rarete, "mods": mods, "tiers_mods": tiers_mods,
             "mods_en": [traduire_mod(m) for m in mods],
@@ -609,7 +699,7 @@ def mods_reperes(item, maximum=2):
 def identification_item(item, numero=None, avec_mods=False):
     """Repère complet d'un item, noms en anglais seulement (MK24).
 
-    Format : « #3 · Whirling Crusher — Rare, ilvl 77 · repères : … ».
+    Format : « #3 · Vortex Crusher — Rare, ilvl 77 · repères : … ».
     Sans numéro, le même texte sans le préfixe."""
     morceaux = []
     if numero is not None:
@@ -658,21 +748,29 @@ def _type_depuis_nom_rare(nom_fr, reste=""):
     return "Equipment"
 
 def nettoyer_identification(texte):
-    """Nettoie une identification d'historique d'avant MK26 pour
-    l'affichage : enlève le français entre parenthèses, traduit les
-    mods repères connus, remplace un nom rare généré français par
-    son type précis en anglais (jamais « Rare item » générique).
-    Les données stockées ne changent pas."""
+    """Nettoie une identification d'ancien historique pour l'affichage.
+
+    MK27 : le nom rare français stocké (« Veste de l'assaut (nom
+    anglais inconnu) ») se retraduit en vrai nom anglais depuis les
+    pools du jeu (Onslaught Jack) : l'ancien historique de Sebastien
+    retrouve donc ses noms, sans rien réécrire dans les données
+    stockées. Sans traduction sans ambiguïté : type précis en
+    anglais, jamais « Rare item » générique, jamais le français."""
     texte = (texte or "").strip()
     m = re.match(r"^(#\d+\s*·\s*)?(.*?)(\s*—\s*.*)$", texte)
     if not m:
         return re.sub(r"\s*\([^)]*\)", "", texte)
     prefixe, nom, reste = m.group(1) or "", m.group(2), m.group(3)
-    if nom.strip() == "Rare item" or "(nom anglais inconnu)" in nom \
+    nom_fr = re.sub(r"\s*\([^)]*\)\s*$", "", nom).strip()
+    traduit = traduire_nom_rare_fr(nom_fr) \
+        if nom_fr and nom_fr != "Rare item" else None
+    if traduit:
+        nom = traduit
+    elif nom.strip() == "Rare item" or "(nom anglais inconnu)" in nom \
             or "(nom lu" in nom:
         nom = _type_depuis_nom_rare(nom, reste)
     else:
-        nom = re.sub(r"\s*\([^)]*\)\s*$", "", nom).strip()
+        nom = nom_fr
     if "repères :" in reste:
         avant, reperes = reste.split("repères :", 1)
         traduits = []

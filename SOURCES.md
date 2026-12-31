@@ -57,3 +57,19 @@ valeurs officielles — à ajuster selon le budget et les prix de la league.
 - Les noms rares générés par le jeu ne sont dans aucune source
   vérifiable consultée (Exiled Exchange, poe2db) : ils ne sont pas
   traduits, la base précise en anglais est affichée à la place.
+
+## Noms rares générés FR -> EN (MK27, 30 décembre 2026)
+- `noms_rares_fr_en.json` vient de la table Words des fichiers du
+  jeu PoE2 1.0.1.2.2 : Data/Balance/Words.datc64 (anglais) et
+  Data/Balance/French/Words.datc64 (français), extraites du serveur
+  de patch officiel de GGG (patch-poe2.poecdn.com) avec
+  @poe2-toolkit/ggpk (MIT, github.com/rajtik76/poe2-toolkit), le
+  30 décembre 2026. Wordlist 1 = premier mot du nom rare (173 mots
+  qui peuvent sortir), Wordlist 2 = second mot (393). Le français
+  met le second mot d'abord, suivi de la forme accordée du premier
+  (genre/nombre stockés dans la table). Données du jeu © Grinding
+  Gear Games ; à re-vérifier à chaque gros patch.
+- Vérifié sur les items de Sebastien : Veste de l'assaut =
+  Onslaught Jack, Bastion du golem = Golem Bastion, Doigts
+  apocalyptiques = Apocalypse Fingers, Fléau de la goule =
+  Ghoul Bane, Écraseur tourbillonnant = Vortex Crusher.

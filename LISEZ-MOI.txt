@@ -230,8 +230,8 @@ cher une fois crafté, l'application doit dire quoi faire.
 - Identification sans ambiguïté (MK11) : partout où un item est
   nommé, tu vois son numéro stable de session, son nom ANGLAIS
   d'abord, le nom français lu entre parenthèses, sa rareté et son
-  ilvl. Exemple : « #1 · Whirling Crusher (Écraseur
-  tourbillonnant) — Rare, ilvl 77 ». Dans la file et le panneau
+  ilvl. Exemple : « #1 · Vortex Crusher — Rare, ilvl 77 ». Dans la
+  file et le panneau
   Prix, deux mods repères suivent pour retrouver l'item exact dans
   ton stash. Le même item garde le même numéro en attente, en
   cours, prêt et au rafraîchissement. Si le nom anglais complet
@@ -538,4 +538,17 @@ MK26 — BASE PRÉCISE EN ANGLAIS, PLUS DE « RARE ITEM » (30 décembre 2026)
 - Fini le « Rare item » générique partout, historique compris : les
   anciens items montrent leur type précis (Body Armour, Shield,
   Gloves...).
+- Mise à jour automatique via GitHub, rien à télécharger.
+
+MK27 — VRAIS NOMS RARES EN ANGLAIS (30 décembre 2026)
+- Les noms rares générés par le jeu s'affichent maintenant en vrai
+  anglais : « Veste de l'assaut » devient Onslaught Jack, « Bastion
+  du golem » Golem Bastion, « Doigts apocalyptiques » Apocalypse
+  Fingers, « Fléau de la goule » Ghoul Bane.
+- Source : les pools de mots officiels des fichiers du jeu
+  (table Words, anglais et français), pas une traduction devinée.
+- Ton ancien historique retrouve aussi ses noms tout seul.
+- Si un nom français peut correspondre à deux noms anglais
+  différents, l'application affiche la base précise en anglais
+  plutôt que de deviner.
 - Mise à jour automatique via GitHub, rien à télécharger.

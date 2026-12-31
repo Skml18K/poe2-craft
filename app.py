@@ -140,7 +140,7 @@ def mode_test():
     print("Build :", ", ".join(r["titre"] for r in cyclone["rubriques"]))
     print(f"Astuces : {len(texte_astuces())} fiches")
     partage.enregistrer_verification(
-        "#1 · Whirling Crusher — Rare, ilvl 77",
+        "#1 · Vortex Crusher — Rare, ilvl 77",
         "CONTINUER", "CONTINUER · environ 12 Exalted Orbs", "overlay",
         chemin=ICI / "historique-test.json", quand="2026-12-30 17:45")
     relu = charger_historique(ICI / "historique-test.json")

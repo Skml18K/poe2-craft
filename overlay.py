@@ -132,7 +132,7 @@ cherche le nom anglais dans son jeu. Partout où un item est nommé
 Prix), l'identification est maintenant : numéro stable de session,
 nom anglais d'abord, nom français lu entre parenthèses quand il
 diffère, rareté, ilvl et deux mods repères dans la file et le prix.
-Exemple : « #1 · Whirling Crusher (Écraseur tourbillonnant) —
+Exemple : « #1 · Vortex Crusher —
 Rare, ilvl 77 ». Si le nom anglais complet n'est pas connu, la base
 anglaise reconnue passe en premier avec le nom lu, sinon l'inconnu
 est dit franchement ; aucune traduction n'est inventée. Les mods du
@@ -220,7 +220,7 @@ def sauver_opacite(pourcentage):
         pass
 
 
-VERSION = "MK26"       # affichée dans le titre : on sait quelle copie roule
+VERSION = "MK27"       # affichée dans le titre : on sait quelle copie roule
 
 # --- Prix connecté PoE Trade (MK4, panneau intégré MK5) ---
 # League pour les prix : changer ici si Sebastien change de league

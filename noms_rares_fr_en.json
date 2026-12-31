@@ -1,0 +1,6835 @@
+{
+ "_source": "Table Words des fichiers du jeu PoE2 1.0.1.2.2 (serveur de patch officiel GGG, Data/Balance/Words.datc64 et Data/Balance/French/Words.datc64, extraits le 30 décembre 2026 via @poe2-toolkit/ggpk, MIT). Wordlist 1 = premier mot du nom rare, Wordlist 2 = second mot. Le français met le second mot d'abord, suivi de la forme accordée du premier (genre/nombre du second). Mots à poids d'apparition nul exclus (ils ne sortent jamais en jeu). Données du jeu © Grinding Gear Games.",
+ "prefixes": [
+  {
+   "en": "Dire",
+   "formes": {
+    "MS": "sinistre",
+    "FS": "sinistre",
+    "MP": "sinistres",
+    "FP": "sinistres"
+   },
+   "tags": [
+    "expedition_logbook",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "map",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Cinder",
+   "formes": {
+    "MS": "cendreux",
+    "FS": "cendreuse",
+    "MP": "cendreux",
+    "FP": "cendreuses"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Iron",
+   "formes": {
+    "MS": "de fer",
+    "FS": "de fer",
+    "MP": "de fer",
+    "FP": "de fer"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Steel",
+   "formes": {
+    "MS": "d'acier",
+    "FS": "d'acier",
+    "MP": "d'acier",
+    "FP": "d'acier"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Agony",
+   "formes": {
+    "MS": "de l'agonie",
+    "FS": "de l'agonie",
+    "MP": "de l'agonie",
+    "FP": "de l'agonie"
+   },
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "map",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Dark",
+   "formes": {
+    "MS": "sombre",
+    "FS": "sombre",
+    "MP": "sombres",
+    "FP": "sombres"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Cruel",
+   "formes": {
+    "MS": "cruel",
+    "FS": "cruelle",
+    "MP": "cruels",
+    "FP": "cruelles"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Death",
+   "formes": {
+    "MS": "mortel",
+    "FS": "mortelle",
+    "MP": "mortels",
+    "FP": "mortelles"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Chaos",
+   "formes": {
+    "MS": "du chaos",
+    "FS": "du chaos",
+    "MP": "du chaos",
+    "FP": "du chaos"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Blood",
+   "formes": {
+    "MS": "sanguinaire",
+    "FS": "sanguinaire",
+    "MP": "sanguinaires",
+    "FP": "sanguinaires"
+   },
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "map",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Terror",
+   "formes": {
+    "MS": "de la terreur",
+    "FS": "de la terreur",
+    "MP": "de la terreur",
+    "FP": "de la terreur"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Pain",
+   "formes": {
+    "MS": "de la douleur",
+    "FS": "de la douleur",
+    "MP": "de la douleur",
+    "FP": "de la douleur"
+   },
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "map",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Savage",
+   "formes": {
+    "MS": "sauvage",
+    "FS": "sauvage",
+    "MP": "sauvages",
+    "FP": "sauvages"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Grim",
+   "formes": {
+    "MS": "morne",
+    "FS": "morne",
+    "MP": "mornes",
+    "FP": "mornes"
+   },
+   "tags": [
+    "expedition_logbook",
+    "abyss_jewel",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "map",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Whispering",
+   "formes": {
+    "MS": "murmurant",
+    "FS": "murmurante",
+    "MP": "murmurants",
+    "FP": "murmurantes"
+   },
+   "tags": [
+    "abyss_jewel",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Foul",
+   "formes": {
+    "MS": "abominable",
+    "FS": "abominable",
+    "MP": "abominables",
+    "FP": "abominables"
+   },
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Enthralling",
+   "formes": {
+    "MS": "captivant",
+    "FS": "captivante",
+    "MP": "captivants",
+    "FP": "captivantes"
+   },
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Hollow",
+   "formes": {
+    "MS": "vide",
+    "FS": "vide",
+    "MP": "vides",
+    "FP": "vides"
+   },
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Void",
+   "formes": {
+    "MS": "du néant",
+    "FS": "du néant",
+    "MP": "du néant",
+    "FP": "du néant"
+   },
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Voidtouched",
+   "formes": {
+    "MS": "touché par le néant",
+    "FS": "touchée par le néant",
+    "MP": "touchés par le néant",
+    "FP": "touchées par le néant"
+   },
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Interdimensional",
+   "formes": {
+    "MS": "interdimensionnel",
+    "FS": "interdimensionnelle",
+    "MP": "interdimensionnels",
+    "FP": "interdimensionnelles"
+   },
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Celestial",
+   "formes": {
+    "MS": "céleste",
+    "FS": "céleste",
+    "MP": "célestes",
+    "FP": "célestes"
+   },
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Cosmic",
+   "formes": {
+    "MS": "cosmique",
+    "FS": "cosmique",
+    "MP": "cosmiques",
+    "FP": "cosmiques"
+   },
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Planar",
+   "formes": {
+    "MS": "planaire",
+    "FS": "planaire",
+    "MP": "planaires",
+    "FP": "planaires"
+   },
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Otherworldly",
+   "formes": {
+    "MS": "d'un autre monde",
+    "FS": "d'un autre monde",
+    "MP": "d'un autre monde",
+    "FP": "d'un autre monde"
+   },
+   "tags": [
+    "tower_augment",
+    "primordial_map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Transcendental",
+   "formes": {
+    "MS": "transcendental",
+    "FS": "transcendentale",
+    "MP": "transcendentaux",
+    "FP": "transcendentales"
+   },
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Mythic",
+   "formes": {
+    "MS": "mythique",
+    "FS": "mythique",
+    "MP": "mythiques",
+    "FP": "mythiques"
+   },
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Eerie",
+   "formes": {
+    "MS": "inquiétant",
+    "FS": "inquiétante",
+    "MP": "inquiétants",
+    "FP": "inquiétantes"
+   },
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Abandoned",
+   "formes": {
+    "MS": "abandonné",
+    "FS": "abandonnée",
+    "MP": "abandonnés",
+    "FP": "abandonnées"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Ancestral",
+   "formes": {
+    "MS": "ancestral",
+    "FS": "ancestrale",
+    "MP": "ancestraux",
+    "FP": "ancestrales"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Ancient",
+   "formes": {
+    "MS": "ancien",
+    "FS": "ancienne",
+    "MP": "anciens",
+    "FP": "anciennes"
+   },
+   "tags": [
+    "tower_augment",
+    "expedition_logbook",
+    "abyss_jewel",
+    "map",
+    "trinket",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Anguish",
+   "formes": {
+    "MS": "de l'angoisse",
+    "FS": "de l'angoisse",
+    "MP": "de l'angoisse",
+    "FP": "de l'angoisse"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Arcane",
+   "formes": {
+    "MS": "arcanique",
+    "FS": "arcanique",
+    "MP": "arcaniques",
+    "FP": "arcaniques"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Arid",
+   "formes": {
+    "MS": "aride",
+    "FS": "aride",
+    "MP": "arides",
+    "FP": "arides"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Barren",
+   "formes": {
+    "MS": "stérile",
+    "FS": "stérile",
+    "MP": "stériles",
+    "FP": "stériles"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Blasted",
+   "formes": {
+    "MS": "dévasté",
+    "FS": "dévastée",
+    "MP": "dévastés",
+    "FP": "dévastées"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Bleak",
+   "formes": {
+    "MS": "lugubre",
+    "FS": "lugubre",
+    "MP": "lugubres",
+    "FP": "lugubres"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Breeding",
+   "formes": {
+    "MS": "géniteur",
+    "FS": "génitrice",
+    "MP": "géniteurs",
+    "FP": "génitrices"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Buried",
+   "formes": {
+    "MS": "enterré",
+    "FS": "enterrée",
+    "MP": "enterrés",
+    "FP": "enterrées"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Cabal",
+   "formes": {
+    "MS": "de la cabale",
+    "FS": "de la cabale",
+    "MP": "de la cabale",
+    "FP": "de la cabale"
+   },
+   "tags": [
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Cursed",
+   "formes": {
+    "MS": "maudit",
+    "FS": "maudite",
+    "MP": "maudits",
+    "FP": "maudites"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Cyclopean",
+   "formes": {
+    "MS": "cyclopéen",
+    "FS": "cyclopéenne",
+    "MP": "cyclopéens",
+    "FP": "cyclopéennes"
+   },
+   "tags": [
+    "tower_augment",
+    "map"
+   ]
+  },
+  {
+   "en": "Damned",
+   "formes": {
+    "MS": "damné",
+    "FS": "damnée",
+    "MP": "damnés",
+    "FP": "damnées"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Desecrated",
+   "formes": {
+    "MS": "profané",
+    "FS": "profanée",
+    "MP": "profanés",
+    "FP": "profanées"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Desolate",
+   "formes": {
+    "MS": "désolé",
+    "FS": "désolée",
+    "MP": "désolés",
+    "FP": "désolées"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Destiny",
+   "formes": {
+    "MS": "de la destinée",
+    "FS": "de la destinée",
+    "MP": "de la destinée",
+    "FP": "de la destinée"
+   },
+   "tags": [
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Dread",
+   "formes": {
+    "MS": "épouvantable",
+    "FS": "épouvantable",
+    "MP": "épouvantables",
+    "FP": "épouvantables"
+   },
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "map"
+   ]
+  },
+  {
+   "en": "Dream",
+   "formes": {
+    "MS": "des rêves",
+    "FS": "des rêves",
+    "MP": "des rêves",
+    "FP": "des rêves"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Evil",
+   "formes": {
+    "MS": "maléfique",
+    "FS": "maléfique",
+    "MP": "maléfique",
+    "FP": "maléfique"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Fetid",
+   "formes": {
+    "MS": "fétide",
+    "FS": "fétide",
+    "MP": "fétides",
+    "FP": "fétides"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Forbidden",
+   "formes": {
+    "MS": "interdit",
+    "FS": "interdite",
+    "MP": "interdits",
+    "FP": "interdites"
+   },
+   "tags": [
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Forgotten",
+   "formes": {
+    "MS": "oublié",
+    "FS": "oubliée",
+    "MP": "oubliés",
+    "FP": "oubliées"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Forsaken",
+   "formes": {
+    "MS": "délaissé",
+    "FS": "délaissée",
+    "MP": "délaissés",
+    "FP": "délaissées"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Fungus",
+   "formes": {
+    "MS": "fongique",
+    "FS": "fongique",
+    "MP": "fongiques",
+    "FP": "fongiques"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Ghastly",
+   "formes": {
+    "MS": "effroyable",
+    "FS": "effroyable",
+    "MP": "effroyables",
+    "FP": "effroyables"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Ghost",
+   "formes": {
+    "MS": "fantomatique",
+    "FS": "fantomatique",
+    "MP": "fantomatiques",
+    "FP": "fantomatiques"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Godless",
+   "formes": {
+    "MS": "hérétique",
+    "FS": "hérétique",
+    "MP": "hérétiques",
+    "FP": "hérétiques"
+   },
+   "tags": [
+    "tower_augment",
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Graven",
+   "formes": {
+    "MS": "gravé",
+    "FS": "gravée",
+    "MP": "gravés",
+    "FP": "gravées"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Hate",
+   "formes": {
+    "MS": "haineux",
+    "FS": "haineuse",
+    "MP": "haineux",
+    "FP": "haineuses"
+   },
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "map",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Haunted",
+   "formes": {
+    "MS": "hanté",
+    "FS": "hantée",
+    "MP": "hantés",
+    "FP": "hantées"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Hidden",
+   "formes": {
+    "MS": "caché",
+    "FS": "cachée",
+    "MP": "cachés",
+    "FP": "cachées"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Horror",
+   "formes": {
+    "MS": "horrible",
+    "FS": "horrible",
+    "MP": "horribles",
+    "FP": "horribles"
+   },
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "map",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Insane",
+   "formes": {
+    "MS": "aliénant",
+    "FS": "aliénante",
+    "MP": "aliénants",
+    "FP": "aliénantes"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Lost",
+   "formes": {
+    "MS": "perdu",
+    "FS": "perdue",
+    "MP": "perdus",
+    "FP": "perdues"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Morbid",
+   "formes": {
+    "MS": "morbide",
+    "FS": "morbide",
+    "MP": "morbides",
+    "FP": "morbides"
+   },
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "map",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Mystic",
+   "formes": {
+    "MS": "mystique",
+    "FS": "mystique",
+    "MP": "mystiques",
+    "FP": "mystiques"
+   },
+   "tags": [
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Nightmare",
+   "formes": {
+    "MS": "cauchemardesque",
+    "FS": "cauchemardesque",
+    "MP": "cauchemardesques",
+    "FP": "cauchemardesques"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Profane",
+   "formes": {
+    "MS": "profane",
+    "FS": "profane",
+    "MP": "profanes",
+    "FP": "profanes"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Putrid",
+   "formes": {
+    "MS": "putride",
+    "FS": "putride",
+    "MP": "putrides",
+    "FP": "putrides"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Remote",
+   "formes": {
+    "MS": "distant",
+    "FS": "distante",
+    "MP": "distants",
+    "FP": "distantes"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Rotting",
+   "formes": {
+    "MS": "pourrissant",
+    "FS": "pourrissante",
+    "MP": "pourrissants",
+    "FP": "pourrissantes"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Rugged",
+   "formes": {
+    "MS": "accidenté",
+    "FS": "accidentée",
+    "MP": "accidentés",
+    "FP": "accidentées"
+   },
+   "tags": [
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Secluded",
+   "formes": {
+    "MS": "isolé",
+    "FS": "isolée",
+    "MP": "isolés",
+    "FP": "isolées"
+   },
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Spectre",
+   "formes": {
+    "MS": "spectral",
+    "FS": "spectrale",
+    "MP": "spectraux",
+    "FP": "spectrales"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Stained",
+   "formes": {
+    "MS": "taché",
+    "FS": "tachée",
+    "MP": "tachés",
+    "FP": "tachées"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Torture",
+   "formes": {
+    "MS": "torturé",
+    "FS": "torturée",
+    "MP": "torturés",
+    "FP": "torturées"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Tranquil",
+   "formes": {
+    "MS": "tranquille",
+    "FS": "tranquille",
+    "MP": "tranquilles",
+    "FP": "tranquilles"
+   },
+   "tags": [
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Twisted",
+   "formes": {
+    "MS": "tordu",
+    "FS": "tordue",
+    "MP": "tordus",
+    "FP": "tordues"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Unholy",
+   "formes": {
+    "MS": "impie",
+    "FS": "impie",
+    "MP": "impies",
+    "FP": "impies"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Vortex",
+   "formes": {
+    "MS": "tourbillonnant",
+    "FS": "tourbillonnante",
+    "MP": "tourbillonnants",
+    "FP": "tourbillonnantes"
+   },
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "map",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Warped",
+   "formes": {
+    "MS": "perverti",
+    "FS": "pervertie",
+    "MP": "pervertis",
+    "FP": "perverties"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Wraith",
+   "formes": {
+    "MS": "ectoplasmique",
+    "FS": "ectoplasmique",
+    "MP": "ectoplasmiques",
+    "FP": "ectoplasmiques"
+   },
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Ambush",
+   "formes": {
+    "MS": "embusqué",
+    "FS": "embusquée",
+    "MP": "embusqués",
+    "FP": "embusquées"
+   },
+   "tags": [
+    "boots",
+    "belt"
+   ]
+  },
+  {
+   "en": "Anarchy",
+   "formes": {
+    "MS": "anarchique",
+    "FS": "anarchique",
+    "MP": "anarchiques",
+    "FP": "anarchiques"
+   },
+   "tags": [
+    "boots",
+    "belt"
+   ]
+  },
+  {
+   "en": "Apocalypse",
+   "formes": {
+    "MS": "apocalyptique",
+    "FS": "apocalyptique",
+    "MP": "apocalyptiques",
+    "FP": "apocalyptiques"
+   },
+   "tags": [
+    "trap",
+    "maven_map",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Armageddon",
+   "formes": {
+    "MS": "de la fin du monde",
+    "FS": "de la fin du monde",
+    "MP": "de la fin du monde",
+    "FP": "de la fin du monde"
+   },
+   "tags": [
+    "trap",
+    "maven_map",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "trinket",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Beast",
+   "formes": {
+    "MS": "bestial",
+    "FS": "bestiale",
+    "MP": "bestiaux",
+    "FP": "bestiales"
+   },
+   "tags": [
+    "trap",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Behemoth",
+   "formes": {
+    "MS": "du Béhémoth",
+    "FS": "du Béhémoth",
+    "MP": "du Béhémoth",
+    "FP": "du Béhémoth"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Blight",
+   "formes": {
+    "MS": "du fléau",
+    "FS": "du fléau",
+    "MP": "du fléau",
+    "FP": "du fléau"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Borealis",
+   "formes": {
+    "MS": "boréal",
+    "FS": "boréal",
+    "MP": "boréaux",
+    "FP": "boréales"
+   },
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Bramble",
+   "formes": {
+    "MS": "de ronces",
+    "FS": "de ronces",
+    "MP": "de ronces",
+    "FP": "de ronces"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Brimstone",
+   "formes": {
+    "MS": "sulfureux",
+    "FS": "sulfureuse",
+    "MP": "sulfureux",
+    "FP": "sulfureuses"
+   },
+   "tags": [
+    "trap",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Brood",
+   "formes": {
+    "MS": "géniteur",
+    "FS": "génitrice",
+    "MP": "géniteurs",
+    "FP": "génitrices"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Carrion",
+   "formes": {
+    "MS": "charognard",
+    "FS": "charognarde",
+    "MP": "charognards",
+    "FP": "charognardes"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Cataclysm",
+   "formes": {
+    "MS": "cataclysmique",
+    "FS": "cataclysmique",
+    "MP": "cataclysmiques",
+    "FP": "cataclysmiques"
+   },
+   "tags": [
+    "trap",
+    "maven_map",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Chimeric",
+   "formes": {
+    "MS": "chimérique",
+    "FS": "chimérique",
+    "MP": "chimériques",
+    "FP": "chimériques"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Corpse",
+   "formes": {
+    "MS": "cadavérique",
+    "FS": "cadavérique",
+    "MP": "cadavériques",
+    "FP": "cadavériques"
+   },
+   "tags": [
+    "trap",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Corruption",
+   "formes": {
+    "MS": "corrupteur",
+    "FS": "corruptrice",
+    "MP": "corrupteurs",
+    "FP": "corruptrices"
+   },
+   "tags": [
+    "trap",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Damnation",
+   "formes": {
+    "MS": "de la damnation",
+    "FS": "de la damnation",
+    "MP": "de la damnation",
+    "FP": "de la damnation"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Domination",
+   "formes": {
+    "MS": "dominateur",
+    "FS": "dominatrice",
+    "MP": "dominateurs",
+    "FP": "dominatrices"
+   },
+   "tags": [
+    "boots",
+    "belt"
+   ]
+  },
+  {
+   "en": "Demon",
+   "formes": {
+    "MS": "démoniaque",
+    "FS": "démoniaque",
+    "MP": "démoniaques",
+    "FP": "démoniaques"
+   },
+   "tags": [
+    "trap",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "beach",
+    "dungeon",
+    "cave",
+    "forest",
+    "swamp",
+    "mountain",
+    "temple",
+    "urban",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Doom",
+   "formes": {
+    "MS": "condamné",
+    "FS": "condamnée",
+    "MP": "condamnés",
+    "FP": "condamnées"
+   },
+   "tags": [
+    "trap",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Dragon",
+   "formes": {
+    "MS": "draconique",
+    "FS": "draconique",
+    "MP": "draconiques",
+    "FP": "draconiques"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Dusk",
+   "formes": {
+    "MS": "du crépuscule",
+    "FS": "du crépuscule",
+    "MP": "du crépuscule",
+    "FP": "du crépuscule"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "maven_map",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Eagle",
+   "formes": {
+    "MS": "de l'aigle",
+    "FS": "de l'aigle",
+    "MP": "de l'aigle",
+    "FP": "de l'aigle"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Eclipse",
+   "formes": {
+    "MS": "de l'éclipse",
+    "FS": "de l'éclipse",
+    "MP": "de l'éclipse",
+    "FP": "de l'éclipse"
+   },
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Eldritch",
+   "formes": {
+    "MS": "surnaturel",
+    "FS": "surnaturelles",
+    "MP": "surnaturels",
+    "FP": "surnaturelles"
+   },
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Empyrean",
+   "formes": {
+    "MS": "empyréen",
+    "FS": "empyréenne",
+    "MP": "empyréens",
+    "FP": "empyréennes"
+   },
+   "tags": [
+    "tower_augment",
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "primordial_map",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Entropy",
+   "formes": {
+    "MS": "entropique",
+    "FS": "entropique",
+    "MP": "entropiques",
+    "FP": "entropiques"
+   },
+   "tags": [
+    "trap",
+    "maven_map",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Eternity",
+   "formes": {
+    "MS": "de l'éternité",
+    "FS": "de l'éternité",
+    "MP": "de l'éternité",
+    "FP": "de l'éternité"
+   },
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Fate",
+   "formes": {
+    "MS": "du destin",
+    "FS": "du destin",
+    "MP": "du destin",
+    "FP": "du destin"
+   },
+   "tags": [
+    "trap",
+    "maven_map",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "trinket",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Foe",
+   "formes": {
+    "MS": "ennemi",
+    "FS": "ennemie",
+    "MP": "ennemis",
+    "FP": "ennemies"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Gale",
+   "formes": {
+    "MS": "venteux",
+    "FS": "venteuse",
+    "MP": "venteux",
+    "FP": "venteuses"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Ghoul",
+   "formes": {
+    "MS": "de la goule",
+    "FS": "de la goule",
+    "MP": "de la goule",
+    "FP": "de la goule"
+   },
+   "tags": [
+    "trap",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Gloom",
+   "formes": {
+    "MS": "obscur",
+    "FS": "obscure",
+    "MP": "obscurs",
+    "FP": "obscures"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Glyph",
+   "formes": {
+    "MS": "glyphique",
+    "FS": "glyphique",
+    "MP": "glyphiques",
+    "FP": "glyphiques"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Golem",
+   "formes": {
+    "MS": "du golem",
+    "FS": "du golem",
+    "MP": "du golem",
+    "FP": "du golem"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Havoc",
+   "formes": {
+    "MS": "dévastateur",
+    "FS": "dévastatrice",
+    "MP": "dévastateurs",
+    "FP": "dévastatrices"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "maven_map",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Honour",
+   "formes": {
+    "MS": "de l'honneur",
+    "FS": "de l'honneur",
+    "MP": "de l'honneur",
+    "FP": "de l'honneur"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Hypnotic",
+   "formes": {
+    "MS": "hypnotique",
+    "FS": "hypnotique",
+    "MP": "hypnotiques",
+    "FP": "hypnotiques"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Invasion",
+   "formes": {
+    "MS": "invasif",
+    "FS": "invasive",
+    "MP": "invasifs",
+    "FP": "invasives"
+   },
+   "tags": [
+    "belt",
+    "boots"
+   ]
+  },
+  {
+   "en": "Infinity",
+   "formes": {
+    "MS": "de l'infini",
+    "FS": "de l'infini",
+    "MP": "de l'infini",
+    "FP": "de l'infini"
+   },
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Kraken",
+   "formes": {
+    "MS": "du Kraken",
+    "FS": "du Kraken",
+    "MP": "du Kraken",
+    "FP": "du Kraken"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Loath",
+   "formes": {
+    "MS": "abject",
+    "FS": "abjecte",
+    "MP": "abjects",
+    "FP": "abjectes"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Maelstrom",
+   "formes": {
+    "MS": "du maelström",
+    "FS": "du maelström",
+    "MP": "du maelström",
+    "FP": "du maelström"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Mind",
+   "formes": {
+    "MS": "spirituel",
+    "FS": "spirituelle",
+    "MP": "spirituels",
+    "FP": "spirituelles"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Miracle",
+   "formes": {
+    "MS": "miraculeux",
+    "FS": "miraculeuse",
+    "MP": "miraculeux",
+    "FP": "miraculeuses"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "trinket",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Nemesis",
+   "formes": {
+    "MS": "rival",
+    "FS": "rivale",
+    "MP": "rivaux",
+    "FP": "rivales"
+   },
+   "tags": [
+    "boots",
+    "belt"
+   ]
+  },
+  {
+   "en": "Nova",
+   "formes": {
+    "MS": "astral",
+    "FS": "astrale",
+    "MP": "astraux",
+    "FP": "astrales"
+   },
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Oblivion",
+   "formes": {
+    "MS": "de l'oubli",
+    "FS": "de l'oubli",
+    "MP": "de l'oubli",
+    "FP": "de l'oubli"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "maven_map",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Onslaught",
+   "formes": {
+    "MS": "de l'assaut",
+    "FS": "de l'assaut",
+    "MP": "de l'assaut",
+    "FP": "de l'assaut"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Pandemonium",
+   "formes": {
+    "MS": "pandémoniaque",
+    "FS": "pandémoniaque",
+    "MP": "pandémoniaques",
+    "FP": "pandémoniaques"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "maven_map",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Paradox",
+   "formes": {
+    "MS": "du paradoxe",
+    "FS": "du paradoxe",
+    "MP": "du paradoxe",
+    "FP": "du paradoxe"
+   },
+   "tags": [
+    "focus",
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Phoenix",
+   "formes": {
+    "MS": "du phénix",
+    "FS": "du phénix",
+    "MP": "du phénix",
+    "FP": "du phénix"
+   },
+   "tags": [
+    "tower_augment",
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Plague",
+   "formes": {
+    "MS": "pestiféré",
+    "FS": "pestiférée",
+    "MP": "pestiférés",
+    "FP": "pestiférées"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Rage",
+   "formes": {
+    "MS": "enragé",
+    "FS": "enragée",
+    "MP": "enragés",
+    "FP": "enragées"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Rapture",
+   "formes": {
+    "MS": "du ravissement",
+    "FS": "du ravissement",
+    "MP": "du ravissement",
+    "FP": "du ravissement"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "maven_map",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Rift",
+   "formes": {
+    "MS": "de la faille",
+    "FS": "de la faille",
+    "MP": "de la faille",
+    "FP": "de la faille"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "maven_map",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Rune",
+   "formes": {
+    "MS": "runique",
+    "FS": "runique",
+    "MP": "runiques",
+    "FP": "runiques"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Skull",
+   "formes": {
+    "MS": "du crâne",
+    "FS": "du crâne",
+    "MP": "du crâne",
+    "FP": "du crâne"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Sol",
+   "formes": {
+    "MS": "solaire",
+    "FS": "solaire",
+    "MP": "solaires",
+    "FP": "solaires"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Sorrow",
+   "formes": {
+    "MS": "triste",
+    "FS": "triste",
+    "MP": "tristes",
+    "FP": "tristes"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Soul",
+   "formes": {
+    "MS": "animique",
+    "FS": "animique",
+    "MP": "animiques",
+    "FP": "animiques"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Spirit",
+   "formes": {
+    "MS": "de l'esprit",
+    "FS": "de l'esprit",
+    "MP": "de l'esprit",
+    "FP": "de l'esprit"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Storm",
+   "formes": {
+    "MS": "orageux",
+    "FS": "orageuse",
+    "MP": "orageux",
+    "FP": "orageuses"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Tempest",
+   "formes": {
+    "MS": "tempétueux",
+    "FS": "tempétueuse",
+    "MP": "tempétueux",
+    "FP": "tempétueuses"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Torment",
+   "formes": {
+    "MS": "tourmenté",
+    "FS": "tourmentée",
+    "MP": "tourmentés",
+    "FP": "tourmentées"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Vengeance",
+   "formes": {
+    "MS": "vengeur",
+    "FS": "vengeresse",
+    "MP": "vengeurs",
+    "FP": "vengeresses"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Victory",
+   "formes": {
+    "MS": "victorieux",
+    "FS": "victorieuse",
+    "MP": "victorieux",
+    "FP": "victorieuses"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "trinket",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Viper",
+   "formes": {
+    "MS": "vipérin",
+    "FS": "vipérine",
+    "MP": "vipérins",
+    "FP": "vipérines"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Woe",
+   "formes": {
+    "MS": "afflictif",
+    "FS": "afflictive",
+    "MP": "afflictifs",
+    "FP": "afflictives"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Wrath",
+   "formes": {
+    "MS": "courroucé",
+    "FS": "courroucée",
+    "MP": "courroucés",
+    "FP": "courroucées"
+   },
+   "tags": [
+    "trap",
+    "focus",
+    "fishing_rod",
+    "heist_equipment_reward",
+    "amulet",
+    "ring",
+    "trinket",
+    "heist_contract",
+    "heist_blueprint",
+    "heist_equipment_tool",
+    "heist_equipment_weapon",
+    "heist_equipment_utility",
+    "belt",
+    "quiver",
+    "weapon",
+    "armour",
+    "staff",
+    "wand",
+    "sceptre"
+   ]
+  },
+  {
+   "en": "Wet",
+   "formes": {
+    "MS": "humide",
+    "FS": "humide",
+    "MP": "humides",
+    "FP": "humides"
+   },
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Zenith",
+   "formes": {
+    "MS": "du zénith",
+    "FS": "du zénith",
+    "MP": "du zénith",
+    "FP": "du zénith"
+   },
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Doomed",
+   "formes": {
+    "MS": "voué à l'échec",
+    "FS": "vouée à l'échec",
+    "MP": "voués à l'échec",
+    "FP": "vouées à l'échec"
+   },
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Luminous",
+   "formes": {
+    "MS": "lumineux",
+    "FS": "lumineuse",
+    "MP": "lumineux",
+    "FP": "lumineuses"
+   },
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Vivid",
+   "formes": {
+    "MS": "vif",
+    "FS": "vive",
+    "MP": "vifs",
+    "FP": "vives"
+   },
+   "tags": [
+    "jewel",
+    "watchstone",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Fulcent",
+   "formes": {
+    "MS": "brillant",
+    "FS": "brillante",
+    "MP": "brillants",
+    "FP": "brillantes"
+   },
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Ill-fated",
+   "formes": {
+    "MS": "funeste",
+    "FS": "funeste",
+    "MP": "funestes",
+    "FP": "funestes"
+   },
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Arduous",
+   "formes": {
+    "MS": "ardu",
+    "FS": "ardue",
+    "MP": "ardus",
+    "FP": "ardues"
+   },
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Legendary",
+   "formes": {
+    "MS": "légendaire",
+    "FS": "légendaire",
+    "MP": "légendaires",
+    "FP": "légendaires"
+   },
+   "tags": [
+    "tower_augment",
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Mythical",
+   "formes": {
+    "MS": "fabuleux",
+    "FS": "fabuleuse",
+    "MP": "fabuleux",
+    "FP": "fabuleuses"
+   },
+   "tags": [
+    "tower_augment",
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Lonely",
+   "formes": {
+    "MS": "esseulé",
+    "FS": "esseulée",
+    "MP": "esseulés",
+    "FP": "esseulées"
+   },
+   "tags": [
+    "expedition_logbook",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Druidic",
+   "formes": {
+    "MS": "Druidique",
+    "FS": "Druidique",
+    "MP": "Druidiques",
+    "FP": "Druidiques"
+   },
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Maji",
+   "formes": {
+    "MS": "Maji",
+    "FS": "Maji",
+    "MP": "Maji",
+    "FP": "Maji"
+   },
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Wildwood",
+   "formes": {
+    "MS": "Sylve",
+    "FS": "Sylve",
+    "MP": "Sylves",
+    "FP": "Sylves"
+   },
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Ageless",
+   "formes": {
+    "MS": "Intemporel",
+    "FS": "Intemporelle",
+    "MP": "Intemporels",
+    "FP": "Intemporelles"
+   },
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Misty",
+   "formes": {
+    "MS": "Brumeux",
+    "FS": "Brumeuse",
+    "MP": "Brumeux",
+    "FP": "Brumeuses"
+   },
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Draoicht",
+   "formes": {
+    "MS": "Draíocht",
+    "FS": "Draíocht",
+    "MP": "Draíocht",
+    "FP": "Draíocht"
+   },
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Wispborne",
+   "formes": {
+    "MS": "Flammené",
+    "FS": "Flammenée",
+    "MP": "Flammenés",
+    "FP": "Flammenées"
+   },
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Primal",
+   "formes": {
+    "MS": "Primitif",
+    "FS": "Primitive",
+    "MP": "Primitifs",
+    "FP": "Primitives"
+   },
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Sacred",
+   "formes": {
+    "MS": "Sacré",
+    "FS": "Sacrée",
+    "MP": "Sacrés",
+    "FP": "Sacrées"
+   },
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Wild",
+   "formes": {
+    "MS": "Sauvage",
+    "FS": "Sauvage",
+    "MP": "Sauvages",
+    "FP": "Sauvages"
+   },
+   "tags": [
+    "talisman"
+   ]
+  }
+ ],
+ "suffixes": [
+  {
+   "en": "Abyss",
+   "fr": "Abîme",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Apex",
+   "fr": "Sommet",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Bind",
+   "fr": "Entrave",
+   "genre": "F",
+   "tags": [
+    "belt",
+    "map"
+   ]
+  },
+  {
+   "en": "Core",
+   "fr": "Cœur",
+   "genre": "M",
+   "tags": [
+    "crossbow"
+   ]
+  },
+  {
+   "en": "Cradle",
+   "fr": "Berceau",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Crest",
+   "fr": "Crête",
+   "genre": "F",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Edge",
+   "fr": "Tranchant",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook",
+    "spear",
+    "axe",
+    "sword",
+    "dagger",
+    "claw",
+    "wand",
+    "map"
+   ]
+  },
+  {
+   "en": "Frontier",
+   "fr": "Frontière",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Keep",
+   "fr": "Forteresse",
+   "genre": "F",
+   "tags": [
+    "helmet",
+    "body_armour"
+   ]
+  },
+  {
+   "en": "Panorama",
+   "fr": "Panorama",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Reaches",
+   "fr": "Confins",
+   "genre": "MP",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Refuge",
+   "fr": "Refuge",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook",
+    "shield",
+    "heist_equipment_utility",
+    "focus"
+   ]
+  },
+  {
+   "en": "Remains",
+   "fr": "Décombres",
+   "genre": "MP",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Remnant",
+   "fr": "Vestiges",
+   "genre": "MP",
+   "tags": [
+    "expedition_logbook",
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Secrets",
+   "fr": "Secrets",
+   "genre": "MP",
+   "tags": [
+    "tower_augment",
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Sepulcher",
+   "fr": "Sépulcre",
+   "genre": "M",
+   "tags": [
+    "dungeon",
+    "temple"
+   ]
+  },
+  {
+   "en": "Shadows",
+   "fr": "Ombres",
+   "genre": "FP",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Shard",
+   "fr": "Éclat",
+   "genre": "M",
+   "tags": [
+    "jewel"
+   ]
+  },
+  {
+   "en": "Solitude",
+   "fr": "Solitude",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook",
+    "map"
+   ]
+  },
+  {
+   "en": "Trap",
+   "fr": "Piège",
+   "genre": "M",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Waste",
+   "fr": "Néant",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Aegis",
+   "fr": "Égide",
+   "genre": "F",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Anthem",
+   "fr": "Hymne",
+   "genre": "M",
+   "tags": [
+    "tower_augment",
+    "focus"
+   ]
+  },
+  {
+   "en": "Arbiter",
+   "fr": "Juge",
+   "genre": "M",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Arch",
+   "fr": "Arche",
+   "genre": "F",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Arrow",
+   "fr": "Flèches",
+   "genre": "FP",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Badge",
+   "fr": "Insigne",
+   "genre": "M",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Band",
+   "fr": "Chevalière",
+   "genre": "F",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Bane",
+   "fr": "Fléau",
+   "genre": "M",
+   "tags": [
+    "axe",
+    "sword",
+    "staff",
+    "sceptre",
+    "bow",
+    "claw",
+    "dagger",
+    "wand",
+    "mace",
+    "flail",
+    "warstaff",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Barb",
+   "fr": "Pointe",
+   "genre": "F",
+   "tags": [
+    "fishing_rod",
+    "sword",
+    "quiver",
+    "claw",
+    "dagger",
+    "wand"
+   ]
+  },
+  {
+   "en": "Barrage",
+   "fr": "Averse",
+   "genre": "F",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Barrier",
+   "fr": "Barrière",
+   "genre": "F",
+   "tags": [
+    "focus",
+    "shield"
+   ]
+  },
+  {
+   "en": "Bastion",
+   "fr": "Bastion",
+   "genre": "M",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Batter",
+   "fr": "Broyeuse",
+   "genre": "F",
+   "tags": [
+    "mace",
+    "flail"
+   ]
+  },
+  {
+   "en": "Beads",
+   "fr": "Perles",
+   "genre": "FP",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Beak",
+   "fr": "Bec",
+   "genre": "M",
+   "tags": [
+    "axe",
+    "sword"
+   ]
+  },
+  {
+   "en": "Beam",
+   "fr": "Hampe",
+   "genre": "F",
+   "tags": [
+    "staff",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Bite",
+   "fr": "Morsure",
+   "genre": "F",
+   "tags": [
+    "axe",
+    "sword",
+    "quiver",
+    "dagger",
+    "claw",
+    "wand",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Blast",
+   "fr": "Souffle",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "bow",
+    "flail"
+   ]
+  },
+  {
+   "en": "Blow",
+   "fr": "Impact",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "sceptre",
+    "flail"
+   ]
+  },
+  {
+   "en": "Blunt",
+   "fr": "Casse-tête",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "flail"
+   ]
+  },
+  {
+   "en": "Bolt",
+   "fr": "Carreaux",
+   "genre": "MP",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Bond",
+   "fr": "Liens",
+   "genre": "MP",
+   "tags": [
+    "belt",
+    "heist_contract",
+    "heist_blueprint",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Braid",
+   "fr": "Sautoir",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Branch",
+   "fr": "Branche",
+   "genre": "F",
+   "tags": [
+    "staff",
+    "bow",
+    "wand",
+    "warstaff",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Brand",
+   "fr": "Estampilleur",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "quiver",
+    "flail"
+   ]
+  },
+  {
+   "en": "Breaker",
+   "fr": "Briseur",
+   "genre": "M",
+   "tags": [
+    "sceptre",
+    "mace",
+    "flail"
+   ]
+  },
+  {
+   "en": "Breeze",
+   "fr": "Typhon",
+   "genre": "M",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Brow",
+   "fr": "Front",
+   "genre": "M",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Buckle",
+   "fr": "Boucle",
+   "genre": "F",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Bulwark",
+   "fr": "Rempart",
+   "genre": "M",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Burst",
+   "fr": "Éclateuse",
+   "genre": "F",
+   "tags": [
+    "mace",
+    "flail"
+   ]
+  },
+  {
+   "en": "Butcher",
+   "fr": "Bouchère",
+   "genre": "F",
+   "tags": [
+    "axe"
+   ]
+  },
+  {
+   "en": "Call",
+   "fr": "Appel",
+   "genre": "M",
+   "tags": [
+    "staff",
+    "sceptre",
+    "wand",
+    "maven_map",
+    "focus",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Carapace",
+   "fr": "Carapace",
+   "genre": "F",
+   "tags": [
+    "body_armour"
+   ]
+  },
+  {
+   "en": "Caress",
+   "fr": "Caresse",
+   "genre": "F",
+   "tags": [
+    "gloves",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Chant",
+   "fr": "Mélopée",
+   "genre": "F",
+   "tags": [
+    "staff",
+    "sceptre",
+    "wand",
+    "focus",
+    "warstaff",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Charm",
+   "fr": "Fétiche",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "wand",
+    "focus",
+    "trinket"
+   ]
+  },
+  {
+   "en": "Choker",
+   "fr": "Ras-de-cou",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Circle",
+   "fr": "Cercle",
+   "genre": "M",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Clasp",
+   "fr": "Fermoir",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "belt"
+   ]
+  },
+  {
+   "en": "Claw",
+   "fr": "Griffes",
+   "genre": "FP",
+   "tags": [
+    "gloves",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Cloak",
+   "fr": "Cape",
+   "genre": "F",
+   "tags": [
+    "body_armour",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Clutches",
+   "fr": "Poigne",
+   "genre": "F",
+   "tags": [
+    "gloves",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Coat",
+   "fr": "Manteau",
+   "genre": "M",
+   "tags": [
+    "body_armour",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Coil",
+   "fr": "Torsade",
+   "genre": "F",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Collar",
+   "fr": "Collier",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Cord",
+   "fr": "Cordon",
+   "genre": "M",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Corona",
+   "fr": "Diadème",
+   "genre": "M",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Cowl",
+   "fr": "Capuche",
+   "genre": "F",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Crack",
+   "fr": "Fissure",
+   "genre": "F",
+   "tags": [
+    "mace",
+    "sceptre",
+    "flail"
+   ]
+  },
+  {
+   "en": "Crown",
+   "fr": "Couronne",
+   "genre": "F",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Crusher",
+   "fr": "Écraseur",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "sceptre",
+    "flail"
+   ]
+  },
+  {
+   "en": "Cry",
+   "fr": "Clameur",
+   "genre": "F",
+   "tags": [
+    "staff",
+    "sceptre",
+    "wand",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Curtain",
+   "fr": "Rideau",
+   "genre": "M",
+   "tags": [
+    "body_armour"
+   ]
+  },
+  {
+   "en": "Dart",
+   "fr": "Fléchettes",
+   "genre": "FP",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Dash",
+   "fr": "Ruée",
+   "genre": "F",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Dome",
+   "fr": "Dôme",
+   "genre": "M",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Duty",
+   "fr": "Devoir",
+   "genre": "M",
+   "tags": [
+    "shield",
+    "maven_map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Emblem",
+   "fr": "Emblème",
+   "genre": "M",
+   "tags": [
+    "tower_augment",
+    "shield",
+    "focus",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Etcher",
+   "fr": "Graveur",
+   "genre": "M",
+   "tags": [
+    "axe",
+    "dagger"
+   ]
+  },
+  {
+   "en": "Eye",
+   "fr": "Œil",
+   "genre": "M",
+   "tags": [
+    "jewel",
+    "watchstone",
+    "ring"
+   ]
+  },
+  {
+   "en": "Fang",
+   "fr": "Croc",
+   "genre": "M",
+   "tags": [
+    "sword",
+    "dagger",
+    "claw",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Fend",
+   "fr": "Parade",
+   "genre": "F",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Finger",
+   "fr": "Doigt",
+   "genre": "M",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Fingers",
+   "fr": "Doigts",
+   "genre": "MP",
+   "tags": [
+    "gloves"
+   ]
+  },
+  {
+   "en": "Fist",
+   "fr": "Poing",
+   "genre": "M",
+   "tags": [
+    "gloves",
+    "claw",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Fletch",
+   "fr": "Empenne",
+   "genre": "F",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Flight",
+   "fr": "Essor",
+   "genre": "M",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Girdle",
+   "fr": "Sangle",
+   "genre": "F",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Glance",
+   "fr": "Vision",
+   "genre": "F",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Glare",
+   "fr": "Pupille",
+   "genre": "F",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Globe",
+   "fr": "Globe",
+   "genre": "M",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Gnarl",
+   "fr": "Torsion",
+   "genre": "F",
+   "tags": [
+    "staff",
+    "sceptre",
+    "wand",
+    "warstaff",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Gnash",
+   "fr": "Grincement",
+   "genre": "M",
+   "tags": [
+    "axe",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Goad",
+   "fr": "Impulsion",
+   "genre": "F",
+   "tags": [
+    "boots",
+    "staff",
+    "wand",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Gorget",
+   "fr": "Carcan",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Grasp",
+   "fr": "Étreinte",
+   "genre": "F",
+   "tags": [
+    "ring",
+    "gloves",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Grinder",
+   "fr": "Broyeur",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "sceptre",
+    "flail"
+   ]
+  },
+  {
+   "en": "Grip",
+   "fr": "Prise",
+   "genre": "F",
+   "tags": [
+    "ring",
+    "gloves",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Guard",
+   "fr": "Gardien",
+   "genre": "M",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Guardian",
+   "fr": "Garde",
+   "genre": "F",
+   "tags": [
+    "helmet",
+    "body_armour",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Guide",
+   "fr": "Guide",
+   "genre": "M",
+   "tags": [
+    "bow",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Gutter",
+   "fr": "Éventreuse",
+   "genre": "F",
+   "tags": [
+    "sword",
+    "dagger",
+    "claw"
+   ]
+  },
+  {
+   "en": "Gyre",
+   "fr": "Entortillement",
+   "genre": "M",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Hail",
+   "fr": "Grêle",
+   "genre": "F",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Halo",
+   "fr": "Auréole",
+   "genre": "F",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Hand",
+   "fr": "Mains",
+   "genre": "FP",
+   "tags": [
+    "gloves"
+   ]
+  },
+  {
+   "en": "Harness",
+   "fr": "Harnais",
+   "genre": "M",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Heart",
+   "fr": "Cœur",
+   "genre": "M",
+   "tags": [
+    "jewel",
+    "watchstone",
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Hide",
+   "fr": "Pelage",
+   "genre": "M",
+   "tags": [
+    "body_armour",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Hold",
+   "fr": "Emprise",
+   "genre": "F",
+   "tags": [
+    "ring",
+    "gloves"
+   ]
+  },
+  {
+   "en": "Hoof",
+   "fr": "Sabots",
+   "genre": "MP",
+   "tags": [
+    "boots",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Horn",
+   "fr": "Corne",
+   "genre": "F",
+   "tags": [
+    "helmet",
+    "bow"
+   ]
+  },
+  {
+   "en": "Hunger",
+   "fr": "Faim",
+   "genre": "F",
+   "tags": [
+    "axe",
+    "sword",
+    "dagger",
+    "claw",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Idol",
+   "fr": "Idole",
+   "genre": "F",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Impaler",
+   "fr": "Perforation",
+   "genre": "F",
+   "tags": [
+    "sword",
+    "quiver",
+    "dagger",
+    "claw"
+   ]
+  },
+  {
+   "en": "Iridescence",
+   "fr": "Iridescence",
+   "genre": "F",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Jack",
+   "fr": "Veste",
+   "genre": "F",
+   "tags": [
+    "body_armour"
+   ]
+  },
+  {
+   "en": "Knell",
+   "fr": "Glas",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "sceptre",
+    "flail",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Knot",
+   "fr": "Nœud",
+   "genre": "M",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Knuckle",
+   "fr": "Phalange",
+   "genre": "F",
+   "tags": [
+    "ring",
+    "gloves"
+   ]
+  },
+  {
+   "en": "Lash",
+   "fr": "Lanière",
+   "genre": "F",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "League",
+   "fr": "Lieues",
+   "genre": "FP",
+   "tags": [
+    "tower_augment",
+    "boots"
+   ]
+  },
+  {
+   "en": "Leash",
+   "fr": "Laisse",
+   "genre": "F",
+   "tags": [
+    "belt",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Leer",
+   "fr": "Iris",
+   "genre": "M",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Lock",
+   "fr": "Verrou",
+   "genre": "M",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Locket",
+   "fr": "Médaillon",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet",
+    "belt"
+   ]
+  },
+  {
+   "en": "Loop",
+   "fr": "Maillon",
+   "genre": "M",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Mangler",
+   "fr": "Massacreuse",
+   "genre": "F",
+   "tags": [
+    "axe",
+    "mace",
+    "flail"
+   ]
+  },
+  {
+   "en": "Mantle",
+   "fr": "Mante",
+   "genre": "F",
+   "tags": [
+    "body_armour"
+   ]
+  },
+  {
+   "en": "March",
+   "fr": "Marche",
+   "genre": "F",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Mark",
+   "fr": "Empreinte",
+   "genre": "F",
+   "tags": [
+    "shield",
+    "bow"
+   ]
+  },
+  {
+   "en": "Mast",
+   "fr": "Mât",
+   "genre": "M",
+   "tags": [
+    "staff",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Medallion",
+   "fr": "Médaille",
+   "genre": "F",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Mitts",
+   "fr": "Mitaines",
+   "genre": "FP",
+   "tags": [
+    "gloves"
+   ]
+  },
+  {
+   "en": "Nail",
+   "fr": "Ongle",
+   "genre": "M",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Nails",
+   "fr": "Clous",
+   "genre": "MP",
+   "tags": [
+    "quiver",
+    "gloves"
+   ]
+  },
+  {
+   "en": "Needle",
+   "fr": "Aiguille",
+   "genre": "F",
+   "tags": [
+    "sword",
+    "quiver",
+    "dagger",
+    "claw",
+    "wand"
+   ]
+  },
+  {
+   "en": "Nock",
+   "fr": "Encoche",
+   "genre": "F",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Noose",
+   "fr": "Collet",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Pace",
+   "fr": "Cadence",
+   "genre": "F",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Palm",
+   "fr": "Paumes",
+   "genre": "FP",
+   "tags": [
+    "gloves"
+   ]
+  },
+  {
+   "en": "Paw",
+   "fr": "Pattes",
+   "genre": "FP",
+   "tags": [
+    "gloves",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Peak",
+   "fr": "Pic",
+   "genre": "M",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Pelt",
+   "fr": "Fourrure",
+   "genre": "F",
+   "tags": [
+    "body_armour",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Pendant",
+   "fr": "Pendentif",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Pile",
+   "fr": "Pieu",
+   "genre": "M",
+   "tags": [
+    "staff",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Pillar",
+   "fr": "Pilier",
+   "genre": "M",
+   "tags": [
+    "staff",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Pith",
+   "fr": "Quintessence",
+   "genre": "F",
+   "tags": [
+    "focus"
+   ]
+  },
+  {
+   "en": "Pole",
+   "fr": "Perche",
+   "genre": "F",
+   "tags": [
+    "staff",
+    "fishing_rod",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Post",
+   "fr": "Poteau",
+   "genre": "M",
+   "tags": [
+    "staff",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Quill",
+   "fr": "Épines",
+   "genre": "FP",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Rain",
+   "fr": "Pluie",
+   "genre": "F",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Ram",
+   "fr": "Bélier",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "sceptre",
+    "flail"
+   ]
+  },
+  {
+   "en": "Razor",
+   "fr": "Rasoir",
+   "genre": "M",
+   "tags": [
+    "sword",
+    "dagger",
+    "claw"
+   ]
+  },
+  {
+   "en": "Reach",
+   "fr": "Portée",
+   "genre": "F",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Rend",
+   "fr": "Déchireuse",
+   "genre": "F",
+   "tags": [
+    "axe",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Road",
+   "fr": "Allée",
+   "genre": "F",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Roar",
+   "fr": "Rugissement",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "flail",
+    "axe",
+    "staff",
+    "sceptre",
+    "claw",
+    "warstaff",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Rock",
+   "fr": "Roc",
+   "genre": "M",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Rod",
+   "fr": "Tiges",
+   "genre": "FP",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Rook",
+   "fr": "Bastide",
+   "genre": "F",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Rosary",
+   "fr": "Rosaire",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Ruin",
+   "fr": "Ruine",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone",
+    "mace",
+    "flail",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Salvation",
+   "fr": "Providence",
+   "genre": "F",
+   "tags": [
+    "tower_augment",
+    "helmet",
+    "body_armour",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Sanctuary",
+   "fr": "Sanctuaire",
+   "genre": "M",
+   "tags": [
+    "shield",
+    "body_armour",
+    "heist_equipment_utility"
+   ]
+  },
+  {
+   "en": "Saw",
+   "fr": "Scie",
+   "genre": "F",
+   "tags": [
+    "sword"
+   ]
+  },
+  {
+   "en": "Scalpel",
+   "fr": "Scalpel",
+   "genre": "M",
+   "tags": [
+    "sword",
+    "dagger"
+   ]
+  },
+  {
+   "en": "Scarab",
+   "fr": "Scarabée",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Scratch",
+   "fr": "Entaille",
+   "genre": "F",
+   "tags": [
+    "sword",
+    "dagger",
+    "claw",
+    "wand",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Sever",
+   "fr": "Mutilatrice",
+   "genre": "F",
+   "tags": [
+    "axe",
+    "sword",
+    "dagger"
+   ]
+  },
+  {
+   "en": "Shackle",
+   "fr": "Entrave",
+   "genre": "F",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Shatter",
+   "fr": "Destruction",
+   "genre": "F",
+   "tags": [
+    "mace",
+    "flail"
+   ]
+  },
+  {
+   "en": "Shell",
+   "fr": "Coque",
+   "genre": "F",
+   "tags": [
+    "body_armour"
+   ]
+  },
+  {
+   "en": "Shelter",
+   "fr": "Abri",
+   "genre": "M",
+   "tags": [
+    "helmet",
+    "body_armour",
+    "heist_equipment_utility"
+   ]
+  },
+  {
+   "en": "Shot",
+   "fr": "Rafales",
+   "genre": "FP",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Shroud",
+   "fr": "Linceul",
+   "genre": "M",
+   "tags": [
+    "body_armour",
+    "heist_equipment_utility"
+   ]
+  },
+  {
+   "en": "Siege",
+   "fr": "Assaut",
+   "genre": "M",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Skewer",
+   "fr": "Embrocheuse",
+   "genre": "F",
+   "tags": [
+    "sword",
+    "quiver",
+    "dagger",
+    "claw"
+   ]
+  },
+  {
+   "en": "Skin",
+   "fr": "Peau",
+   "genre": "F",
+   "tags": [
+    "body_armour",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Slayer",
+   "fr": "Pourfendeuse",
+   "genre": "F",
+   "tags": [
+    "axe"
+   ]
+  },
+  {
+   "en": "Slicer",
+   "fr": "Trancheuse",
+   "genre": "F",
+   "tags": [
+    "sword",
+    "dagger",
+    "claw"
+   ]
+  },
+  {
+   "en": "Slippers",
+   "fr": "Chaussons",
+   "genre": "MP",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Smasher",
+   "fr": "Fracas",
+   "genre": "M",
+   "tags": [
+    "mace",
+    "sceptre",
+    "flail"
+   ]
+  },
+  {
+   "en": "Snare",
+   "fr": "Attrape",
+   "genre": "F",
+   "tags": [
+    "fishing_rod",
+    "belt"
+   ]
+  },
+  {
+   "en": "Sole",
+   "fr": "Semelles",
+   "genre": "FP",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Song",
+   "fr": "Chanson",
+   "genre": "F",
+   "tags": [
+    "axe",
+    "sword",
+    "staff",
+    "bow",
+    "sceptre",
+    "dagger",
+    "claw",
+    "wand",
+    "warstaff",
+    "focus",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Span",
+   "fr": "Envergure",
+   "genre": "F",
+   "tags": [
+    "boots",
+    "shield"
+   ]
+  },
+  {
+   "en": "Spark",
+   "fr": "Étincelle",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone",
+    "boots"
+   ]
+  },
+  {
+   "en": "Spawn",
+   "fr": "Engeance",
+   "genre": "F",
+   "tags": [
+    "axe",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Spear",
+   "fr": "Épieux",
+   "genre": "MP",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Spell",
+   "fr": "Sortilège",
+   "genre": "M",
+   "tags": [
+    "staff",
+    "sceptre",
+    "wand",
+    "focus",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Sphere",
+   "fr": "Sphère",
+   "genre": "F",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Spike",
+   "fr": "Pointes",
+   "genre": "FP",
+   "tags": [
+    "quiver"
+   ]
+  },
+  {
+   "en": "Spiker",
+   "fr": "Transperceuse",
+   "genre": "F",
+   "tags": [
+    "sword",
+    "dagger",
+    "claw"
+   ]
+  },
+  {
+   "en": "Spiral",
+   "fr": "Spirale",
+   "genre": "F",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Spire",
+   "fr": "Pinacle",
+   "genre": "M",
+   "tags": [
+    "staff",
+    "quiver",
+    "wand",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Splitter",
+   "fr": "Morceleuse",
+   "genre": "F",
+   "tags": [
+    "axe"
+   ]
+  },
+  {
+   "en": "Spur",
+   "fr": "Éperons",
+   "genre": "MP",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Star",
+   "fr": "Étoile",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone",
+    "helmet",
+    "mace",
+    "sceptre",
+    "focus",
+    "flail"
+   ]
+  },
+  {
+   "en": "Stinger",
+   "fr": "Dard",
+   "genre": "M",
+   "tags": [
+    "sword",
+    "bow",
+    "quiver",
+    "dagger",
+    "claw"
+   ]
+  },
+  {
+   "en": "Strap",
+   "fr": "Pourtour",
+   "genre": "M",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Stride",
+   "fr": "Foulées",
+   "genre": "FP",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Strike",
+   "fr": "Atteinte",
+   "genre": "F",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Suit",
+   "fr": "Tenue",
+   "genre": "F",
+   "tags": [
+    "body_armour"
+   ]
+  },
+  {
+   "en": "Sunder",
+   "fr": "Découpeuse",
+   "genre": "F",
+   "tags": [
+    "axe"
+   ]
+  },
+  {
+   "en": "Talons",
+   "fr": "Serres",
+   "genre": "FP",
+   "tags": [
+    "claw",
+    "gloves",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Tether",
+   "fr": "Longe",
+   "genre": "F",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Thirst",
+   "fr": "Soif",
+   "genre": "F",
+   "tags": [
+    "axe",
+    "sword",
+    "bow",
+    "dagger",
+    "claw",
+    "wand"
+   ]
+  },
+  {
+   "en": "Thread",
+   "fr": "Fil",
+   "genre": "M",
+   "tags": [
+    "belt"
+   ]
+  },
+  {
+   "en": "Thresher",
+   "fr": "Roueuse",
+   "genre": "F",
+   "tags": [
+    "mace",
+    "flail"
+   ]
+  },
+  {
+   "en": "Thunder",
+   "fr": "Tonnerre",
+   "genre": "M",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Torc",
+   "fr": "Torque",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_reward",
+    "amulet"
+   ]
+  },
+  {
+   "en": "Touch",
+   "fr": "Toucher",
+   "genre": "M",
+   "tags": [
+    "gloves"
+   ]
+  },
+  {
+   "en": "Tower",
+   "fr": "Tour",
+   "genre": "F",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Track",
+   "fr": "Piste",
+   "genre": "F",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Trail",
+   "fr": "Sentier",
+   "genre": "M",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Tread",
+   "fr": "Allure",
+   "genre": "F",
+   "tags": [
+    "boots"
+   ]
+  },
+  {
+   "en": "Turn",
+   "fr": "Anse",
+   "genre": "F",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Twine",
+   "fr": "Corde",
+   "genre": "F",
+   "tags": [
+    "belt",
+    "bow"
+   ]
+  },
+  {
+   "en": "Twirl",
+   "fr": "Tourbillon",
+   "genre": "M",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Urge",
+   "fr": "Pulsion",
+   "genre": "F",
+   "tags": [
+    "boots",
+    "maven_map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Veil",
+   "fr": "Voile",
+   "genre": "M",
+   "tags": [
+    "helmet",
+    "body_armour",
+    "heist_equipment_utility"
+   ]
+  },
+  {
+   "en": "Visage",
+   "fr": "Visage",
+   "genre": "M",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Vise",
+   "fr": "Étaux",
+   "genre": "MP",
+   "tags": [
+    "gloves"
+   ]
+  },
+  {
+   "en": "Visor",
+   "fr": "Visière",
+   "genre": "F",
+   "tags": [
+    "helmet"
+   ]
+  },
+  {
+   "en": "Volley",
+   "fr": "Salve",
+   "genre": "F",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Ward",
+   "fr": "Protecteur",
+   "genre": "M",
+   "tags": [
+    "helmet",
+    "body_armour",
+    "shield",
+    "trinket",
+    "focus"
+   ]
+  },
+  {
+   "en": "Watch",
+   "fr": "Guetteur",
+   "genre": "M",
+   "tags": [
+    "shield"
+   ]
+  },
+  {
+   "en": "Weaver",
+   "fr": "Tisseur",
+   "genre": "M",
+   "tags": [
+    "staff",
+    "sceptre",
+    "wand",
+    "focus",
+    "warstaff"
+   ]
+  },
+  {
+   "en": "Whorl",
+   "fr": "Volute",
+   "genre": "F",
+   "tags": [
+    "ring"
+   ]
+  },
+  {
+   "en": "Wish",
+   "fr": "Souhait",
+   "genre": "M",
+   "tags": [
+    "focus"
+   ]
+  },
+  {
+   "en": "Wind",
+   "fr": "Vent",
+   "genre": "M",
+   "tags": [
+    "bow"
+   ]
+  },
+  {
+   "en": "Wing",
+   "fr": "Aile",
+   "genre": "F",
+   "tags": [
+    "shield",
+    "bow"
+   ]
+  },
+  {
+   "en": "Wrap",
+   "fr": "Gabardine",
+   "genre": "F",
+   "tags": [
+    "body_armour"
+   ]
+  },
+  {
+   "en": "Wreck",
+   "fr": "Dévastatrice",
+   "genre": "F",
+   "tags": [
+    "mace",
+    "flail"
+   ]
+  },
+  {
+   "en": "Warden",
+   "fr": "Veilleuse",
+   "genre": "F",
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Cast",
+   "fr": "Lancer",
+   "genre": "M",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Line",
+   "fr": "Ligne",
+   "genre": "F",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Tackle",
+   "fr": "Attirail",
+   "genre": "M",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Lure",
+   "fr": "Leurre",
+   "genre": "M",
+   "tags": [
+    "fishing_rod",
+    "trinket"
+   ]
+  },
+  {
+   "en": "Bait",
+   "fr": "Appât",
+   "genre": "M",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Fish",
+   "fr": "Poisson",
+   "genre": "M",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Breach",
+   "fr": "Saut",
+   "genre": "M",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Angler",
+   "fr": "Pêcheuse",
+   "genre": "F",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Sinker",
+   "fr": "Plomb",
+   "genre": "M",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Chum",
+   "fr": "Amorce",
+   "genre": "F",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Gill",
+   "fr": "Branchie",
+   "genre": "F",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Jig",
+   "fr": "Hameçon",
+   "genre": "M",
+   "tags": [
+    "fishing_rod"
+   ]
+  },
+  {
+   "en": "Prism",
+   "fr": "Prisme",
+   "genre": "M",
+   "tags": [
+    "jewel",
+    "watchstone",
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Hope",
+   "fr": "Espoir",
+   "genre": "M",
+   "tags": [
+    "jewel",
+    "watchstone",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Dream",
+   "fr": "Rêve",
+   "genre": "M",
+   "tags": [
+    "dexjewel",
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Bliss",
+   "fr": "Bonheur",
+   "genre": "M",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Delirium",
+   "fr": "Délire",
+   "genre": "M",
+   "tags": [
+    "dexjewel"
+   ]
+  },
+  {
+   "en": "Solace",
+   "fr": "Réconfort",
+   "genre": "M",
+   "tags": [
+    "jewel",
+    "watchstone",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Wisdom",
+   "fr": "Sagesse",
+   "genre": "F",
+   "tags": [
+    "intjewel"
+   ]
+  },
+  {
+   "en": "Desire",
+   "fr": "Désir",
+   "genre": "M",
+   "tags": [
+    "trinket",
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Creed",
+   "fr": "Dogme",
+   "genre": "M",
+   "tags": [
+    "trinket",
+    "jewel",
+    "watchstone",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Wound",
+   "fr": "Blessure",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Blood",
+   "fr": "Sang",
+   "genre": "M",
+   "tags": [
+    "strjewel"
+   ]
+  },
+  {
+   "en": "Scar",
+   "fr": "Cicatrice",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Drop",
+   "fr": "Goutte",
+   "genre": "F",
+   "tags": [
+    "intjewel"
+   ]
+  },
+  {
+   "en": "Essence",
+   "fr": "Essence",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Dew",
+   "fr": "Rosée",
+   "genre": "F",
+   "tags": [
+    "intjewel"
+   ]
+  },
+  {
+   "en": "Ichor",
+   "fr": "Ichor",
+   "genre": "M",
+   "tags": [
+    "dexjewel"
+   ]
+  },
+  {
+   "en": "Lagniappe",
+   "fr": "Pierre",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Sliver",
+   "fr": "Fragment",
+   "genre": "M",
+   "tags": [
+    "trinket",
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Splinter",
+   "fr": "Brisure",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Vessel",
+   "fr": "Réceptacle",
+   "genre": "M",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Joy",
+   "fr": "Allégresse",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Cut",
+   "fr": "Taille",
+   "genre": "F",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Glimmer",
+   "fr": "Lueur",
+   "genre": "F",
+   "tags": [
+    "trinket",
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Glisten",
+   "fr": "Chatoiement",
+   "genre": "M",
+   "tags": [
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Shine",
+   "fr": "Brillance",
+   "genre": "F",
+   "tags": [
+    "trinket",
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Ember",
+   "fr": "Braise",
+   "genre": "F",
+   "tags": [
+    "strjewel"
+   ]
+  },
+  {
+   "en": "Lens",
+   "fr": "Lentille",
+   "genre": "F",
+   "tags": [
+    "intjewel",
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Bloom",
+   "fr": "Épanouissement",
+   "genre": "M",
+   "tags": [
+    "dexjewel"
+   ]
+  },
+  {
+   "en": "Breath",
+   "fr": "Souffle",
+   "genre": "M",
+   "tags": [
+    "intjewel"
+   ]
+  },
+  {
+   "en": "Pause",
+   "fr": "Réflexion",
+   "genre": "F",
+   "tags": [
+    "dexjewel"
+   ]
+  },
+  {
+   "en": "Ornament",
+   "fr": "Ornement",
+   "genre": "M",
+   "tags": [
+    "trinket",
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Curio",
+   "fr": "Curiosité",
+   "genre": "F",
+   "tags": [
+    "trinket",
+    "jewel",
+    "watchstone"
+   ]
+  },
+  {
+   "en": "Flame",
+   "fr": "Flamme",
+   "genre": "F",
+   "tags": [
+    "strjewel"
+   ]
+  },
+  {
+   "en": "Gaze",
+   "fr": "Cornée",
+   "genre": "F",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Stare",
+   "fr": "Regard",
+   "genre": "M",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Vision",
+   "fr": "Vision",
+   "genre": "F",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Portent",
+   "fr": "Présage",
+   "genre": "M",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Sight",
+   "fr": "Vue",
+   "genre": "F",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Oculus",
+   "fr": "Oculus",
+   "genre": "M",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Orb",
+   "fr": "Orbe",
+   "genre": "M",
+   "tags": [
+    "abyss_jewel"
+   ]
+  },
+  {
+   "en": "Writ",
+   "fr": "Écrit",
+   "genre": "M",
+   "tags": [
+    "tower_augment",
+    "primordial_map",
+    "heist_contract",
+    "heist_blueprint"
+   ]
+  },
+  {
+   "en": "Oath",
+   "fr": "Promesse",
+   "genre": "F",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Deed",
+   "fr": "Traité",
+   "genre": "M",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint"
+   ]
+  },
+  {
+   "en": "Scripture",
+   "fr": "Concordat",
+   "genre": "M",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint"
+   ]
+  },
+  {
+   "en": "Orders",
+   "fr": "Ordres",
+   "genre": "MP",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint"
+   ]
+  },
+  {
+   "en": "Pledge",
+   "fr": "Engagement",
+   "genre": "M",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint"
+   ]
+  },
+  {
+   "en": "Manifesto",
+   "fr": "Manifeste",
+   "genre": "M",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint"
+   ]
+  },
+  {
+   "en": "Pact",
+   "fr": "Pacte",
+   "genre": "M",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint"
+   ]
+  },
+  {
+   "en": "Covenant",
+   "fr": "Accord",
+   "genre": "M",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint"
+   ]
+  },
+  {
+   "en": "Testament",
+   "fr": "Testament",
+   "genre": "M",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint"
+   ]
+  },
+  {
+   "en": "Vow",
+   "fr": "Serment",
+   "genre": "M",
+   "tags": [
+    "heist_contract",
+    "heist_blueprint",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Tool",
+   "fr": "Outil",
+   "genre": "M",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Kit",
+   "fr": "Kit",
+   "genre": "M",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Gear",
+   "fr": "Attirail",
+   "genre": "M",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Implement",
+   "fr": "Outillage",
+   "genre": "M",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Device",
+   "fr": "Dispositif",
+   "genre": "M",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Apparatus",
+   "fr": "Ustensiles",
+   "genre": "MP",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Instrument",
+   "fr": "Instrument",
+   "genre": "M",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Material",
+   "fr": "Matériel",
+   "genre": "M",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Equipment",
+   "fr": "Équipement",
+   "genre": "M",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Contraption",
+   "fr": "Engin",
+   "genre": "M",
+   "tags": [
+    "trap",
+    "heist_equipment_tool",
+    "heist_equipment_weapon"
+   ]
+  },
+  {
+   "en": "Disguise",
+   "fr": "Déguisement",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_utility"
+   ]
+  },
+  {
+   "en": "Cover",
+   "fr": "Camouflage",
+   "genre": "M",
+   "tags": [
+    "heist_equipment_utility"
+   ]
+  },
+  {
+   "en": "Bauble",
+   "fr": "Colifichet",
+   "genre": "M",
+   "tags": [
+    "trinket"
+   ]
+  },
+  {
+   "en": "Trinket",
+   "fr": "Babiole",
+   "genre": "F",
+   "tags": [
+    "trinket",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Fetish",
+   "fr": "Fétiche",
+   "genre": "M",
+   "tags": [
+    "trinket",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Bead",
+   "fr": "Perles",
+   "genre": "FP",
+   "tags": [
+    "trinket"
+   ]
+  },
+  {
+   "en": "Relic",
+   "fr": "Relique",
+   "genre": "F",
+   "tags": [
+    "trinket",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Invitation",
+   "fr": "Invitation",
+   "genre": "F",
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Passage",
+   "fr": "Passage",
+   "genre": "M",
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Key",
+   "fr": "Sésame",
+   "genre": "M",
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Offer",
+   "fr": "Proposition",
+   "genre": "F",
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Summons",
+   "fr": "Convocation",
+   "genre": "F",
+   "tags": [
+    "tower_augment",
+    "primordial_map",
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Bid",
+   "fr": "Offre",
+   "genre": "F",
+   "tags": [
+    "maven_map"
+   ]
+  },
+  {
+   "en": "Excursion",
+   "fr": "Excursion",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Undertaking",
+   "fr": "Aventure",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Enterprise",
+   "fr": "Entreprise",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Exploration",
+   "fr": "Exploration",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Journey",
+   "fr": "Épopée",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Expedition",
+   "fr": "Expédition",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Voyage",
+   "fr": "Périple",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Trek",
+   "fr": "Traversée",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Campaign",
+   "fr": "Campagne",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Quest",
+   "fr": "Quête",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Mission",
+   "fr": "Mission",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Colony",
+   "fr": "Colonie",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Outpost",
+   "fr": "Avant-poste",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Mandate",
+   "fr": "Ordres",
+   "genre": "MP",
+   "tags": [
+    "tower_augment",
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Territory",
+   "fr": "Territoire",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Lands",
+   "fr": "Terres",
+   "genre": "FP",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Excavation",
+   "fr": "Excavation",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Tale",
+   "fr": "Conte",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Saga",
+   "fr": "Saga",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Myth",
+   "fr": "Mythe",
+   "genre": "M",
+   "tags": [
+    "tower_augment",
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Ballad",
+   "fr": "Élégie",
+   "genre": "F",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Folktale",
+   "fr": "Folklore",
+   "genre": "M",
+   "tags": [
+    "expedition_logbook"
+   ]
+  },
+  {
+   "en": "Rite",
+   "fr": "Rite",
+   "genre": "M",
+   "tags": [
+    "tower_augment",
+    "primordial_map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Challenge",
+   "fr": "Défi",
+   "genre": "M",
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Provocation",
+   "fr": "Provocation",
+   "genre": "F",
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Instigation",
+   "fr": "Instigation",
+   "genre": "F",
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Incitement",
+   "fr": "Incitation",
+   "genre": "M",
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Invocation",
+   "fr": "Invocation",
+   "genre": "F",
+   "tags": [
+    "tower_augment",
+    "primordial_map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Liturgy",
+   "fr": "Liturgie",
+   "genre": "F",
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Inscription",
+   "fr": "Inscription",
+   "genre": "F",
+   "tags": [
+    "tower_augment",
+    "primordial_map"
+   ]
+  },
+  {
+   "en": "Course",
+   "fr": "Parcours",
+   "genre": "M",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Path",
+   "fr": "Chemin",
+   "genre": "M",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Compass",
+   "fr": "Boussole",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Crosscut",
+   "fr": "Traversée",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Direction",
+   "fr": "Direction",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Navigation",
+   "fr": "Navigation",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Route",
+   "fr": "Route",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Trajectory",
+   "fr": "Trajectoire",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Bearings",
+   "fr": "Repères",
+   "genre": "MP",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Expedition",
+   "fr": "Expédition",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Intent",
+   "fr": "Intention",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Vector",
+   "fr": "Vecteur",
+   "genre": "M",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Control",
+   "fr": "Contrôle",
+   "genre": "M",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Charge",
+   "fr": "Charge",
+   "genre": "F",
+   "tags": [
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Progression",
+   "fr": "Progression",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Order",
+   "fr": "Ordre",
+   "genre": "M",
+   "tags": [
+    "map",
+    "talisman"
+   ]
+  },
+  {
+   "en": "Choice",
+   "fr": "Choix",
+   "genre": "M",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Resolve",
+   "fr": "Résolution",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Determination",
+   "fr": "Détermination",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Gambit",
+   "fr": "Manœuvre",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Stone",
+   "fr": "Pierre",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Carving",
+   "fr": "Sculpture",
+   "genre": "F",
+   "tags": [
+    "map"
+   ]
+  },
+  {
+   "en": "Shift",
+   "fr": "Transformation",
+   "genre": "M",
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Mimic",
+   "fr": "Imitation",
+   "genre": "F",
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Howl",
+   "fr": "Hurlement",
+   "genre": "M",
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Spirit",
+   "fr": "Esprit",
+   "genre": "M",
+   "tags": [
+    "talisman"
+   ]
+  },
+  {
+   "en": "Command",
+   "fr": "Ordre",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Edict",
+   "fr": "Édit",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Commandment",
+   "fr": "Commandement",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Decree",
+   "fr": "Décret",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Directive",
+   "fr": "Directive",
+   "genre": "F",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Injunction",
+   "fr": "Injonction",
+   "genre": "F",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Precept",
+   "fr": "Précepte",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Dictate",
+   "fr": "Dictat",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Law",
+   "fr": "Loi",
+   "genre": "F",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Judgment",
+   "fr": "Jugement",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Project",
+   "fr": "Projet",
+   "genre": "M",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Design",
+   "fr": "Conception",
+   "genre": "F",
+   "tags": [
+    "tower_augment"
+   ]
+  },
+  {
+   "en": "Terraform",
+   "fr": "Terraformation",
+   "genre": "F",
+   "tags": [
+    "tower_augment"
+   ]
+  }
+ ]
+}
