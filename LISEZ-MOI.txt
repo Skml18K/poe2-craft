@@ -515,3 +515,9 @@ MK23 — BUILD LATE ENDGAME (30 décembre 2026)
 - Ta variante late late end game : cibles relevées, gems, passifs,
   uniques Blood Price / Berek's Grip / Ryslatha's Coil.
 - Mise à jour automatique via GitHub, rien à télécharger.
+
+MK24 — NOMS EN ANGLAIS SEULEMENT (30 décembre 2026)
+- Les noms d'items et les mods s'affichent en anglais seulement,
+  sans français entre parenthèses, partout : verdict, file, prix
+  et historique. Les explications restent en français.
+- Mise à jour automatique via GitHub, rien à télécharger.

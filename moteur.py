@@ -287,6 +287,18 @@ def traduire_mod(ligne):
             res.append(f"+{m.group(1)}% to {en} Resistance")
     if res:
         return ", ".join(res)
+    # Octroie une aptitude (ex. bouclier, fléau de Sebastien)
+    m = re.search(r"octroie l'aptitude:?\s*(?:niveau (\d+)\s*)?(.+)$", t)
+    if m:
+        aptitudes = {"lever de bouclier": "Raise Shield",
+                     "nova foudroyante": "Enervating Nova"}
+        nom_apt = aptitudes.get(m.group(2).strip())
+        if nom_apt:
+            niveau = f"Level {m.group(1)} " if m.group(1) else ""
+            return f"Grants Skill: {niveau}{nom_apt}"
+    m = re.search(r"chances de blocage:?\s*(\d+)%", t)
+    if m:
+        return f"{m.group(1)}% Block chance"
     # Augmentations en %
     aug = [
         (r"(\d+)% d'augmentation des degats physiques", "% increased Physical Damage"),
@@ -318,10 +330,16 @@ def traduire_mod(ligne):
         v = n(r"(\d+)% d'augmentation de la vitesse de deplacement")
         if v is not None:
             return f"{v}% increased Movement Speed"
-    if "augmentation de l'armure et de l'evasion" in t or "augmentation de l'armure et du score d'evasion" in t:
-        v = n(r"(\d+)%")
-        if v:
-            return f"{v}% increased Armour and Evasion"
+    for motif, en in [
+            (r"(\d+)% d'augmentation de l'armure, de l'evasion et du bouclier d'energie", "% increased Armour, Evasion and Energy Shield"),
+            (r"(\d+)% d'augmentation de l'armure et du bouclier d'energie", "% increased Armour and Energy Shield"),
+            (r"(\d+)% d'augmentation de l'evasion et du bouclier d'energie", "% increased Evasion and Energy Shield"),
+            (r"(\d+)% d'augmentation du score d'evasion et du bouclier d'energie", "% increased Evasion and Energy Shield"),
+            (r"(\d+)% d'augmentation de l'armure et de l'evasion", "% increased Armour and Evasion"),
+            (r"(\d+)% d'augmentation de l'armure et du score d'evasion", "% increased Armour and Evasion")]:
+        v = n(motif)
+        if v is not None:
+            return f"{v}{en}"
     for motif, en in [
             (r"(\d+)% d'augmentation de l'armure", "% increased Armour"),
             (r"(\d+)% d'augmentation du score d'evasion", "% increased Evasion"),
@@ -496,25 +514,40 @@ def parser_item(texte):
                              or _norm(l).startswith(("corrupted ", "corrompu "))
                              for l in lignes)}
 
-def nom_affiche_item(item):
-    """Nom sans ambiguïté (MK11) : anglais d'abord, français lu entre
-    parenthèses quand il diffère.
+def _classe_singulier(classe):
+    """Classe anglaise au singulier pour l'affichage (Body Armours ->
+    Body Armour). Seulement quand le nom anglais exact est inconnu :
+    on affiche le type en anglais, jamais le nom français lu."""
+    c = (classe or "Item").strip()
+    special = {"Body Armours": "Body Armour", "Boots": "Boots",
+               "Gloves": "Gloves", "Quarterstaves": "Quarterstaff",
+               "Staves": "Staff", "Foci": "Focus"}
+    if c in special:
+        return special[c]
+    if c.endswith("ies"):
+        return c[:-3] + "y"
+    if c.endswith("s") and not c.endswith("ss"):
+        return c[:-1]
+    return c
 
-    Si le nom anglais complet n'est pas connu, on ne l'invente pas :
-    la base anglaise reconnue passe en premier avec le nom lu, sinon
-    le nom lu est suivi de « nom anglais inconnu »."""
-    nom = (item.get("nom") or "?").strip()
-    original = (item.get("nom_original") or nom).strip()
+
+def nom_affiche_item(item):
+    """Nom affiché en ANGLAIS seulement (MK24, demande de Sebastien :
+    « Les items sont encore écrits en français. Ça me dérange. »).
+
+    Nom anglais connu : lui seul, sans français entre parenthèses.
+    Sinon base anglaise reconnue, sinon type d'item en anglais
+    (ex. Body Armour) — jamais le nom français lu, jamais une
+    traduction inventée. Le parsing français reste en arrière-plan."""
+    nom = (item.get("nom") or "").strip()
     base = (item.get("base") or "").strip()
     if item.get("langue") == "en":
+        return nom or base or _classe_singulier(item.get("classe"))
+    if item.get("nom_en_connu") and nom:
         return nom
-    if item.get("nom_en_connu"):
-        if _norm(nom) != _norm(original):
-            return f"{nom} ({original})"
-        return nom
-    if item.get("base_en_connue") and base and _norm(base) != _norm(original):
-        return f"{base} (nom lu : {original})"
-    return f"{original} (nom anglais inconnu)"
+    if item.get("base_en_connue") and base:
+        return base
+    return _classe_singulier(item.get("classe"))
 
 
 def _mod_court(mod, maximum=64):
@@ -531,14 +564,19 @@ def _mod_court(mod, maximum=64):
 
 
 def mods_reperes(item, maximum=2):
-    """Un ou deux mods distinctifs, en anglais quand ils sont connus.
+    """Un ou deux mods distinctifs, en anglais seulement (MK24).
 
-    Les tiers forts passent d'abord quand la copie avancée les donne ;
-    sinon l'ordre lu est conservé. Un mod non traduit reste tel quel,
-    jamais remplacé par une traduction devinée."""
-    mods = item.get("mods_en") or item.get("mods") or []
+    Un mod français non traduit n'est pas affiché tel quel : il est
+    sauté au profit d'un mod traduit. Les tiers forts passent
+    d'abord quand la copie avancée les donne."""
+    originaux = item.get("mods") or []
+    mods = item.get("mods_en") or originaux
     tiers = item.get("tiers_mods") or []
     indexes = list(range(len(mods)))
+    if item.get("langue") == "fr":
+        indexes = [i for i in indexes
+                   if i >= len(originaux)
+                   or _norm(mods[i]) != _norm(originaux[i])]
     if any(isinstance(t, int) for t in tiers):
         indexes.sort(key=lambda i: (
             tiers[i] if i < len(tiers) and isinstance(tiers[i], int) else 99,
@@ -548,11 +586,10 @@ def mods_reperes(item, maximum=2):
 
 
 def identification_item(item, numero=None, avec_mods=False):
-    """Repère complet et stable d'un item pour verdict, file et prix.
+    """Repère complet d'un item, noms en anglais seulement (MK24).
 
-    Format : « #3 · Whirling Crusher (Écraseur tourbillonnant) —
-    Rare, ilvl 77 · repères : … ». Sans numéro, le même texte sans
-    le préfixe. La rareté affichée est le terme anglais du jeu."""
+    Format : « #3 · Whirling Crusher — Rare, ilvl 77 · repères : … ».
+    Sans numéro, le même texte sans le préfixe."""
     morceaux = []
     if numero is not None:
         morceaux.append(f"#{numero}")
@@ -568,18 +605,43 @@ def identification_item(item, numero=None, avec_mods=False):
     return texte
 
 
-def ligne_mod_affichee(mod_original, mod_en, langue="en"):
-    """Mod en anglais d'abord, français lu en secondaire si différent.
+def nettoyer_identification(texte):
+    """Nettoie une identification d'historique d'avant MK24 pour
+    l'affichage : enlève le français entre parenthèses, traduit les
+    mods repères connus, remplace un nom français inconnu par
+    « Rare item » en anglais. Les données stockées ne changent pas."""
+    texte = (texte or "").strip()
+    m = re.match(r"^(#\d+\s*·\s*)?(.*?)(\s*—\s*.*)$", texte)
+    if not m:
+        return re.sub(r"\s*\([^)]*\)", "", texte)
+    prefixe, nom, reste = m.group(1) or "", m.group(2), m.group(3)
+    if "(nom anglais inconnu)" in nom or "(nom lu" in nom:
+        nom = "Rare item"
+    else:
+        nom = re.sub(r"\s*\([^)]*\)\s*$", "", nom).strip()
+    if "repères :" in reste:
+        avant, reperes = reste.split("repères :", 1)
+        traduits = []
+        for mod in reperes.split(";"):
+            mod = mod.strip()
+            en = traduire_mod(mod)
+            if _norm(en) != _norm(mod):
+                traduits.append(_mod_court(en))
+        reste = avant.rstrip().rstrip("·").rstrip()
+        if traduits:
+            reste += " · repères : " + " ; ".join(traduits)
+    return f"{prefixe}{nom}{reste}"
 
-    Si la traduction n'est pas connue, le mod lu reste affiché et
-    l'inconnu est dit franchement au lieu d'inventer un équivalent."""
+
+def ligne_mod_affichee(mod_original, mod_en, langue="en"):
+    """Mod affiché en anglais seulement (MK24), ou None si la
+    traduction est inconnue : on n'affiche pas le français lu et on
+    n'invente pas d'équivalent."""
     original = (mod_original or "").strip()
     anglais = (mod_en or original).strip()
-    if _norm(anglais) == _norm(original):
-        if langue == "fr":
-            return f"{original} (traduction anglaise inconnue)"
-        return anglais
-    return f"{anglais} (FR : {original})"
+    if langue == "fr" and _norm(anglais) == _norm(original):
+        return None
+    return anglais
 
 
 def valeur_mod(ligne):

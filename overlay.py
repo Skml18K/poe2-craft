@@ -220,7 +220,7 @@ def sauver_opacite(pourcentage):
         pass
 
 
-VERSION = "MK23"       # affichée dans le titre : on sait quelle copie roule
+VERSION = "MK24"       # affichée dans le titre : on sait quelle copie roule
 
 # --- Prix connecté PoE Trade (MK4, panneau intégré MK5) ---
 # League pour les prix : changer ici si Sebastien change de league
@@ -476,9 +476,9 @@ def cle_item_prix(item, potentiel=None):
 
 
 def nom_court_item(item, numero=None):
-    """Identification MK11 affichée dans la file et les résultats :
-    numéro stable, nom anglais d'abord, français lu entre
-    parenthèses, rareté, ilvl et deux mods repères."""
+    """Identification affichée dans la file et les résultats :
+    numéro stable, nom en anglais seulement (MK24), rareté, ilvl
+    et deux mods repères en anglais."""
     return identification_item(item, numero=numero, avec_mods=True)
 
 
@@ -503,17 +503,16 @@ def resume_prix(verdict, tel_quel):
 def verdict_texte(texte_item, build, piece, numero=None):
     item = parser_item(texte_item)
     verdict, raison = evaluer_complet(item, piece)
-    # MK11 : anglais d'abord, français lu entre parenthèses, puis
-    # rareté et ilvl. Le numéro de file est ajouté quand il est déjà
-    # attribué ; sinon l'identification reste complète sans lui.
+    # MK24 : noms et mods en anglais seulement à l'affichage
+    # (demande de Sebastien), explications en français. Le parsing
+    # français reste en arrière-plan.
     lignes = [identification_item(item, numero=numero)]
-    # Mods en anglais d'abord ; le français lu suit en secondaire
-    # seulement quand il diffère, pour reconnaître l'item sans
-    # surcharger. Une traduction inconnue est dite, pas inventée.
     lignes += [
-        "  - " + ligne_mod_affichee(m, m_en, item.get("langue"))
-        for m, m_en in zip(item["mods"],
-                           item.get("mods_en", item["mods"]))]
+        "  - " + affiche
+        for affiche in (ligne_mod_affichee(m, m_en, item.get("langue"))
+                        for m, m_en in zip(item["mods"],
+                                           item.get("mods_en", item["mods"])))
+        if affiche]
     lignes += ["", f"VERDICT : {verdict}", raison]
     return verdict, "\n".join(lignes)
 

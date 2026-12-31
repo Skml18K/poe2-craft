@@ -38,7 +38,7 @@ import overlay as ov                      # helpers partagés, palette, version
 import partage                            # magasin partagé des deux portes
 import maj                                # mise à jour automatique
 import prix as module_prix
-from moteur import identification_item
+from moteur import identification_item, nettoyer_identification
 
 VERSION = ov.VERSION
 LIGUE_PRIX = ov.LIGUE_PRIX
@@ -140,7 +140,7 @@ def mode_test():
     print("Build :", ", ".join(r["titre"] for r in cyclone["rubriques"]))
     print(f"Astuces : {len(texte_astuces())} fiches")
     partage.enregistrer_verification(
-        "#1 · Whirling Crusher (Écraseur tourbillonnant) — Rare, ilvl 77",
+        "#1 · Whirling Crusher — Rare, ilvl 77",
         "CONTINUER", "CONTINUER · environ 12 Exalted Orbs", "overlay",
         chemin=ICI / "historique-test.json", quand="2026-12-30 17:45")
     relu = charger_historique(ICI / "historique-test.json")
@@ -1594,7 +1594,7 @@ def mode_fenetre():
         entrees = []
         for e in reversed(historique):
             entrees.append({
-                "titre": e["identification"],
+                "titre": nettoyer_identification(e["identification"]),
                 "sous": f"{e['date']} · {e['resume']}"
                         + (f" · source {e['source']}"
                            if e.get("source") else ""),
@@ -1602,7 +1602,8 @@ def mode_fenetre():
                 "couleur_badge": VERT if e.get("etat") == "vendu"
                                  else OR if e.get("etat") == "gardé"
                                  else ACCENT,
-                "image": icone_pour(e["identification"], 2)})
+                "image": icone_pour(
+                    nettoyer_identification(e["identification"]), 2)})
         liste_h.remplir(entrees, garder=True)
 
     def marquer(etat_e):
