@@ -8,7 +8,7 @@ RACINE = os.path.abspath(os.path.join(SPECPATH, ".."))
 def chemin(*parties):
     return os.path.join(RACINE, *parties)
 datas = [(chemin(f), ".") for f in ["builds.json", "build_cyclone.json",
-         "crafting.json", "bases.json", "uniques.json", "ligue.json", "maj.json",
+         "crafting.json", "bases.json", "noms_fr_en.json", "uniques.json", "ligue.json", "maj.json",
          "LISEZ-MOI.txt", "SOURCES.md"]]
 datas += [(chemin("icones"), "icones"), (chemin("astuces"), "astuces"),
           (chemin("exemples"), "exemples")]

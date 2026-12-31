@@ -48,3 +48,12 @@ valeurs officielles — à ajuster selon le budget et les prix de la league.
   distribué, y compris si l'application part en ligne.
 - IDs pseudo-mods vérifiés sur l'API officielle
   /api/trade2/data/stats le 30 décembre 2026.
+
+## Noms FR -> EN des bases et uniques (MK26, 30 décembre 2026)
+- `noms_fr_en.json` est extrait des données françaises d'Exiled
+  Exchange 2 (github.com/Kvan7/Exiled-Exchange-2, licence MIT,
+  Copyright (c) 2020 Alexander Drozdov) : 2 545 bases + 519 uniques,
+  name FR -> refName EN.
+- Les noms rares générés par le jeu ne sont dans aucune source
+  vérifiable consultée (Exiled Exchange, poe2db) : ils ne sont pas
+  traduits, la base précise en anglais est affichée à la place.

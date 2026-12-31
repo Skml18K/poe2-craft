@@ -1,7 +1,7 @@
 ; Inno Setup 7 ou 6 : PoE2-Craft-Installation.exe
 ; Double-clic, installation locale, raccourci bureau + menu Demarrer.
 #define MyAppName "PoE2 Craft"
-#define MyAppVersion "MK25"
+#define MyAppVersion "MK26"
 #define MyAppExeName "PoE2-Craft.exe"
 [Setup]
 AppId={{8F3A2B6E-4C1D-4E7A-9B2F-5D6C7A8E9F01}}

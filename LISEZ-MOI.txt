@@ -528,3 +528,14 @@ MK25 — MISE À JOUR DÉTECTÉE SANS DÉLAI (30 décembre 2026)
 - L'application revérifie aussi aux 10 minutes pendant qu'elle
   est ouverte, plus besoin de redémarrer pour la voir.
 - Mise à jour automatique via GitHub, rien à télécharger.
+
+MK26 — BASE PRÉCISE EN ANGLAIS, PLUS DE « RARE ITEM » (30 décembre 2026)
+- Les noms rares générés par le jeu (« Veste de l'assaut »...) ne sont
+  dans aucune base de données vérifiable : impossible de les traduire
+  sans inventer. À la place, l'application affiche maintenant la base
+  précise de l'item en anglais (ex. Zenith Vestments, Vaal Tower
+  Shield), grâce à la table complète FR -> EN des bases et uniques.
+- Fini le « Rare item » générique partout, historique compris : les
+  anciens items montrent leur type précis (Body Armour, Shield,
+  Gloves...).
+- Mise à jour automatique via GitHub, rien à télécharger.

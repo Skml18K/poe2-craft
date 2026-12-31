@@ -143,6 +143,23 @@ BASES_FR_EN = {
     "epee longue arquee": "Arced Longsword",
 }
 
+# MK26 : table complète FR -> EN des bases et uniques, extraite des
+# données françaises d'Exiled Exchange 2 (MIT, voir SOURCES.md) :
+# 2 545 bases + 519 uniques, name FR -> refName EN. Les noms rares
+# GÉNÉRÉS (« Veste de l'assaut »...) n'existent dans aucune source
+# vérifiable consultée (Exiled Exchange, poe2db : bases/uniques/gems
+# seulement) : on ne les invente pas, on affiche la base précise en
+# anglais, jamais « Rare item » générique (reproche de Sebastien,
+# 30 décembre 2026 au soir).
+try:
+    _noms_fr_en = json.loads((ICI / "noms_fr_en.json").read_text(
+        encoding="utf-8"))
+except Exception:
+    _noms_fr_en = {}
+for _cle, _valeur in (_noms_fr_en.get("bases") or {}).items():
+    BASES_FR_EN.setdefault(_cle, _valeur)
+_BASES_FR_TRIEES = sorted(BASES_FR_EN, key=len, reverse=True)
+
 def _traduire_base(nom):
     """Nom de base FR -> EN si connu ; remplace aussi la base connue
     dans un nom Magic (« Anneau en or de l'Ours » -> « Gold Ring ... »)
@@ -152,10 +169,11 @@ def _traduire_base(nom):
     cle = _norm(nom)
     if cle in BASES_FR_EN:
         return BASES_FR_EN[cle]
-    for fr in sorted(BASES_FR_EN, key=len, reverse=True):
+    for fr in _BASES_FR_TRIEES:
         if cle.startswith(fr + " "):
-            reste = nom[len(fr):].strip()
-            return (BASES_FR_EN[fr] + " " + reste).strip()
+            # Le reste français (affixes Magic) n'est pas affiché :
+            # seule la base anglaise précise compte ici.
+            return BASES_FR_EN[fr]
     return nom
 
 # Uniques recherchés/communs : nom FR du client -> nom EN des données.
@@ -195,6 +213,9 @@ UNIQUES_FR_EN = {
     "prix du sang": "Blood Price",
     "spire de ryslatha": "Ryslatha's Coil",
 }
+
+for _cle, _valeur in (_noms_fr_en.get("uniques") or {}).items():
+    UNIQUES_FR_EN.setdefault(_cle, _valeur)
 
 # Bases anglaises connues, pour extraire la base d'un nom Magic
 # (« Barbed Arcane Raiment of the Polar Bear » -> Arcane Raiment ;
@@ -605,18 +626,51 @@ def identification_item(item, numero=None, avec_mods=False):
     return texte
 
 
+# Ancien historique (avant MK26) : la base n'était pas stockée, seul
+# le nom rare généré français. Son dernier mot dit le type d'item :
+# on affiche ce type précis en anglais, jamais « Rare item ».
+_TYPES_NOM_RARE_FR = {
+    "veste": "Body Armour", "manteau": "Body Armour",
+    "cuirasse": "Body Armour", "robe": "Body Armour",
+    "plastron": "Body Armour", "habits": "Body Armour",
+    "bastion": "Shield", "bouclier": "Shield", "egide": "Shield",
+    "doigts": "Gloves", "gants": "Gloves", "mains": "Gloves",
+    "bottes": "Boots", "pas": "Boots", "souliers": "Boots",
+    "casque": "Helmet", "couronne": "Helmet", "heaume": "Helmet",
+    "anneau": "Ring", "bague": "Ring", "amulette": "Amulet",
+    "ceinture": "Belt", "epee": "Sword", "lame": "Sword",
+    "masse": "Mace", "ecraseur": "Mace", "arc": "Bow",
+    "baguette": "Wand", "sceptre": "Sceptre", "dague": "Dagger",
+    "lance": "Spear", "arbalete": "Crossbow", "hache": "Axe",
+    "baton": "Staff", "fleau": "Weapon", "carquois": "Quiver",
+}
+
+def _type_depuis_nom_rare(nom_fr, reste=""):
+    mots = _norm(re.sub(r"\s*\([^)]*\)", "", nom_fr or "")).split()
+    for mot in mots:
+        if mot in _TYPES_NOM_RARE_FR:
+            return _TYPES_NOM_RARE_FR[mot]
+    r = _norm(reste)
+    if "blocage" in r or "block" in r or "lever de bouclier" in r:
+        return "Shield"
+    if "vitesse de deplacement" in r or "movement speed" in r:
+        return "Boots"
+    return "Equipment"
+
 def nettoyer_identification(texte):
-    """Nettoie une identification d'historique d'avant MK24 pour
+    """Nettoie une identification d'historique d'avant MK26 pour
     l'affichage : enlève le français entre parenthèses, traduit les
-    mods repères connus, remplace un nom français inconnu par
-    « Rare item » en anglais. Les données stockées ne changent pas."""
+    mods repères connus, remplace un nom rare généré français par
+    son type précis en anglais (jamais « Rare item » générique).
+    Les données stockées ne changent pas."""
     texte = (texte or "").strip()
     m = re.match(r"^(#\d+\s*·\s*)?(.*?)(\s*—\s*.*)$", texte)
     if not m:
         return re.sub(r"\s*\([^)]*\)", "", texte)
     prefixe, nom, reste = m.group(1) or "", m.group(2), m.group(3)
-    if "(nom anglais inconnu)" in nom or "(nom lu" in nom:
-        nom = "Rare item"
+    if nom.strip() == "Rare item" or "(nom anglais inconnu)" in nom \
+            or "(nom lu" in nom:
+        nom = _type_depuis_nom_rare(nom, reste)
     else:
         nom = re.sub(r"\s*\([^)]*\)\s*$", "", nom).strip()
     if "repères :" in reste:
