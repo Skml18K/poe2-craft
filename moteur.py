@@ -497,6 +497,40 @@ def traduire_mod(ligne):
         return f"Grants {m.group(1)} Mana per Enemy Hit"
     return ligne
 
+_PROPRIETES_FR_EN = {
+    "degats physiques": "Physical Damage",
+    "degats de feu": "Fire Damage",
+    "degats de froid": "Cold Damage",
+    "degats de foudre": "Lightning Damage",
+    "degats de chaos": "Chaos Damage",
+    "chances de touche critique": "Critical Hit Chance",
+    "attaques par seconde": "Attacks per Second",
+    "armure": "Armour",
+    "score d'evasion": "Evasion Rating",
+    "bouclier d'energie": "Energy Shield",
+    "vitesse de deplacement": "Movement Speed",
+}
+
+def _traduire_propriete(ligne):
+    """Ligne de propriété de base -> anglais, ou None si ce n'est pas
+    une propriété de stat (classe, rareté, prérequis...). MK29 :
+    les stats de base font partie des stats sous le nom dans
+    l'historique, même quand aucun mod n'est traduisible."""
+    if ":" not in ligne:
+        return None
+    etiquette, valeur = ligne.split(":", 1)
+    cle = _norm(etiquette)
+    if cle in _PROPRIETES_FR_EN:
+        return f"{_PROPRIETES_FR_EN[cle]}: {valeur.strip()}"
+    if cle in ("physical damage", "fire damage", "cold damage",
+               "lightning damage", "chaos damage",
+               "critical hit chance", "attacks per second",
+               "armour", "evasion rating", "energy shield",
+               "movement speed"):
+        return ligne.strip()
+    return None
+
+
 def parser_item(texte):
     """Parse le texte copié, FR ou EN. Les champs retournés sont
     normalisés en anglais (rareté, classe, base, mods_en) pour les
@@ -536,6 +570,8 @@ def parser_item(texte):
             "corrupted", "corrompu", "unidentified", "non identifie")
     mods = []
     tiers_mods = []      # tier lu en copie avancée, aligné sur mods
+    proprietes = []      # Physical Damage, Armour... (stats de base)
+    implicites = []      # implicites de copie avancée, pour l'historique
     tier_courant = None
     implicite = False
     for l in lignes:
@@ -554,7 +590,17 @@ def parser_item(texte):
             m_tier = re.search(r"tier[: ]*(\d+)", nl)
             tier_courant = int(m_tier.group(1)) if m_tier else None
             continue
-        if implicite or nl.startswith(meta):
+        if implicite:
+            # Pas compté comme mod, mais gardé pour les stats de
+            # l'historique (MK29 : stats sous le nom, partout).
+            if not nl.startswith(meta):
+                implicites.append(l)
+            tier_courant = None
+            continue
+        if nl.startswith(meta):
+            propriete = _traduire_propriete(l)
+            if propriete:
+                proprietes.append(propriete)
             tier_courant = None
             continue
         mods.append(l)
@@ -612,6 +658,9 @@ def parser_item(texte):
         or (rarete == "Normal" and base_en_connue))
     return {"rarete": rarete, "mods": mods, "tiers_mods": tiers_mods,
             "mods_en": [traduire_mod(m) for m in mods],
+            "proprietes_en": proprietes,
+            "implicites": implicites,
+            "implicites_en": [traduire_mod(m) for m in implicites],
             "nom": nom_en, "nom_original": nom_brut,
             "nom_en_connu": nom_en_connu,
             "base": base, "base_originale": base_brute,
@@ -776,13 +825,80 @@ def nettoyer_identification(texte):
         traduits = []
         for mod in reperes.split(";"):
             mod = mod.strip()
+            if not mod:
+                continue
             en = traduire_mod(mod)
             if _norm(en) != _norm(mod):
                 traduits.append(_mod_court(en))
+            elif not _semble_francais(mod):
+                # MK29, régression corrigée : un repère DÉJÀ en
+                # anglais (« 28% increased Armour... ») était jeté
+                # ici parce que traduire_mod le rendait inchangé.
+                # Sebastien voyait les stats disparaître dans
+                # l'historique. On le garde.
+                traduits.append(_mod_court(mod))
         reste = avant.rstrip().rstrip("·").rstrip()
         if traduits:
             reste += " · repères : " + " ; ".join(traduits)
     return f"{prefixe}{nom}{reste}"
+
+
+_MOTS_FRANCAIS_MOD = (
+    "augmentation", "degats", "vie maximale", "mana maximal",
+    "resistance", "vitesse", "deplacement", "chances de",
+    "octroie", "aptitude", "bouclier d'energie", "score d'evasion",
+    "force", "dexterite", "intelligence", "esprit", "armure",
+    "creatures", "ennemis", "attaques", "sorts", "niveau de",
+    "drained", "reduction du prerequis",
+)
+
+def _semble_francais(mod):
+    t = _norm(mod)
+    return any(mot in t for mot in _MOTS_FRANCAIS_MOD)
+
+
+def stats_item(item):
+    """Toutes les stats affichables en anglais, pour l'historique
+    (MK29, demande de Sebastien : les statistiques/mods sous le nom,
+    pour tous les items). Propriétés de base + implicites + mods,
+    en anglais seulement ; un mod français non traduit est sauté,
+    jamais affiché en français ni inventé. Jamais vide : à défaut,
+    base/classe, ilvl, qualité et sockets en anglais."""
+    stats = []
+    def ajouter(texte):
+        texte = (texte or "").strip()
+        if texte and texte not in stats:
+            stats.append(texte)
+    for p in item.get("proprietes_en") or []:
+        ajouter(p)
+    for original, en in zip(item.get("implicites") or [],
+                            item.get("implicites_en") or []):
+        ajouter(ligne_mod_affichee(original, en, item.get("langue")))
+    for original, en in zip(item.get("mods") or [],
+                            item.get("mods_en") or item.get("mods") or []):
+        ajouter(ligne_mod_affichee(original, en, item.get("langue")))
+    if item.get("qualite"):
+        ajouter(f"Quality: +{item['qualite']}%")
+    if item.get("sockets"):
+        ajouter(f"Sockets: {item['sockets']}")
+    if not stats:
+        base = item.get("base") if item.get("base_en_connue") else None
+        ajouter(base or _classe_singulier(item.get("classe")))
+        if item.get("ilvl") is not None:
+            ajouter(f"Item Level: {item['ilvl']}")
+    return stats
+
+
+def separer_identification(texte):
+    """Identification nettoyée -> (titre sans repères, stats).
+    L'historique affiche le nom en titre et les stats en dessous
+    (MK29), au lieu de tout écraser dans le titre."""
+    propre = nettoyer_identification(texte)
+    if " · repères : " in propre:
+        titre, reperes = propre.split(" · repères : ", 1)
+        return titre.strip(), [s.strip() for s in reperes.split(";")
+                                if s.strip()]
+    return propre, []
 
 
 def ligne_mod_affichee(mod_original, mod_en, langue="en"):

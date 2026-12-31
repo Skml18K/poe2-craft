@@ -560,3 +560,13 @@ MK28 — MARQUEUR « EN VENTE » (30 décembre 2026)
 - L'item marqué porte un badge EN VENTE bleu, sauvegardé dans
   l'historique partagé : il reste après fermeture.
 - Mise à jour automatique via GitHub, rien à télécharger.
+
+MK29 — STATS ET MARCHE À SUIVRE DANS L'HISTORIQUE (30 décembre 2026)
+- Les statistiques/mods en anglais sont de retour sous le nom de
+  chaque item de l'Historique, anciens items compris quand ils
+  étaient enregistrés.
+- Verdict CONTINUER : clique la carte dans l'Historique, la marche
+  à suivre complète numérotée se déroule, avec l'omen exact. Elle
+  est stockée avec l'item dès la lecture.
+- Le bouton « Marquer en vente » reste, badge EN VENTE bleu.
+- Mise à jour automatique via GitHub, rien à télécharger.

@@ -38,7 +38,8 @@ import overlay as ov                      # helpers partagés, palette, version
 import partage                            # magasin partagé des deux portes
 import maj                                # mise à jour automatique
 import prix as module_prix
-from moteur import identification_item, nettoyer_identification
+from moteur import (identification_item, nettoyer_identification,
+                    separer_identification)
 
 VERSION = ov.VERSION
 LIGUE_PRIX = ov.LIGUE_PRIX
@@ -139,10 +140,23 @@ def mode_test():
     cyclone = ov.charger_json("build_cyclone.json")
     print("Build :", ", ".join(r["titre"] for r in cyclone["rubriques"]))
     print(f"Astuces : {len(texte_astuces())} fiches")
+    detail = ov.detail_historique(item, verdict, contenu, None)
+    assert detail["stats"], "stats vides"
+    assert "MARCHE À SUIVRE" in detail["marche"], detail["marche"][:80]
+    assert "1." in detail["marche"]
+    print("Historique test stats :", " · ".join(detail["stats"]))
     partage.enregistrer_verification(
-        "#1 · Vortex Crusher — Rare, ilvl 77",
+        "#1 · Vortex Crusher — Rare, ilvl 77 · repères : "
+        "+92 to maximum Life ; 85% increased Physical Damage",
         "CONTINUER", "CONTINUER · environ 12 Exalted Orbs", "overlay",
-        chemin=ICI / "historique-test.json", quand="2026-12-30 17:45")
+        chemin=ICI / "historique-test.json", quand="2026-12-30 17:45",
+        stats=detail["stats"], marche=detail["marche"])
+    titre_h, stats_h = separer_identification(
+        "#1 · Vortex Crusher — Rare, ilvl 77 · repères : "
+        "+92 to maximum Life ; 85% increased Physical Damage")
+    assert stats_h == ["+92 to maximum Life",
+                       "85% increased Physical Damage"], stats_h
+    print("Historique test repères anglais gardés :", stats_h)
     relu = charger_historique(ICI / "historique-test.json")
     print("Historique test :", relu[0]["identification"], "|",
           relu[0]["resume"], "|", relu[0]["date"])
@@ -150,7 +164,10 @@ def mode_test():
                          chemin=ICI / "historique-test.json")
     relu = charger_historique(ICI / "historique-test.json")
     assert relu[0]["etat"] == "en vente", relu[0]
-    print("Historique test état :", relu[0]["etat"].upper())
+    assert relu[0]["stats"] == detail["stats"]
+    assert "MARCHE À SUIVRE" in relu[0]["marche"]
+    print("Historique test état :", relu[0]["etat"].upper(),
+          "| marche stockée :", len(relu[0]["marche"]), "caractères")
     (ICI / "historique-test.json").unlink(missing_ok=True)
     print(f"Application complète {VERSION} : test OK")
 
@@ -533,6 +550,8 @@ def mode_fenetre():
             self.lignes = []
             self.selection = None
             self.sur_choix = None
+            self.details = {}       # i -> (label, texte, indice)
+            self.deroules = set()   # clés des cartes déroulées (MK29)
             self._molette(self.canvas)
 
         def _molette(self, widget):
@@ -540,9 +559,12 @@ def mode_fenetre():
 
         def remplir(self, entrees, sur_choix=None, garder=False):
             ancien = self.selection if garder else None
+            if not garder:
+                self.deroules = set()
             for ligne in self.lignes:
                 ligne.destroy()
             self.lignes = []
+            self.details = {}
             self.sur_choix = sur_choix
             for i, e in enumerate(entrees):
                 ligne = tk.Frame(self.interieur, bg=CARTE,
@@ -554,7 +576,7 @@ def mode_fenetre():
                 boite = tk.Frame(ligne, bg="#171208", width=48, height=48,
                                  highlightbackground=BORDURE_DOUCE,
                                  highlightthickness=1)
-                boite.grid(row=0, column=0, rowspan=2, padx=8, pady=8)
+                boite.grid(row=0, column=0, rowspan=3, padx=8, pady=8)
                 boite.pack_propagate(False)
                 boite.grid_propagate(False)
                 if img is not None:
@@ -575,13 +597,30 @@ def mode_fenetre():
                              wraplength=self.largeur_texte, justify="left").grid(
                                  row=1, column=1, sticky="ew",
                                  pady=(1, 8))
+                if e.get("detail"):
+                    cle_d = e.get("cle_detail") or e["titre"]
+                    ouvert = cle_d in self.deroules
+                    indice = e.get("detail_indice",
+                                   "Marche à suivre")
+                    lab_detail = tk.Label(
+                        ligne,
+                        text=(f"▾ {indice}\n{e['detail']}" if ouvert
+                              else f"▸ {indice} — clique la carte "
+                                   "pour dérouler"),
+                        bg=CARTE, fg=DOUX, anchor="w",
+                        font=(ov.POLICE, 10),
+                        wraplength=self.largeur_texte, justify="left")
+                    lab_detail.grid(row=2, column=1, sticky="ew",
+                                    pady=(0, 8))
+                    self.details[i] = (lab_detail, e["detail"],
+                                       indice, cle_d)
                 if e.get("badge"):
                     badge(ligne, e["badge"],
                           e.get("couleur_badge", ACCENT), CARTE).grid(
-                              row=0, column=2, rowspan=2, padx=8)
+                              row=0, column=2, rowspan=3, padx=8)
                 for w in [ligne] + ligne.winfo_children():
                     w.bind("<Button-1>",
-                           lambda _, i=i: self.choisir(i))
+                           lambda _, i=i: self._clic(i))
                     self._molette(w)
                 self.lignes.append(ligne)
             self.selection = None
@@ -589,6 +628,20 @@ def mode_fenetre():
                 self.choisir(min(ancien, len(entrees) - 1)
                              if ancien is not None else 0,
                              notifier=ancien is None)
+
+        def _clic(self, i):
+            deja = self.selection == i
+            self.choisir(i)
+            if i not in self.details:
+                return
+            lab, texte, indice, cle_d = self.details[i]
+            if cle_d in self.deroules and deja:
+                self.deroules.discard(cle_d)
+                lab.configure(
+                    text=f"▸ {indice} — clique la carte pour dérouler")
+            elif cle_d not in self.deroules:
+                self.deroules.add(cle_d)
+                lab.configure(text=f"▾ {indice}\n{texte}")
 
         def choisir(self, i, notifier=True):
             if not (0 <= i < len(self.lignes)):
@@ -955,16 +1008,20 @@ def mode_fenetre():
                  f"{ov.nom_court_item(item, numero)}",
             bg=CARTE_HAUTE, fg=couleur)
         remplir(zone_verdict, affiche)
-        lancer_prix(item, pot, verdict, numero)
+        lancer_prix(item, pot, verdict, numero,
+                    detail=ov.detail_historique(item, verdict, affiche,
+                                                pot))
 
-    def lancer_prix(item, pot, verdict, numero):
+    def lancer_prix(item, pot, verdict, numero, detail=None):
         cle = ov.cle_item_prix(item, pot)
         identification = ov.nom_court_item(item, numero)
         etat["cle_affichee"] = cle
+        if detail is None:
+            detail = ov.detail_historique(item, verdict, "", pot)
         tache, _creee, pleine = file_prix.ajouter(
             cle, {"phase": "principale", "item": item, "potentiel": pot,
                   "verdict": verdict, "nom": identification,
-                  "numero": numero, "forcer": False,
+                  "numero": numero, "detail": detail, "forcer": False,
                   "icone": item.get("nom") or item.get("base") or
                   item.get("classe")}, priorite=2)
         afficher_file()
@@ -1085,8 +1142,10 @@ def mode_fenetre():
                 "juste après les nouveaux items…", None)]
         file_prix.terminer(tache["cle"], resultat=segments,
                            resume=resume, url=tel_quel.get("url"))
-        partage.enregistrer_verification(tache["nom"], tache["verdict"],
-                                         resume, "application")
+        detail = tache.get("detail") or {}
+        partage.enregistrer_verification(
+            tache["nom"], tache["verdict"], resume, "application",
+            stats=detail.get("stats"), marche=detail.get("marche"))
         historique[:] = charger_historique()
         file_evenements.put(("prix", tache["cle"]))
 
@@ -1581,7 +1640,7 @@ def mode_fenetre():
     carte_h.grid(row=1, column=0, sticky="nsew")
     interieur_h.rowconfigure(0, weight=1)
     interieur_h.columnconfigure(0, weight=1)
-    liste_h = ListeCartes(interieur_h)
+    liste_h = ListeCartes(interieur_h, largeur_texte=950)
     liste_h.cadre.grid(row=0, column=0, sticky="nsew")
     boutons_h = tk.Frame(page, bg=FOND)
     boutons_h.grid(row=2, column=0, sticky="ew", pady=(10, 0))
@@ -1599,18 +1658,46 @@ def mode_fenetre():
             return
         entrees = []
         for e in reversed(historique):
+            # MK29 : nom en titre, stats en anglais SOUS le nom
+            # (stockées depuis MK29 ; pour les anciens items, les
+            # repères déjà dans l'identification, restaurés par
+            # nettoyer_identification), marche à suivre déroulable
+            # au clic quand elle est stockée.
+            titre, stats_reperes = separer_identification(
+                e["identification"])
+            stats = e.get("stats") or stats_reperes
+            stats_txt = (" · ".join(stats) if stats else
+                         "Stats non enregistrées pour cet ancien "
+                         "item — relis-le (Ctrl+C + Insert) pour "
+                         "les ajouter.")
+            marche = (e.get("marche") or "").strip()
+            if not marche and e.get("verdict") in (
+                    "CONTINUER", "CRAFTER POUR REVENDRE",
+                    "GARDER POUR CRAFT"):
+                marche = (
+                    "Marche à suivre non enregistrée pour cet "
+                    "ancien item (elle est stockée automatiquement "
+                    "depuis MK29). Pour la régénérer exactement :\n"
+                    "1. Dans le jeu, souris sur l'item, Ctrl+C.\n"
+                    "2. Insert dans l'overlay (ou colle-le dans "
+                    "Analyser).\n"
+                    "3. Le verdict CONTINUER réaffichera la marche "
+                    "complète numérotée, avec l'omen exact, et "
+                    "elle restera ici.")
             entrees.append({
-                "titre": nettoyer_identification(e["identification"]),
-                "sous": f"{e['date']} · {e['resume']}"
+                "titre": titre,
+                "sous": stats_txt + f"\n{e['date']} · {e['resume']}"
                         + (f" · source {e['source']}"
                            if e.get("source") else ""),
+                "detail": marche,
+                "detail_indice": "Marche à suivre complète",
+                "cle_detail": e["identification"] + "|" + e["date"],
                 "badge": (e.get("etat") or e.get("verdict", "")).upper(),
                 "couleur_badge": VERT if e.get("etat") == "vendu"
                                  else BLEU if e.get("etat") == "en vente"
                                  else OR if e.get("etat") == "gardé"
                                  else ACCENT,
-                "image": icone_pour(
-                    nettoyer_identification(e["identification"]), 2)})
+                "image": icone_pour(titre, 2)})
         liste_h.remplir(entrees, garder=True)
 
     def marquer(etat_e):

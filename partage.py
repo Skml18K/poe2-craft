@@ -74,7 +74,8 @@ def marquer_etat(entree_ref, etat, chemin=FICHIER_HISTORIQUE):
 
 
 def enregistrer_verification(identification, verdict, resume, source,
-                             chemin=FICHIER_HISTORIQUE, quand=None):
+                             chemin=FICHIER_HISTORIQUE, quand=None,
+                             stats=None, marche=None):
     """Écrit une vérification dans le magasin partagé, quelle que
     soit la porte (overlay en jeu ou application jeu fermé).
     Recharge le fichier avant d'écrire : l'autre porte a pu écrire
@@ -85,11 +86,19 @@ def enregistrer_verification(identification, verdict, resume, source,
         if e.get("identification") == identification:
             e.update(verdict=verdict, resume=resume, date=quand,
                      source=source)
+            # MK29 : stats sous le nom + marche à suivre stockées
+            # avec l'item. Une relecture sans détail ne doit pas
+            # effacer le détail déjà là.
+            if stats:
+                e["stats"] = list(stats)
+            if marche:
+                e["marche"] = marche
             sauver_historique(entrees, chemin)
             return e
     entree = {"identification": identification, "verdict": verdict,
               "resume": resume, "date": quand, "etat": "",
-              "source": source}
+              "source": source,
+              "stats": list(stats or []), "marche": marche or ""}
     entrees.append(entree)
     sauver_historique(entrees, chemin)
     return entree

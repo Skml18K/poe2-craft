@@ -158,7 +158,7 @@ ICI = Path(getattr(sys, "_MEIPASS", Path(__file__).parent))  # données, exe ou 
 sys.path.insert(0, str(ICI))
 from moteur import (parser_item, evaluer_complet, analyser,  # noqa: E402
                     cibles_revente, correspond, sert_au_build,
-                    identification_item, ligne_mod_affichee)
+                    identification_item, ligne_mod_affichee, stats_item)
 import prix as module_prix  # noqa: E402
 import partage  # noqa: E402  magasin partagé avec l'application complète
 
@@ -220,7 +220,7 @@ def sauver_opacite(pourcentage):
         pass
 
 
-VERSION = "MK28"       # affichée dans le titre : on sait quelle copie roule
+VERSION = "MK29"       # affichée dans le titre : on sait quelle copie roule
 
 # --- Prix connecté PoE Trade (MK4, panneau intégré MK5) ---
 # League pour les prix : changer ici si Sebastien change de league
@@ -480,6 +480,29 @@ def nom_court_item(item, numero=None):
     numéro stable, nom en anglais seulement (MK24), rareté, ilvl
     et deux mods repères en anglais."""
     return identification_item(item, numero=numero, avec_mods=True)
+
+
+def detail_historique(item, verdict, contenu_verdict, pot=None):
+    """Stats + marche à suivre à stocker avec l'item (MK29).
+
+    Sebastien : dans l'Historique, les stats sous le nom avaient
+    disparu pour certains items, et la marche à suivre d'un verdict
+    CONTINUER n'y était pas. On stocke donc, dès la lecture : les
+    stats en anglais (moteur.stats_item) et la marche complète
+    numérotée telle qu'affichée dans le verdict (avec l'omen exact).
+    À défaut de marche dans le verdict, le potentiel de craft
+    numéroté sert de marche. Rien n'est reconstruit de mémoire."""
+    stats = stats_item(item) if item else []
+    marche = ""
+    texte = contenu_verdict if isinstance(contenu_verdict, str) else ""
+    if "MARCHE À SUIVRE" in texte:
+        marche = texte.split("MARCHE À SUIVRE", 1)[1].strip()
+        marche = "MARCHE À SUIVRE" + marche
+        # La note prix n'est pas une étape de craft.
+        marche = marche.split("\nCôté prix :")[0].strip()
+    if not marche and pot:
+        marche = texte_potentiel(pot).strip()
+    return {"stats": stats, "marche": marche}
 
 
 def resume_prix(verdict, tel_quel):
@@ -1971,8 +1994,10 @@ def mode_fenetre():
                            resume=resume, url=tel_quel.get("url"))
         # Magasin partagé MK13 : la vérification faite en jeu est
         # stockée au même endroit que l'application complète.
-        partage.enregistrer_verification(tache["nom"], tache["verdict"],
-                                         resume, "overlay")
+        detail = tache.get("detail") or {}
+        partage.enregistrer_verification(
+            tache["nom"], tache["verdict"], resume, "overlay",
+            stats=detail.get("stats"), marche=detail.get("marche"))
         file_evenements.put(("prix_resultat", tache["cle"]))
 
     def travail_complement(tache):
@@ -2022,19 +2047,22 @@ def mode_fenetre():
                 file_evenements.put(("prix_resultat", cle))
             file_evenements.put(("prix_file", None))
 
-    def lancer_prix(item, pot, verdict, numero=None):
+    def lancer_prix(item, pot, verdict, numero=None, detail=None):
         """Nouvel item lu : verdict déjà affiché, prix en file."""
         cle = cle_item_prix(item, pot)
         if numero is None:
             numero = attribuer_numero(item, pot)
         identification = nom_court_item(item, numero)
+        if detail is None:
+            detail = detail_historique(item, verdict, "", pot)
         etat_prix.update(cle_affichee=cle, item=item, potentiel=pot,
-                         verdict=verdict, numero=numero, actif=True)
+                         verdict=verdict, numero=numero, actif=True,
+                         detail=detail)
         tache, _creee, pleine = file_prix.ajouter(
             cle, {"phase": "principale", "item": item,
                   "potentiel": pot, "verdict": verdict,
                   "nom": identification, "numero": numero,
-                  "forcer": False},
+                  "detail": detail, "forcer": False},
             priorite=2)
         afficher_file()
         if pleine:
@@ -2102,6 +2130,7 @@ def mode_fenetre():
                           "nom": nom_court_item(
                               etat_prix["item"], etat_prix.get("numero")),
                           "numero": etat_prix.get("numero"),
+                          "detail": etat_prix.get("detail"),
                           "forcer": True},
                     priorite=0, forcer=True)
                 afficher_file()
@@ -2185,7 +2214,9 @@ def mode_fenetre():
                 # peu importe le verdict (rare/magique/unique/blanc).
                 # MK10 : il part en file de vérification, le verdict
                 # ci-dessus est déjà là, sans attendre l'API.
-                lancer_prix(item, pot, verdict, numero=numero)
+                lancer_prix(item, pot, verdict, numero=numero,
+                            detail=detail_historique(
+                                item, verdict, contenu, pot))
             else:
                 # Diagnostic : la file de vérification continue en
                 # arrière-plan, on ne l'efface pas pour une lecture
