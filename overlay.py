@@ -220,7 +220,7 @@ def sauver_opacite(pourcentage):
         pass
 
 
-VERSION = "MK29"       # affichée dans le titre : on sait quelle copie roule
+VERSION = "MK30"       # affichée dans le titre : on sait quelle copie roule
 
 # --- Prix connecté PoE Trade (MK4, panneau intégré MK5) ---
 # League pour les prix : changer ici si Sebastien change de league
@@ -2302,6 +2302,9 @@ def mode_fenetre():
         ("Évaluer le texte collé",
          lambda: evaluer_texte(zone_colle.get("1.0", "end"),
                                source="texte collé"), False, 3),
+        ("Effacer le texte",
+         lambda: (zone_colle.delete("1.0", "end"),
+                  zone_colle.focus_set()), False, 2),
         (f"Cacher ({TOUCHE_CACHER})", basculer_fenetre, False, 2),
         ("Quitter", fen.destroy, False, 1),
     ]

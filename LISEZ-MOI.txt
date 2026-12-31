@@ -570,3 +570,11 @@ MK29 — STATS ET MARCHE À SUIVRE DANS L'HISTORIQUE (30 décembre 2026)
   est stockée avec l'item dès la lecture.
 - Le bouton « Marquer en vente » reste, badge EN VENTE bleu.
 - Mise à jour automatique via GitHub, rien à télécharger.
+
+MK30 — BOUTON « EFFACER LE TEXTE » (30 décembre 2026)
+- Dans Analyser, nouveau bouton « Effacer le texte », à côté de
+  « Analyser le texte collé » et « Lire le presse-papiers » : un clic
+  vide la boîte du texte de l'item au complet.
+- Même bouton dans l'overlay, à côté de « Évaluer le texte collé ».
+- Rien d'autre n'est effacé : verdict, prix et historique restent.
+- Mise à jour automatique via GitHub, rien à télécharger.

@@ -927,13 +927,24 @@ def mode_fenetre():
     boutons_analyser.grid(row=4, column=0, sticky="ew", pady=(10, 0))
     boutons_analyser.columnconfigure(0, weight=1)
     boutons_analyser.columnconfigure(1, weight=1)
+    boutons_analyser.columnconfigure(2, weight=1)
+
+    def effacer_texte_colle():
+        # MK30 : vide la zone au complet, rien d'autre n'est touché
+        # (verdict, file de prix et historique restent intacts).
+        zone_colle.delete("1.0", "end")
+        zone_colle.focus_set()
+
     bouton(boutons_analyser, "Analyser le texte collé",
            lambda: analyser(zone_colle.get("1.0", "end"), "texte collé"),
            primaire=True, symbole="◎").grid(row=0, column=0, sticky="ew",
                                             padx=(0, 6))
     bouton(boutons_analyser, "Lire le presse-papiers",
            lambda: analyser(lire_presse_papiers(), "presse-papiers"),
-           symbole="▣").grid(row=0, column=1, sticky="ew", padx=(6, 0))
+           symbole="▣").grid(row=0, column=1, sticky="ew", padx=(6, 6))
+    bouton(boutons_analyser, "Effacer le texte",
+           effacer_texte_colle,
+           symbole="✕").grid(row=0, column=2, sticky="ew", padx=(6, 0))
 
     droite = tk.Frame(page, bg=FOND)
     droite.grid(row=1, column=1, sticky="nsew")
