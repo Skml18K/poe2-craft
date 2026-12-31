@@ -521,3 +521,10 @@ MK24 — NOMS EN ANGLAIS SEULEMENT (30 décembre 2026)
   sans français entre parenthèses, partout : verdict, file, prix
   et historique. Les explications restent en français.
 - Mise à jour automatique via GitHub, rien à télécharger.
+
+MK25 — MISE À JOUR DÉTECTÉE SANS DÉLAI (30 décembre 2026)
+- La vérification contourne le cache de GitHub (5 minutes) : une
+  nouvelle version publiée est proposée tout de suite.
+- L'application revérifie aussi aux 10 minutes pendant qu'elle
+  est ouverte, plus besoin de redémarrer pour la voir.
+- Mise à jour automatique via GitHub, rien à télécharger.

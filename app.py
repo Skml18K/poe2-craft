@@ -1691,6 +1691,13 @@ def mode_fenetre():
             else "Analyser un item")
     surveiller_jeu()
     verifier_maj()
+    # MK25 : revérifier aux 10 minutes tant que l'application est
+    # ouverte, pour proposer une version publiée entre-temps sans
+    # exiger un redémarrage.
+    def revérifier_maj():
+        verifier_maj()
+        fen.after(600000, revérifier_maj)
+    fen.after(600000, revérifier_maj)
     traiter_evenements()
     verifier_connexion()
     fen.mainloop()

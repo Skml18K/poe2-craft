@@ -23,7 +23,7 @@ Tant qu'aucune URL n'est configurée (hébergement pas encore choisi),
 aucun appel réseau, et le bouton « Mises à jour » le dit clairement.
 Aucune installation silencieuse : toujours la proposition d'abord.
 """
-import json, os, re, subprocess, sys, tempfile, urllib.request
+import json, os, re, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 
 ICI = Path(getattr(sys, "_MEIPASS", Path(__file__).parent))
@@ -59,13 +59,35 @@ def verifier(version_actuelle, delai=8):
     url = url_configuree()
     if not url:
         return "non_configure", {}
-    try:
-        requete = urllib.request.Request(
-            url, headers={"User-Agent": "PoE2-Craft"})
-        with urllib.request.urlopen(requete, timeout=delai) as reponse:
-            infos = json.loads(reponse.read().decode("utf-8"))
-    except Exception as e:
-        return "erreur", {"message": str(e)}
+    # Anti-cache (MK25) : raw.githubusercontent.com sert version.json
+    # avec Cache-Control: max-age=300, donc une version publiée à
+    # l'instant peut rester invisible jusqu'à 5 minutes. Un paramètre
+    # unique + en-têtes no-cache forcent la lecture fraîche.
+    # URL configurée = API GitHub (fraîche). Repli raw si l'API
+    # refuse (limite 60/h sans compte) : mieux vaut un cache de
+    # 5 minutes qu'aucune vérification.
+    urls = [url,
+            "https://raw.githubusercontent.com/Skml18K/poe2-craft"
+            "/main/version.json"]
+    infos, derniere_erreur = None, None
+    for candidate in urls:
+        separateur = "&" if "?" in candidate else "?"
+        url_fraiche = f"{candidate}{separateur}t={int(time.time())}"
+        try:
+            requete = urllib.request.Request(
+                url_fraiche,
+                headers={"User-Agent": "PoE2-Craft",
+                         "Accept": "application/vnd.github.raw+json",
+                         "Cache-Control": "no-cache",
+                         "Pragma": "no-cache"})
+            with urllib.request.urlopen(requete,
+                                        timeout=delai) as reponse:
+                infos = json.loads(reponse.read().decode("utf-8"))
+            break
+        except Exception as e:
+            derniere_erreur = e
+    if infos is None:
+        return "erreur", {"message": str(derniere_erreur)}
     if numero_version(infos.get("version")) > \
             numero_version(version_actuelle) and \
             infos.get("url_installateur"):
