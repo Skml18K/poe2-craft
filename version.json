@@ -1,5 +1,5 @@
 {
-  "version": "MK24",
-  "url_installateur": "https://github.com/Skml18K/poe2-craft/releases/download/MK24/PoE2-Craft-Installation.exe",
-  "notes": "Mise à jour MK24 construite et publiée automatiquement (GitHub Actions)."
+  "version": "MK25",
+  "url_installateur": "https://github.com/Skml18K/poe2-craft/releases/download/MK25/PoE2-Craft-Installation.exe",
+  "notes": "Mise à jour MK25 construite et publiée automatiquement (GitHub Actions)."
 }
