@@ -220,7 +220,7 @@ def sauver_opacite(pourcentage):
         pass
 
 
-VERSION = "MK22"       # affichée dans le titre : on sait quelle copie roule
+VERSION = "MK23"       # affichée dans le titre : on sait quelle copie roule
 
 # --- Prix connecté PoE Trade (MK4, panneau intégré MK5) ---
 # League pour les prix : changer ici si Sebastien change de league

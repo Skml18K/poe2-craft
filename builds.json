@@ -45,7 +45,7 @@
       {
        "id": "phys_pct",
        "libelle": "% increased Physical Damage",
-       "min": 80,
+       "min": 150,
        "motifs": [
         "% increased Physical Damage"
        ],
@@ -82,20 +82,22 @@
       },
       {
        "id": "levels_attack",
-       "libelle": "+# to Level of all Attack Skills",
+       "libelle": "+3 to Level of all Melee Skills (late endgame; +2 = étape intermédiaire)",
        "motifs": [
+        "to Level of all Melee Skills",
         "to Level of all Attack Skills"
        ],
        "note": "Perfect Essence of Battle sur arme melee 2 mains (source games.gg)",
-       "obligatoire": false,
-       "type": "prefix"
+       "obligatoire": true,
+       "type": "prefix",
+       "min": 2
       }
      ],
      "priorite": 1,
      "slot": "Weapon (set 1)"
     },
     {
-     "base": "Armour Boots, ilvl élevé",
+     "base": "Boots Armour/Evasion ilvl 82 — late endgame : 30%+ Movement Speed, Life, resistances (Wake of Destruction retirées quand Berek's Grip est porté)",
      "etapes": [
       {
        "action": "Transmutation -> garder seulement si Movement Speed ou Life",
@@ -123,7 +125,7 @@
       {
        "id": "move_speed",
        "libelle": "% increased Movement Speed",
-       "min": 25,
+       "min": 30,
        "motifs": [
         "% increased Movement Speed"
        ],
@@ -164,7 +166,7 @@
      "slot": "Boots"
     },
     {
-     "base": "Iron Ring (dégâts physiques plats implicites, recommandé par le guide)",
+     "base": "Late endgame : Berek's Grip (Shocked Ground permanent) + un anneau rare flat Physical Damage / Life / Life Leech / resistances",
      "etapes": [
       {
        "action": "Transmutation/Augmentation : garder seulement si flat physical ou life",
@@ -226,7 +228,7 @@
      "slot": "Ring"
     },
     {
-     "base": "Armour Gloves",
+     "base": "Gloves Armour ilvl 82 — late endgame : +1 to Level of all Melee Skills, flat Physical Damage, Attack Speed, Life",
      "etapes": [
       {
        "action": "Même recette : Transmutation -> Augmentation -> Essence/Regal -> Exalted + omens",
@@ -239,6 +241,15 @@
       "Mana Regeneration"
      ],
      "mods_cibles": [
+      {
+       "id": "levels_melee",
+       "libelle": "+1 to Level of all Melee Skills",
+       "motifs": [
+        "to Level of all Melee Skills"
+       ],
+       "obligatoire": true,
+       "type": "prefix"
+      },
       {
        "id": "flat_dmg_atk",
        "libelle": "Flat damage to Attacks",
@@ -283,7 +294,7 @@
      "id": "casque",
      "slot": "Helmet",
      "priorite": 5,
-     "base": "Helmet Armour/Evasion (Str/Dex), ilvl élevé. Note endgame : plusieurs guides visent l'unique Blood Price (Blood Magic) vers le niveau 70 — le craft rare sert avant / en alternative.",
+     "base": "Late endgame : Blood Price (180-220 Life, Blood Magic) — le rare Life/resistances sert avant",
      "etapes": [
       {
        "action": "Transmutation -> garder seulement si Life ou une résistance",
@@ -393,7 +404,7 @@
       {
        "id": "spirit",
        "libelle": "+# to Spirit",
-       "min": 30,
+       "min": 40,
        "motifs": [
         "to Spirit"
        ],
@@ -430,7 +441,7 @@
      "id": "amulette",
      "slot": "Amulet",
      "priorite": 7,
-     "base": "Stellar Amulet (+ attributs implicites) ou Solar Amulet selon le guide. Cible : +niveaux aux Melee Skills, Life, attributs manquants. Note : les +niveaux viennent souvent d'un craft/essence/desecration, pas d'un roll facile — budget élevé, vérifier le prix d'achat avant de crafter.",
+     "base": "Stellar/Solar Amulet — late endgame : +2 to Level of all Melee Skills, Life, attributs; anoint Bestial Rage",
      "etapes": [
       {
        "action": "Transmutation -> garder seulement si Life, attributs ou +niveaux",
@@ -456,12 +467,13 @@
      "mods_cibles": [
       {
        "id": "levels_melee",
-       "libelle": "+# to Level of all Melee Skills",
+       "libelle": "+2 to Level of all Melee Skills",
        "motifs": [
         "to Level of all Melee Skills"
        ],
        "obligatoire": true,
-       "type": "prefix"
+       "type": "prefix",
+       "min": 2
       },
       {
        "id": "life",
@@ -502,7 +514,7 @@
      "id": "ceinture",
      "slot": "Belt",
      "priorite": 8,
-     "base": "Heavy Belt (stun threshold implicite) ou Plate Belt (armour), ilvl élevé. Note endgame : Ryslatha's Coil (unique) dans plusieurs guides — le craft rare sert avant / en alternative.",
+     "base": "Late endgame : Ryslatha's Coil — le rare Life/resistances sert avant",
      "etapes": [
       {
        "action": "Transmutation -> garder seulement si Life ou résistance",

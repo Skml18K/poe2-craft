@@ -510,3 +510,8 @@ MK22 — DÉFILEMENT CORRIGÉ (30 décembre 2026)
 - Relance : dézippe le MK22, ouvre installateur, double-clique
   construire-exe.bat, puis installe par-dessus l'ancien :
   historique et réglages restent.
+
+MK23 — BUILD LATE ENDGAME (30 décembre 2026)
+- Ta variante late late end game : cibles relevées, gems, passifs,
+  uniques Blood Price / Berek's Grip / Ryslatha's Coil.
+- Mise à jour automatique via GitHub, rien à télécharger.
