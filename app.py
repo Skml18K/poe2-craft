@@ -22,8 +22,8 @@ identification bilingue numéro stable, compte à rebours honnête si la
 limite tombe, jamais de faux hors ligne, annonces dans leur devise,
 aucun prix inventé. Chaque item vérifié est enregistré dans
 historique.json à côté de l'application (identification, verdict,
-prix suggéré, date), consultable après fermeture, marquable vendu ou
-gardé, historique vidable.
+prix suggéré, date), consultable après fermeture, marquable vendu,
+en vente ou gardé, historique vidable.
 
 Lancement : double-clic LANCER-APP.bat (ou python app.py).
 Test sans fenêtre : python app.py --test
@@ -146,6 +146,11 @@ def mode_test():
     relu = charger_historique(ICI / "historique-test.json")
     print("Historique test :", relu[0]["identification"], "|",
           relu[0]["resume"], "|", relu[0]["date"])
+    partage.marquer_etat(relu[0], "en vente",
+                         chemin=ICI / "historique-test.json")
+    relu = charger_historique(ICI / "historique-test.json")
+    assert relu[0]["etat"] == "en vente", relu[0]
+    print("Historique test état :", relu[0]["etat"].upper())
     (ICI / "historique-test.json").unlink(missing_ok=True)
     print(f"Application complète {VERSION} : test OK")
 
@@ -184,6 +189,7 @@ def mode_fenetre():
     ACCENT_FOND = "#2e2415"
     OR = "#d4af5a"
     VERT = "#8fbf7a"
+    BLEU = "#8fd3ff"          # badge EN VENTE
     PRIX_FOND = "#171a10"
     PRIX_BORDURE = "#3f5a34"
     POLICE_TITRE = "Georgia"   # repli local de Cinzel (espace)
@@ -1579,7 +1585,7 @@ def mode_fenetre():
     liste_h.cadre.grid(row=0, column=0, sticky="nsew")
     boutons_h = tk.Frame(page, bg=FOND)
     boutons_h.grid(row=2, column=0, sticky="ew", pady=(10, 0))
-    for c in range(3):
+    for c in range(4):
         boutons_h.columnconfigure(c, weight=1)
 
     def rafraichir_historique():
@@ -1600,6 +1606,7 @@ def mode_fenetre():
                            if e.get("source") else ""),
                 "badge": (e.get("etat") or e.get("verdict", "")).upper(),
                 "couleur_badge": VERT if e.get("etat") == "vendu"
+                                 else BLEU if e.get("etat") == "en vente"
                                  else OR if e.get("etat") == "gardé"
                                  else ACCENT,
                 "image": icone_pour(
@@ -1611,8 +1618,11 @@ def mode_fenetre():
         if i is None or not historique:
             return
         entree_h = list(reversed(historique))[i]
-        entree_h["etat"] = etat_e
-        sauver_historique(historique)
+        # Écriture dans le magasin partagé (rechargé avant d'écrire,
+        # pour ne pas écraser ce que l'overlay vient d'y mettre).
+        frais = partage.marquer_etat(entree_h, etat_e)
+        if frais is not None:
+            historique[:] = frais
         rafraichir_historique()
 
     def vider_historique():
@@ -1625,10 +1635,12 @@ def mode_fenetre():
 
     bouton(boutons_h, "Marquer vendu", lambda: marquer("vendu"),
            symbole="✓").grid(row=0, column=0, sticky="ew", padx=(0, 6))
+    bouton(boutons_h, "Marquer en vente", lambda: marquer("en vente"),
+           symbole="⚑").grid(row=0, column=1, sticky="ew", padx=6)
     bouton(boutons_h, "Marquer gardé", lambda: marquer("gardé"),
-           symbole="▣").grid(row=0, column=1, sticky="ew", padx=6)
+           symbole="▣").grid(row=0, column=2, sticky="ew", padx=6)
     bouton(boutons_h, "Vider l'historique", vider_historique,
-           symbole="✕").grid(row=0, column=2, sticky="ew", padx=(6, 0))
+           symbole="✕").grid(row=0, column=3, sticky="ew", padx=(6, 0))
     rafraichir_historique()
     _defil_principal[str(pages["Historique"])] = liste_h.canvas
 

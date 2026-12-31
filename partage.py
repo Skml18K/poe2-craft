@@ -46,6 +46,33 @@ def sauver_historique(entrees, chemin=FICHIER_HISTORIQUE):
         return False
 
 
+def marquer_etat(entree_ref, etat, chemin=FICHIER_HISTORIQUE):
+    """Change l'état d'un item (vendu / en vente / gardé) dans
+    l'historique partagé.
+
+    Recharge le fichier avant d'écrire, comme
+    enregistrer_verification : l'autre porte a pu écrire entre-temps,
+    on ne doit pas écraser ses entrées avec une copie périmée.
+    Retourne la liste à jour, ou None si l'entrée est introuvable."""
+    entrees = charger_historique(chemin)
+    cible = None
+    for e in entrees:
+        if (e.get("identification") == entree_ref.get("identification")
+                and e.get("date") == entree_ref.get("date")):
+            cible = e
+            break
+    if cible is None:
+        for e in entrees:
+            if e.get("identification") == entree_ref.get("identification"):
+                cible = e
+                break
+    if cible is None:
+        return None
+    cible["etat"] = etat
+    sauver_historique(entrees, chemin)
+    return entrees
+
+
 def enregistrer_verification(identification, verdict, resume, source,
                              chemin=FICHIER_HISTORIQUE, quand=None):
     """Écrit une vérification dans le magasin partagé, quelle que

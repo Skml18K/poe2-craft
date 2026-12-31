@@ -351,7 +351,8 @@ Une seule application, deux portes connectées :
   dans historique.json, à côté de l'application, et apparaît dans
   l'onglet Historique de l'application complète (identification
   bilingue, verdict, prix suggéré, date, source). L'inverse aussi.
-  Tu peux marquer un item vendu ou gardé, ou vider l'historique.
+  Tu peux marquer un item vendu, en vente ou gardé, ou vider
+  l'historique.
   Les réglages (transparence) sont partagés aussi.
 - ACTIVATION AUTOMATIQUE : laisse l'application complète ouverte et
   lance le jeu : elle détecte la fenêtre du jeu (lecture seule des
@@ -551,4 +552,11 @@ MK27 — VRAIS NOMS RARES EN ANGLAIS (30 décembre 2026)
 - Si un nom français peut correspondre à deux noms anglais
   différents, l'application affiche la base précise en anglais
   plutôt que de deviner.
+- Mise à jour automatique via GitHub, rien à télécharger.
+
+MK28 — MARQUEUR « EN VENTE » (30 décembre 2026)
+- Dans l'Historique, nouveau bouton « Marquer en vente », entre
+  « Marquer vendu » et « Marquer gardé ».
+- L'item marqué porte un badge EN VENTE bleu, sauvegardé dans
+  l'historique partagé : il reste après fermeture.
 - Mise à jour automatique via GitHub, rien à télécharger.
