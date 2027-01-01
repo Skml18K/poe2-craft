@@ -220,7 +220,7 @@ def sauver_opacite(pourcentage):
         pass
 
 
-VERSION = "MK30"       # affichée dans le titre : on sait quelle copie roule
+VERSION = "MK31"       # affichée dans le titre : on sait quelle copie roule
 
 # --- Prix connecté PoE Trade (MK4, panneau intégré MK5) ---
 # League pour les prix : changer ici si Sebastien change de league
@@ -325,7 +325,8 @@ def plafonds_hauteur(largeur, hauteur):
 
 
 SECTIONS = ["Mon craft", "Revente", "Uniques",
-            "Items blancs", "Matériaux", "Idols (bientôt)"]
+            "Items blancs", "Matériaux", "Astuces ligues",
+            "Idols (bientôt)"]
 
 COULEURS = {"REUSSI": "#3ddc84", "CONTINUER": "#ffd54f", "VENDRE": "#ff6b6b",
             "GARDER POUR CRAFT": "#3ddc84", "VENDRE AU VENDEUR": "#aaaaaa",
@@ -905,6 +906,25 @@ def materiaux_categorie(cle):
                 lignes.append(f"{titre} : {e[champ]}")
         resultat.append((e["nom"], "\n".join(lignes)))
     return resultat
+
+
+def entrees_ligues():
+    """MK31 : Astuces ligues dans l'overlay aussi — chaque mécanique
+    en vigueur, marche à suivre, uniques et orbs associés."""
+    ligue = charger_json("ligue.json")
+    entrees = []
+    for m in ligue.get("mecaniques", []):
+        uniques = "\n".join(f"  ★ {u['nom']} — {u['source']}"
+                            for u in m["uniques"])
+        monnaies = "\n".join(
+            f"  ◈ {mo['nom']} : {mo['usage']} "
+            f"(où : {mo['source']}) ⚠ {mo['piege']}"
+            for mo in m["monnaies"])
+        entrees.append((m["nom"],
+                        m["nom"] + "\n\n" + m["texte"]
+                        + "\n\nUNIQUES ASSOCIÉS\n" + uniques
+                        + "\n\nORBS ET MONNAIES ASSOCIÉS\n" + monnaies))
+    return entrees
 
 
 def texte_idols():
@@ -1838,7 +1858,12 @@ def mode_fenetre():
     liste_mat.bind("<<ListboxSelect>>", sur_materiau)
     remplir_materiaux()
 
-    # --- Section 6 : Idols (bientôt) ---
+    # --- Section 6 : Astuces ligues (MK31) ---
+    section_liste("Astuces ligues", entrees_ligues(),
+                  "Toutes les mécaniques en vigueur : marche à suivre, "
+                  "uniques et orbs de chacune.")
+
+    # --- Section 7 : Idols (bientôt) ---
     remplir(zone_texte(cadres["Idols (bientôt)"], 14), texte_idols())
 
     # --- Prix connecté (MK4) + file de vérification (MK10) ---

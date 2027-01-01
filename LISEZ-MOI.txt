@@ -578,3 +578,23 @@ MK30 — BOUTON « EFFACER LE TEXTE » (30 décembre 2026)
 - Même bouton dans l'overlay, à côté de « Évaluer le texte collé ».
 - Rien d'autre n'est effacé : verdict, prix et historique restent.
 - Mise à jour automatique via GitHub, rien à télécharger.
+
+MK31 — ASTUCES LIGUES (1er janvier 2027)
+- Nouvel onglet « Ligues » dans l'application, nouvelle section
+  « Astuces ligues » dans l'overlay : toutes les mécaniques en
+  vigueur, pas juste Conquerors of Wraeclast.
+- 7 mécaniques : Conquerors of Wraeclast, Breach, Delirium,
+  Ritual, Expedition, Abyss, Incursion / Atziri's Temple.
+  Plus 2 fiches bonus : Atlas/Fortress/Masters et les Trials.
+- Pour chacune : c'est quoi, comment la débloquer, la marche à
+  suivre numérotée pour passer au travers, les récompenses,
+  les astuces de farm et les pièges en rouge.
+- ★ Uniques associés à chaque mécanique, en liste cliquable :
+  où ils tombent et à quoi ils servent.
+- ◈ Orbs et monnaies de chaque mécanique : à quoi ça sert,
+  où ça tombe, quand l'utiliser, le piège à éviter.
+- Correction de prix importante : les prix des orbs et
+  matériaux étaient calculés trop bas (divisés par la taille
+  de la pile). Exemple : Orb of Extraction vaut environ
+  1-2 Divine Orbs, pas 33 Exalted Orbs. Corrigé.
+- Mise à jour automatique via GitHub, rien à télécharger.

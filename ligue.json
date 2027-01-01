@@ -1,1 +1,1054 @@
-{"avertissement":"ATTENTION : fiche vérifiée le 30 décembre 2026, patch 1.0.1. La guerre des châteaux bouge chaque jour entre les factions et un patch peut changer les règles : si le jeu dit autre chose que cette fiche, crois le jeu et signale-le. À la prochaine ligue, cette section sera refaite au complet.","debut":"2026-12-11","ligue":"Conquerors of Wraeclast","patch":"1.0.1","sections":[{"texte":"Conquerors of Wraeclast est la première ligue de la version 1.0, lancée le 11 décembre 2026. Ce n'est pas une mécanique « tue des monstres, un truc apparaît » : c'est une couche de stratégie par-dessus le jeu. Tu recrutes une armée avec Varric (rencontré dans l'Acte 1), tes troupes se battent à côté de toi en campagne, puis en endgame tu bâtis un Stronghold pour une faction et tu fais la guerre des châteaux sur l'Atlas. Le but pour toi, crafteur : les coffres de bataille donnent de l'or, des items rares et les matériaux de Reforging qui verrouillent un mod Fractured sur un item.","titre":"Ce que c'est, en simple"},{"texte":"War Supplies (fournitures) : ramassées dans les caches gardées un peu partout en campagne, elles paient les missions militaires. Gold (or) : il paie le recrutement et le remplacement des troupes. Avoir plein d'une ressource ne compense pas le manque de l'autre : si tu ne peux pas lancer une mission, regarde laquelle des deux te manque avant de farmer au hasard.","titre":"Les deux ressources à ne pas mélanger"},{"texte":"1. Campagne (Actes 1 à 5) : libère Varric dans l'Acte 1, puis ramasse les caches de War Supplies et recrute quand l'occasion se présente. Il y a plus de 70 points d'intérêt et plus de 20 missions d'armée : tu places tes troupes en formation avant la bataille, puis tu te bats avec elles.\n2. Ne saute pas les missions de campagne : l'armée recrutée en campagne est celle avec laquelle tu commences l'endgame.\n3. Endgame : quête The Sovereign of Silas — réclame The Last Bastion (à l'est de la Ziggurat), gagne Besieged Village, bats les seigneurs de Rathmire, Lazarin et Morukoa (ordre libre), gagne les trois batailles du Frozen Lake (Laukoto, Rithva, Eldra), ouvre le coffre, prends les trois Signets, puis bats Sevira dans le Sanguar Sanctuary.\n4. Choisis ta faction (Ezomyte, Maraketh ou Karui) et bâtis ton Stronghold : 23 bâtiments qui débloquent des troupes, les entraînent et accélèrent leur arrivée.\n5. Embauche des Commanders (jusqu'à trois) : tu leur donnes des troupes et des Waystones, ils courent des maps pour toi en temps réel et reviennent avec les récompenses.\n6. Guerre des châteaux : plus de 100 châteaux sur l'Atlas, disputés entre les trois factions. Les châteaux donnent des bonus d'Item Rarity, des maps spéciales et les meilleurs coffres.","titre":"Quoi faire, dans quel ordre"},{"texte":"Choisis selon les troupes avec lesquelles tu aimes te battre, pas selon un classement : Ezomyte a le plus de types d'unités, Maraketh produit ses troupes le plus vite et étourdit (daze) les ennemis, Karui améliore ses unités avec du Jade. Le choix n'est pas définitif : tu peux changer de faction plus tard, avec un délai de 8 heures avant de pouvoir rechanger. Aucune faction n'est « la meilleure » de façon confirmée : méfie-toi de quiconque te promet le contraire.","titre":"Comment choisir ta faction"},{"texte":"Les coffres de bataille donnent des matériaux Forgemark et Bloodmark (les boss Sanguar lâchent des Bloodvials, qui travaillent sur les suffixes). Tu marques un mod que tu ne veux pas, puis le Reforging le remplace par un mod Fractured aléatoire : un mod Fractured est verrouillé, aucun autre craft ne peut le changer. Les matériaux d'amélioration précoces montent plutôt le tier du mod marqué. C'est puissant mais aléatoire : ne marque jamais un mod sur un item que tu ne peux pas te permettre de ruiner, et vérifie le prix des matériaux sur PoE Trade avant d'en acheter. Depuis le patch 1.0.0c, les anciens matériaux Crimson Copper / Leather / Silver s'appellent Sanguar Resin, Sanguar Thread et Sanguar Oil : mets ton loot filter à jour si tu cherches les vieux noms.","titre":"Le Reforging, le vrai trésor pour le craft"},{"texte":"1. Garder une armée en vie : les troupes mortes dans une bataille gagnée sont perdues pour de bon. Depuis le patch 1.0.1, si toute ton armée meurt, un bouton te ramène au début de la bataille avec toutes tes troupes : une bataille perdue ne coûte plus l'armée, à condition de revenir.\n2. Monter ton Army Power : les troupes Veteran (+50 % de puissance) et Elite (+100 %) aux Recruitment Outposts de l'Atlas sont le moyen le plus rapide.\n3. Profiter des coûts réduits : depuis le 1.0.0c, recruter et améliorer des troupes en endgame coûte moitié moins d'or, et chaque mission d'endgame se termine par une cache d'or pour le propriétaire de la map.\n4. Faire tourner tes Commanders : des troupes et des Waystones qui dorment ne rapportent rien. Depuis le 1.0.1, ils demandent moins de puissance et repartent tout seuls quand ils peuvent courir la map suivante.\n5. Viser les challenges si tu veux le Lordsworn Armour Set : pièces à 2, 4, 6 et 8 challenges (bottes, gants, armure, casque), exclusives à cette ligue, plus une pièce de Totem Pole par challenge. Le challenge The Collector (14 boons de campagne) se fait pendant la campagne : c'est là qu'il est le plus facile.","titre":"Ce qui est important à faire"},{"texte":"1. Croire que c'est du PvP : tu te bats contre les troupes et le boss qui défendent un château, jamais contre un autre joueur. Les autres joueurs comptent seulement parce qu'ils peuvent prendre des châteaux pour leur faction.\n2. Attaquer un château sans la puissance requise : il faut une armée assez forte par rapport à celle du château (les guides parlent d'environ la moitié de sa puissance au minimum pour tenter le coup). Si un château refusait ton attaque malgré assez de troupes avant le 23 décembre, réessaie : les hotfixes 1.0.1 ont corrigé des blocages.\n3. Dépenser ton or en troupes de campagne au point de ne plus pouvoir recruter en endgame : l'armée de campagne te suit, mais l'endgame demande de la relever.\n4. Marquer un mod au Reforging sur ton meilleur item en espérant un miracle : le mod Fractured remplaçant est aléatoire et verrouillé pour toujours.\n5. Suivre un guide d'avant le 16 décembre sans vérifier : coûts d'or, noms de matériaux et puissance des Commanders ont tous changé depuis le lancement.","titre":"Erreurs à éviter"},{"texte":"Honnêtement : quelle faction gagne la guerre à long terme (ça bouge chaque jour, un château Ezomyte a même été détruit le 26 décembre, laissant une zone de corruption à monstres plus durs et meilleures récompenses), les prix des matériaux de Reforging (ils bougent vite, vérifie sur PoE Trade le jour même), et la date de fin de la ligue (pas annoncée dans les sources vérifiées). Cette fiche sera mise à jour au fil de la ligue quand la compréhension évolue.","titre":"Ce qui n'est pas confirmé"}],"sources":["https://pathofexile.gg/conquerors-of-wraeclast-league-guide/ (mis à jour le 28 décembre 2026, patch 1.0.1)","https://dadsofexile.com/conquerors (vérifié contre les notes et hotfixes jusqu'au 1.0.1 Hotfix 4)","https://pathofexile2.wiki.fextralife.com/Conquerors_of_Wraeclast"],"verifie_le":"2026-12-30"}
+{
+ "avertissement": "ATTENTION : fiches vérifiées le 1er janvier 2027, patch 1.0.1, ligue Conquerors of Wraeclast. 7 mécaniques en vigueur : la ligue actuelle + 6 mécaniques core avec Tablet (Breach, Delirium, Ritual, Expedition, Abyss, Incursion/Atziri's Temple), plus 2 fiches bonus qui ne sont pas des ligues (Atlas/Fortress/Masters, Trials). Si le jeu dit autre chose que ces fiches, crois le jeu et signale-le. Prix : jamais écrits ici, ils bougent chaque jour, vérifie dans l'application.",
+ "debut": "2026-12-11",
+ "ligue": "Conquerors of Wraeclast",
+ "patch": "1.0.1",
+ "sections": [
+  {
+   "texte": "Conquerors of Wraeclast est la première ligue de la version 1.0, lancée le 11 décembre 2026. Ce n'est pas une mécanique « tue des monstres, un truc apparaît » : c'est une couche de stratégie par-dessus le jeu. Tu recrutes une armée avec Varric (rencontré dans l'Acte 1), tes troupes se battent à côté de toi en campagne, puis en endgame tu bâtis un Stronghold pour une faction et tu fais la guerre des châteaux sur l'Atlas. Le but pour toi, crafteur : les coffres de bataille donnent de l'or, des items rares et les matériaux de Reforging qui verrouillent un mod Fractured sur un item.",
+   "titre": "Ce que c'est, en simple"
+  },
+  {
+   "texte": "War Supplies (fournitures) : ramassées dans les caches gardées un peu partout en campagne, elles paient les missions militaires. Gold (or) : il paie le recrutement et le remplacement des troupes. Avoir plein d'une ressource ne compense pas le manque de l'autre : si tu ne peux pas lancer une mission, regarde laquelle des deux te manque avant de farmer au hasard.",
+   "titre": "Les deux ressources à ne pas mélanger"
+  },
+  {
+   "texte": "1. Campagne (Actes 1 à 5) : libère Varric dans l'Acte 1, puis ramasse les caches de War Supplies et recrute quand l'occasion se présente. Il y a plus de 70 points d'intérêt et plus de 20 missions d'armée : tu places tes troupes en formation avant la bataille, puis tu te bats avec elles.\n2. Ne saute pas les missions de campagne : l'armée recrutée en campagne est celle avec laquelle tu commences l'endgame.\n3. Endgame : quête The Sovereign of Silas — réclame The Last Bastion (à l'est de la Ziggurat), gagne Besieged Village, bats les seigneurs de Rathmire, Lazarin et Morukoa (ordre libre), gagne les trois batailles du Frozen Lake (Laukoto, Rithva, Eldra), ouvre le coffre, prends les trois Signets, puis bats Sevira dans le Sanguar Sanctuary.\n4. Choisis ta faction (Ezomyte, Maraketh ou Karui) et bâtis ton Stronghold : 23 bâtiments qui débloquent des troupes, les entraînent et accélèrent leur arrivée.\n5. Embauche des Commanders (jusqu'à trois) : tu leur donnes des troupes et des Waystones, ils courent des maps pour toi en temps réel et reviennent avec les récompenses.\n6. Guerre des châteaux : plus de 100 châteaux sur l'Atlas, disputés entre les trois factions. Les châteaux donnent des bonus d'Item Rarity, des maps spéciales et les meilleurs coffres.",
+   "titre": "Quoi faire, dans quel ordre"
+  },
+  {
+   "texte": "Choisis selon les troupes avec lesquelles tu aimes te battre, pas selon un classement : Ezomyte a le plus de types d'unités, Maraketh produit ses troupes le plus vite et étourdit (daze) les ennemis, Karui améliore ses unités avec du Jade. Le choix n'est pas définitif : tu peux changer de faction plus tard, avec un délai de 8 heures avant de pouvoir rechanger. Aucune faction n'est « la meilleure » de façon confirmée : méfie-toi de quiconque te promet le contraire.",
+   "titre": "Comment choisir ta faction"
+  },
+  {
+   "texte": "Les coffres de bataille donnent des matériaux Forgemark et Bloodmark (les boss Sanguar lâchent des Bloodvials, qui travaillent sur les suffixes). Tu marques un mod que tu ne veux pas, puis le Reforging le remplace par un mod Fractured aléatoire : un mod Fractured est verrouillé, aucun autre craft ne peut le changer. Les matériaux d'amélioration précoces montent plutôt le tier du mod marqué. C'est puissant mais aléatoire : ne marque jamais un mod sur un item que tu ne peux pas te permettre de ruiner, et vérifie le prix des matériaux sur PoE Trade avant d'en acheter. Depuis le patch 1.0.0c, les anciens matériaux Crimson Copper / Leather / Silver s'appellent Sanguar Resin, Sanguar Thread et Sanguar Oil : mets ton loot filter à jour si tu cherches les vieux noms.",
+   "titre": "Le Reforging, le vrai trésor pour le craft"
+  },
+  {
+   "texte": "1. Garder une armée en vie : les troupes mortes dans une bataille gagnée sont perdues pour de bon. Depuis le patch 1.0.1, si toute ton armée meurt, un bouton te ramène au début de la bataille avec toutes tes troupes : une bataille perdue ne coûte plus l'armée, à condition de revenir.\n2. Monter ton Army Power : les troupes Veteran (+50 % de puissance) et Elite (+100 %) aux Recruitment Outposts de l'Atlas sont le moyen le plus rapide.\n3. Profiter des coûts réduits : depuis le 1.0.0c, recruter et améliorer des troupes en endgame coûte moitié moins d'or, et chaque mission d'endgame se termine par une cache d'or pour le propriétaire de la map.\n4. Faire tourner tes Commanders : des troupes et des Waystones qui dorment ne rapportent rien. Depuis le 1.0.1, ils demandent moins de puissance et repartent tout seuls quand ils peuvent courir la map suivante.\n5. Viser les challenges si tu veux le Lordsworn Armour Set : pièces à 2, 4, 6 et 8 challenges (bottes, gants, armure, casque), exclusives à cette ligue, plus une pièce de Totem Pole par challenge. Le challenge The Collector (14 boons de campagne) se fait pendant la campagne : c'est là qu'il est le plus facile.",
+   "titre": "Ce qui est important à faire"
+  },
+  {
+   "texte": "1. Croire que c'est du PvP : tu te bats contre les troupes et le boss qui défendent un château, jamais contre un autre joueur. Les autres joueurs comptent seulement parce qu'ils peuvent prendre des châteaux pour leur faction.\n2. Attaquer un château sans la puissance requise : il faut une armée assez forte par rapport à celle du château (les guides parlent d'environ la moitié de sa puissance au minimum pour tenter le coup). Si un château refusait ton attaque malgré assez de troupes avant le 23 décembre, réessaie : les hotfixes 1.0.1 ont corrigé des blocages.\n3. Dépenser ton or en troupes de campagne au point de ne plus pouvoir recruter en endgame : l'armée de campagne te suit, mais l'endgame demande de la relever.\n4. Marquer un mod au Reforging sur ton meilleur item en espérant un miracle : le mod Fractured remplaçant est aléatoire et verrouillé pour toujours.\n5. Suivre un guide d'avant le 16 décembre sans vérifier : coûts d'or, noms de matériaux et puissance des Commanders ont tous changé depuis le lancement.",
+   "titre": "Erreurs à éviter"
+  },
+  {
+   "texte": "Honnêtement : quelle faction gagne la guerre à long terme (ça bouge chaque jour, un château Ezomyte a même été détruit le 26 décembre, laissant une zone de corruption à monstres plus durs et meilleures récompenses), les prix des matériaux de Reforging (ils bougent vite, vérifie sur PoE Trade le jour même), et la date de fin de la ligue (pas annoncée dans les sources vérifiées). Cette fiche sera mise à jour au fil de la ligue quand la compréhension évolue.",
+   "titre": "Ce qui n'est pas confirmé"
+  }
+ ],
+ "sources": [
+  "https://pathofexile.gg/conquerors-of-wraeclast-league-guide/ (mis à jour le 28 décembre 2026, patch 1.0.1)",
+  "https://dadsofexile.com/conquerors (vérifié contre les notes et hotfixes jusqu'au 1.0.1 Hotfix 4)",
+  "https://pathofexile2.wiki.fextralife.com/Conquerors_of_Wraeclast",
+  "https://ninthskygames.com/en/poe2/guides/poe2-endgame-league-mechanics (mis à jour le 24 décembre 2026)",
+  "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-endgame-mechanics (lu le 1er janvier 2027)",
+  "https://conquestcapped.com/guides/path-of-exile-2/breach-rewards/ (12 décembre 2026)",
+  "https://conquestcapped.com/guides/path-of-exile-2/delirium-rewards/ (12 décembre 2026)",
+  "https://conquestcapped.com/guides/path-of-exile-2/ritual-rewards/ (27 décembre 2026)",
+  "https://conquestcapped.com/guides/path-of-exile-2/abyss-rewards/ (27 décembre 2026)",
+  "https://loot-base.com/en/atlas/expedition/ (lu le 1er janvier 2027)",
+  "https://loot-base.com/en/atlas/vaal-beacons/ (lu le 1er janvier 2027)",
+  "https://loot-base.com/en/atlas/conquerors/ (lu le 1er janvier 2027)",
+  "https://goffmeta.com/poe-2/guides/boss-unique-drops (lu le 1er janvier 2027, sources rapportées non toutes confirmées)"
+ ],
+ "verifie_le": "2027-01-01",
+ "mecaniques": [
+  {
+   "nom": "Conquerors of Wraeclast — ligue actuelle",
+   "badge": "LIGUE ACTUELLE",
+   "icone": "Bat Idol",
+   "resume": "Armée, faction, châteaux, Reforging et Sevira. Le détail complet est aussi dans les cartes Conquerors plus bas.",
+   "texte": "C'EST QUOI\nLa ligue de la 1.0 (depuis le 11 décembre 2026). Tu recrutes une armée avec Varric, tu choisis une faction (Ezomyte, Maraketh ou Karui), tu bâtis un Stronghold et tu fais la guerre des châteaux sur l'Atlas. Ce n'est pas du PvP : tu te bats contre les défenseurs, jamais contre un joueur.\n\nDÉBLOQUER / ACCÉDER\nCampagne : libère Varric dans l'Acte 1, ramasse les caches de War Supplies, recrute. Endgame : quête The Sovereign of Silas, The Last Bastion puis Besieged Village.\n\nMARCHE À SUIVRE\n1. Campagne : fais les missions d'armée quand elles se présentent, place tes troupes en formation, bats-toi avec elles. L'armée de campagne te suit en endgame.\n2. Endgame : réclame The Last Bastion, gagne Besieged Village.\n3. Bats les trois seigneurs de château : Eldra (Rathmire), Rithva (Lazarin), Laukoto (Morukoa), ordre libre. Chacun donne un Signet de Sevira et une Vault Key.\n4. Gagne les batailles du Frozen Lake, puis mets les trois Signets dans le Sanguar Sanctuary et bats Sevira, Sovereign of Silas.\n5. Choisis ta faction selon les troupes que tu aimes (changement possible, délai 8 heures). Bâtis ton Stronghold (23 bâtiments).\n6. Embauche jusqu'à 3 Commanders, donne-leur troupes + Waystones : ils courent des maps pour toi. Ne les laisse pas dormir.\n7. Guerre des châteaux : vise les châteaux que ton Army Power peut prendre. Troupes Veteran (+50 %) et Elite (+100 %) aux Recruitment Outposts = montée la plus rapide.\n8. Challenges : Lordsworn Armour Set à 2/4/6/8 challenges, exclusif à la ligue.\n\nRÉCOMPENSES / FARM\nCoffres de bataille : or, rares, matériaux de Reforging, Divine Orbs parfois. Le Reforging remplace un mod marqué par un mod Fractured aléatoire verrouillé : puissant, mais aléatoire.\n\n⚠ PIÈGES\n• War Supplies et Gold sont deux ressources séparées : vérifie laquelle te manque.\n• Ne marque jamais un mod au Reforging sur un item que tu ne peux pas ruiner.\n• Prix des matériaux et guerre des châteaux bougent chaque jour : vérifie avant d'acheter.\n• Date de fin de ligue non annoncée dans les sources vérifiées.",
+   "uniques": [
+    {
+     "nom": "Reins of the Lord",
+     "source": "Sevira",
+     "note": "Amulette Corrupted Blood / Petrified Blood."
+    },
+    {
+     "nom": "Belmund's Bandolier",
+     "source": "Sevira",
+     "note": "Ceinture crossbow : grenades et munitions."
+    },
+    {
+     "nom": "Pale Sovereign's Demand",
+     "source": "Sevira",
+     "note": "Jewel à Affinities aléatoires; souvent le gros prix du pool."
+    },
+    {
+     "nom": "Sable Edge",
+     "source": "Sevira",
+     "note": "Unique du pool Sevira."
+    },
+    {
+     "nom": "Cradle of Blood",
+     "source": "Sevira",
+     "note": "Flask Bloodwell."
+    },
+    {
+     "nom": "Belmund's Bane",
+     "source": "Sevira (rare)",
+     "note": "Dagger Impale, Batwing Brume."
+    },
+    {
+     "nom": "Penance",
+     "source": "Sevira (rare)",
+     "note": "Crossbow Impale."
+    },
+    {
+     "nom": "The Fallen Formation",
+     "source": "Eldra, Rathmire Castle",
+     "note": "Armure du seigneur de Rathmire."
+    },
+    {
+     "nom": "The Sands of Time",
+     "source": "Rithva, Lazarin Castle",
+     "note": "Sceptre du seigneur de Lazarin."
+    },
+    {
+     "nom": "Ancestral Arbalest",
+     "source": "Laukoto, Morukoa Castle",
+     "note": "Crossbow du seigneur de Morukoa."
+    },
+    {
+     "nom": "Bat Idol",
+     "source": "Hunting Grounds / Sanguar",
+     "note": "Idol ajouté en 1.0.1, à vérifier le prix avant de vendre."
+    }
+   ],
+   "monnaies": [
+    {
+     "nom": "War Supplies",
+     "icone": "",
+     "usage": "Paie les missions militaires.",
+     "source": "Caches gardées en campagne et endgame.",
+     "piege": "Ne remplace pas le Gold."
+    },
+    {
+     "nom": "Gold",
+     "icone": "",
+     "usage": "Recrute et remplace les troupes.",
+     "source": "Batailles, caches d'or, jeu normal.",
+     "piege": "Garde une réserve pour relever l'armée en endgame."
+    },
+    {
+     "nom": "Forgemark / Bloodmark",
+     "icone": "Reforging (Forgemarks / Bloodvials)",
+     "usage": "Marque un mod pour le Reforging vers un mod Fractured aléatoire.",
+     "source": "Coffres de bataille et châteaux.",
+     "piege": "Résultat aléatoire et verrouillé : jamais sur ton meilleur item sans plan."
+    },
+    {
+     "nom": "Bloodvial",
+     "icone": "Reforging (Forgemarks / Bloodvials)",
+     "usage": "Version boss Sanguar du Reforging, travaille les suffixes selon le type.",
+     "source": "Boss Sanguar et coffres de château.",
+     "piege": "Lis le type exact avant d'utiliser; prix bouge vite."
+    },
+    {
+     "nom": "Sevira's Signet (First / Second / Third)",
+     "icone": "",
+     "usage": "Les trois ouvrent le combat de Sevira.",
+     "source": "Seigneurs des trois châteaux; copies échangeables pour refaire le boss.",
+     "piege": "Les copies de quête ne se vendent pas; ne confonds pas avec les Pinnacle Keys."
+    },
+    {
+     "nom": "Sanguar Resin / Sanguar Thread / Sanguar Oil",
+     "icone": "",
+     "usage": "Matériaux de Reforging renommés en 1.0.0c.",
+     "source": "Batailles et coffres.",
+     "piege": "Anciens noms Crimson Copper/Leather/Silver : mets ton loot filter à jour."
+    },
+    {
+     "nom": "Essence of the Sanguar / Bloodbound Essence",
+     "icone": "",
+     "usage": "Essences Sanguar de craft.",
+     "source": "Contenu Sanguar / Hunting Grounds.",
+     "piege": "Vérifie l'effet exact dans le jeu avant de crafter un item cher."
+    }
+   ]
+  },
+  {
+   "nom": "Breach",
+   "badge": "CORE — TABLET",
+   "icone": "Essence of the Breach",
+   "resume": "Faille instable à tenir ouverte en tuant vite, Genesis Tree, Catalysts, Xesht.",
+   "texte": "C'EST QUOI\nUne faille (Unstable Breach) s'ouvre avec un minuteur. Tu tues les monstres Hiveborn pour la garder ouverte et remplir la barre. À 100 %, elle se stabilise : des monstres plus forts sortent du centre, parfois Vruun, Marshal of Xesht. Tue-les pour fermer la faille et ramasser le loot. Variante Breach Hive : escorte et protège Ailith jusqu'au centre pendant qu'elle détruit la ruche.\n\nDÉBLOQUER / ACCÉDER\nFais un Breach dans une map normale, parle à Ailith, puis va au Monastery of the Keepers (sud de l'Atlas). Ensuite : Breach Tablet dans le Map Device à côté du Waystone (10 utilisations par Tablet de base).\n\nMARCHE À SUIVRE\n1. Mets un Breach Tablet si tu veux forcer la mécanique; slots vides = contenu aléatoire.\n2. Dans la map, ouvre la faille et tue vite autour : si tu tues lentement, le minuteur finit et tu perds le reste.\n3. Barre à 100 % : reste près du centre, tue la vague forte / Vruun.\n4. Breach Hive : protège Ailith; si elle meurt, la ruche reste.\n5. Ramasse Hiveblood, Wombgifts et Breach Splinters.\n6. Au Genesis Tree (Monastery), dépense Wombgifts + Hiveblood pour créer rings, amulets, belts ou currency; les nodes de l'arbre orientent le résultat.\n7. 300 Breach Splinters = route Breachstone : révèle une zone Breach avec Hives et Fortresses.\n8. Bats It That Was Tul et It That Was Esh, prends le Breachlord Sac, apporte-le au Dreamer au Monastery : Twisted Domain, boss Xesht, We That Are One. Chaque kill donne 3 points d'arbre Breach.\n\nRÉCOMPENSES / FARM\nSeule source de Catalysts (26 en 1.0 : bijoux + Refined pour jewels). Bases de bijoux exclusives au Genesis Tree. Farm = clear rapide obligatoire.\n\n⚠ PIÈGES\n• Build lent = faille qui se referme ou tout arrive d'un coup.\n• Le loot est du matériel de craft, pas de l'équipement fini.\n• Ne dépense pas tes Wombgifts au hasard : oriente l'arbre avant.",
+   "uniques": [
+    {
+     "nom": "Nightfall",
+     "source": "It That Was Tul / Esh",
+     "note": "Shield block/armour, convertit fire/lightning reçu en cold."
+    },
+    {
+     "nom": "Beyond Reach",
+     "source": "Xesht",
+     "note": "Quiver chaos, Freeze/Electrocute."
+    },
+    {
+     "nom": "Xoph's Blood",
+     "source": "Xesht",
+     "note": "Amulette Avatar of Fire."
+    },
+    {
+     "nom": "The Pandemonius",
+     "source": "Xesht",
+     "note": "Amulette cold, Heart of Ice."
+    },
+    {
+     "nom": "Choir of the Storm",
+     "source": "Xesht",
+     "note": "Amulette lightning crit, Lightning Bolt."
+    },
+    {
+     "nom": "Hand of Wisdom and Action",
+     "source": "Xesht",
+     "note": "Gants Dex/Int lightning."
+    },
+    {
+     "nom": "Skin of the Loyal",
+     "source": "Xesht (rare)",
+     "note": "Armure qui scale avec les résistances non cappées."
+    },
+    {
+     "nom": "Controlled Metamorphosis",
+     "source": "Xesht",
+     "note": "Jewel : passifs en rayon sans connexion."
+    },
+    {
+     "nom": "Xesht's Reliquary Key",
+     "source": "Xesht (rare)",
+     "note": "Ouvre un coffre Reliquary de boss."
+    }
+   ],
+   "monnaies": [
+    {
+     "nom": "Breach Tablet",
+     "icone": "",
+     "usage": "Ajoute des Breaches à une map, 10 utilisations.",
+     "source": "Drops endgame, échange.",
+     "piege": "Vérifie les mods du Tablet avant de payer cher."
+    },
+    {
+     "nom": "Hiveblood",
+     "icone": "",
+     "usage": "Carburant du Genesis Tree avec les Wombgifts.",
+     "source": "Failles et Hives.",
+     "piege": "Ne le vends pas sans vérifier le prix du jour."
+    },
+    {
+     "nom": "Wombgift",
+     "icone": "",
+     "usage": "Crée rings/amulets/belts/currency au Genesis Tree.",
+     "source": "Failles, Hives, arbre.",
+     "piege": "Oriente les nodes avant de dépenser les bons."
+    },
+    {
+     "nom": "Breach Splinter",
+     "icone": "",
+     "usage": "300 = route Breachstone vers Tul/Esh puis Xesht.",
+     "source": "Monstres Breach.",
+     "piege": "Vends en stack ou accumule, pas un par un."
+    },
+    {
+     "nom": "Catalyst",
+     "icone": "Flesh Catalyst",
+     "usage": "Améliore la qualité d'un bijou selon son type; Refined = jewels.",
+     "source": "Genesis Tree seulement.",
+     "piege": "Mauvais type = qualité gaspillée; lis le type visé."
+    },
+    {
+     "nom": "Essence of the Breach",
+     "icone": "Essence of the Breach",
+     "usage": "Essence de craft Breach.",
+     "source": "Genesis Tree / Breach.",
+     "piege": "Vérifie l'effet exact avant un item cher."
+    },
+    {
+     "nom": "Breachlord Sac",
+     "icone": "",
+     "usage": "Ouvre le Twisted Domain et Xesht.",
+     "source": "Tul et Esh.",
+     "piege": "Vends-le si tu ne fais pas Xesht, plutôt que le laisser dormir."
+    }
+   ]
+  },
+  {
+   "nom": "Delirium",
+   "badge": "CORE — TABLET",
+   "icone": "Delirium Tablet",
+   "resume": "Brouillard à suivre sans sortir, Simulacrum 7 vagues, Liquid Emotions, Tangmazu.",
+   "texte": "C'EST QUOI\nTu traverses un Delirium Mirror : un anneau de brouillard s'étend. Reste dedans, tue en avançant vers le boss (le brouillard pointe la direction). Les monstres Magic gagnent des mods Delirium, les Rares/Uniques peuvent manifester des Delirium Demons. Le boss de map est toujours 100 % delirious.\n\nDÉBLOQUER / ACCÉDER\nFais un Delirium en map, parle à Elder Madox, va au Withered Willow (sud-ouest). Ensuite Delirium Tablet dans le Map Device (10 utilisations).\n\nMARCHE À SUIVRE\n1. Traverse le miroir et avance sans sortir du brouillard : sortir = Delirium fini.\n2. Tue les packs, suis la barre de profondeur, ramasse les Mirror Shards colorés quand ils apparaissent (rencontres bonus).\n3. Tue le boss de map dans le brouillard.\n4. Répète : un Grand Mirror peut apparaître près d'une map; il duplique le boss, tue les deux copies.\n5. Le brouillard peut s'étendre sur plusieurs maps : Deliriousness monte en tuant Rares et boss; à 100 %, le Simulacrum s'ouvre (jusqu'à 200 %).\n6. Simulacrum : 7 vagues, de plus en plus dures. 300 Simulacrum Splinters = 1 Simulacrum aussi.\n7. Fin du Simulacrum : prends Raven's Reflection, mets-le dans le miroir au Withered Willow, entre dans le Paracosm, bats Tangmazu, the Raven Trickster (3 points d'arbre Delirium par kill).\n\nRÉCOMPENSES / FARM\nLiquid Emotions (26 en 1.0) pour instiller des Notables sur amulettes et crafter des jewels. Splinters = revenu régulier si tu clear vite. Astuce détaillée dans la section Astuces.\n\n⚠ PIÈGES\n• Le brouillard rend les monstres beaucoup plus durs : ne juge pas le farm sur 2 maps, juge sur 20.\n• Prix des Simulacrums et Tablets bougent vite : vérifie avant d'acheter cher.\n• L'ordre exact du Trial of Madness n'est pas confirmé partout : suis ce que le jeu affiche.",
+   "uniques": [
+    {
+     "nom": "Assailum",
+     "source": "Simulacrum / Kosis",
+     "note": "Casque Perfect Timing."
+    },
+    {
+     "nom": "Perfidy",
+     "source": "Simulacrum / Kosis",
+     "note": "Armure évitement + Intimidate."
+    },
+    {
+     "nom": "Collapsing Horizon",
+     "source": "Simulacrum / Kosis",
+     "note": "Quarterstaff élémental, curse en plus."
+    },
+    {
+     "nom": "Melting Maelstrom",
+     "source": "Simulacrum / Kosis",
+     "note": "Mana Flask chaos."
+    },
+    {
+     "nom": "Megalomaniac",
+     "source": "Simulacrum / Kosis",
+     "note": "Jewel 2-3 Notables aléatoires."
+    },
+    {
+     "nom": "Strugglescream",
+     "source": "Simulacrum / Kosis",
+     "note": "Amulette : 3 Notables instillés en plus."
+    },
+    {
+     "nom": "Voices",
+     "source": "Simulacrum (rare)",
+     "note": "Jewel : sockets Sinister en plus."
+    },
+    {
+     "nom": "Veilpiercer",
+     "source": "Tangmazu",
+     "note": "Ring curse."
+    },
+    {
+     "nom": "Sadist's Mercy",
+     "source": "Tangmazu",
+     "note": "Mace Harbinger of Madness."
+    },
+    {
+     "nom": "The Auspex",
+     "source": "Tangmazu",
+     "note": "Armure Mist Raven."
+    },
+    {
+     "nom": "Horror's Flight",
+     "source": "Tangmazu",
+     "note": "Gants Crushing Fear."
+    },
+    {
+     "nom": "The Raven's Flock",
+     "source": "Tangmazu (rare)",
+     "note": "Staff minions."
+    },
+    {
+     "nom": "Split Personality",
+     "source": "Tangmazu (rare)",
+     "note": "Jewel : départ d'une autre classe."
+    },
+    {
+     "nom": "Tangmazu's Reliquary Key",
+     "source": "Simulacrum / Tangmazu (rare)",
+     "note": "Coffre Reliquary."
+    }
+   ],
+   "monnaies": [
+    {
+     "nom": "Delirium Tablet",
+     "icone": "Delirium Tablet",
+     "usage": "Ajoute Delirium à une map, 10 utilisations.",
+     "source": "Drops, échange.",
+     "piege": "Mods boss chance + splinters = setup farm; vérifie le prix."
+    },
+    {
+     "nom": "Simulacrum Splinter",
+     "icone": "Simulacrum Splinter",
+     "usage": "300 = 1 Simulacrum.",
+     "source": "Monstres Delirium, boss.",
+     "piege": "Vends en stack si tu ne cours pas le Simulacrum."
+    },
+    {
+     "nom": "Simulacrum",
+     "icone": "Simulacrum",
+     "usage": "Ouvre les 7 vagues.",
+     "source": "300 splinters ou brouillard à 100 %.",
+     "piege": "Très dur en fin de vagues; vends-le si ton build n'est pas prêt."
+    },
+    {
+     "nom": "Liquid Emotion",
+     "icone": "Liquid Isolation",
+     "usage": "Instille un Notable sur amulette; craft de jewels.",
+     "source": "Brouillard et Simulacrum.",
+     "piege": "Chaque émotion = un Notable précis; vérifie lequel avant d'utiliser."
+    },
+    {
+     "nom": "Raven's Reflection",
+     "icone": "",
+     "usage": "Clé du combat Tangmazu au Withered Willow.",
+     "source": "Fin du Simulacrum.",
+     "piege": "Échangeable : vends le surplus."
+    },
+    {
+     "nom": "Grand Mirror",
+     "icone": "Grand Mirror",
+     "usage": "Duplique le boss de map.",
+     "source": "Près des maps après des Deliriums réussis.",
+     "piege": "Deux boss en même temps : prépare-toi avant de l'activer."
+    }
+   ]
+  },
+  {
+   "nom": "Ritual",
+   "badge": "CORE — TABLET",
+   "icone": "Omen of Whittling",
+   "resume": "Altars, Tribute, Omens et uniques en Favours, King in the Mists puis The Bodach.",
+   "texte": "C'EST QUOI\nDes monstres meurent dans un cercle d'autel, l'autel les absorbe. Quand assez sont morts, tu actives l'autel : ils revivent, tu les retues et tu gagnes du Tribute. Tu dépenses le Tribute en Favours : en endgame, des Uniques ou des Omens.\n\nDÉBLOQUER / ACCÉDER\nPremier Ritual en campagne (Freythorn, Acte 1 : le boss donne +30 Spirit, ne le saute pas). Endgame : parle à Aoife, Caer Tarth (ouest), puis Ritual Tablet dans le Map Device.\n\nMARCHE À SUIVRE\n1. Tue les monstres DANS le cercle pour charger l'autel; les locusts pointent vers l'autel suivant.\n2. Active l'autel, retue les ressuscités, gagne le Tribute.\n3. Finis TOUS les autels de la map avant d'acheter : le Tribute s'additionne.\n4. Favours : achète, reroll pour du Tribute, ou defer (paie une partie) pour qu'un item cher revienne plus tard.\n5. Tribute non dépensé : offre-le, la jauge monte vers An Audience with the King.\n6. Audience obtenue : révèle Crux of Nothingness sur l'Atlas, cours-la (Waystone tier 14+ conseillé), bats The King in the Mists, prends Head of the King.\n7. Apporte Head of the King à Aoife : Rite of the Nameless, 5 maps en Ritual continu; chaque map donne un élément de la clé (Call of the Shadows).\n8. Les 5 éléments placés : bats The Bodach à Caer Tarth (3 points d'arbre Ritual).\n\nRÉCOMPENSES / FARM\nLes Omens sont le revenu principal. Types de Ritual (Contaminated, Infested, Tainted...) orientent les uniques offerts avec le bon node d'arbre.\n\n⚠ PIÈGES\n• Petit cercle + rares ressuscités : dangereux si tu es fragile, bon si ton single-target est fort.\n• Ne reroll pas tout ton Tribute à l'aveugle; defer les Omens/uniques chers.\n• Omen of Chaotic Rarity/Quantity/Monsters/Effectiveness : plus obtenables en 1.0.",
+   "uniques": [
+    {
+     "nom": "Ingenuity",
+     "source": "King in the Mists",
+     "note": "Ceinture : bonus des deux rings augmentés."
+    },
+    {
+     "nom": "From Nothing",
+     "source": "King in the Mists",
+     "note": "Jewel : passifs autour d'un keystone sans connexion."
+    },
+    {
+     "nom": "Pragmatism",
+     "source": "King in the Mists",
+     "note": "Unique du King."
+    },
+    {
+     "nom": "The Burden of Shadows",
+     "source": "King in the Mists",
+     "note": "Unique du King."
+    },
+    {
+     "nom": "Vestige of Darkness",
+     "source": "The Bodach",
+     "note": "Unique du Bodach, le plus commun."
+    },
+    {
+     "nom": "Forgotten Warden",
+     "source": "The Bodach",
+     "note": "Unique du Bodach."
+    },
+    {
+     "nom": "Sylvan's Effigy",
+     "source": "The Bodach",
+     "note": "Unique du Bodach."
+    },
+    {
+     "nom": "Liminal Coil",
+     "source": "The Bodach",
+     "note": "Unique du Bodach."
+    },
+    {
+     "nom": "Periphery",
+     "source": "The Bodach",
+     "note": "Unique du Bodach."
+    },
+    {
+     "nom": "Ritualistic Reliquary Key",
+     "source": "King in the Mists (rare)",
+     "note": "Coffre Reliquary."
+    },
+    {
+     "nom": "Mageblood",
+     "source": "Favours Rite of the Nameless (très rare)",
+     "note": "Offre chase possible, jamais garantie."
+    }
+   ],
+   "monnaies": [
+    {
+     "nom": "Ritual Tablet",
+     "icone": "",
+     "usage": "Ajoute des Rituals à une map, 10 utilisations.",
+     "source": "Drops, échange.",
+     "piege": "Mods Tribute et chance d'Omens = les bons pour farmer."
+    },
+    {
+     "nom": "Tribute",
+     "icone": "",
+     "usage": "Monnaie des Favours dans la map seulement.",
+     "source": "Retuer les ressuscités aux autels.",
+     "piege": "Offre le reste avant de partir, sinon il est perdu."
+    },
+    {
+     "nom": "Omen of Whittling",
+     "icone": "Omen of Whittling",
+     "usage": "Ton prochain Chaos Orb enlève le mod de plus bas niveau.",
+     "source": "Favours Ritual.",
+     "piege": "À garder pour les items pleins de valeur; vérifie le prix."
+    },
+    {
+     "nom": "Omen of Sinistral / Dextral Erasure",
+     "icone": "Omen of Sinistral / Dextral Erasure",
+     "usage": "Chaos Orb ciblé préfixe ou suffixe.",
+     "source": "Favours Ritual, niveaux élevés.",
+     "piege": "Très cher : defer et achète, ne le laisse pas passer."
+    },
+    {
+     "nom": "Omen of Sinistral / Dextral Annulment",
+     "icone": "Omen of Sinistral / Dextral Annulment",
+     "usage": "Annulment ciblé préfixe ou suffixe.",
+     "source": "Favours Ritual, niveaux élevés.",
+     "piege": "Plusieurs Divine : vérifie avant d'utiliser."
+    },
+    {
+     "nom": "An Audience with the King",
+     "icone": "",
+     "usage": "Révèle Crux of Nothingness et le King.",
+     "source": "Jauge de Tribute offerte remplie.",
+     "piege": "Version quête non échangeable; l'autre se vend."
+    },
+    {
+     "nom": "Head of the King",
+     "icone": "",
+     "usage": "Lance le Rite of the Nameless chez Aoife.",
+     "source": "King in the Mists, garanti.",
+     "piege": "Utilise-le ou vends-le, ne le laisse pas dormir."
+    },
+    {
+     "nom": "Call of the Shadows",
+     "icone": "",
+     "usage": "5 éléments ouvrent The Bodach.",
+     "source": "Dernier Ritual de chaque map du Rite.",
+     "piege": "Il en faut 5, un par map du Rite."
+    }
+   ]
+  },
+  {
+   "nom": "Expedition",
+   "badge": "CORE — TABLET",
+   "icone": "Verisium Alloys / Verisium Anvil",
+   "resume": "Explosifs en chaîne, Remnants à lire avant de détoner, Verisium, Logbooks, The Aberration.",
+   "texte": "C'EST QUOI\nUn site d'enfouissement kalguuran : tu places une chaîne d'explosifs, tu détones, tu déterres coffres et monstres. Les Verisium Remnants appliquent leurs mods aux monstres/coffres déterrés par l'explosion qui les détruit et tout ce qui suit dans la chaîne.\n\nDÉBLOQUER / ACCÉDER\nParle à Farrow à la Ziggurat Refuge, puis Ruins of Kingsmarch (sud-est). Ensuite Expedition Tablet dans le Map Device. Empiler les Tablets est documenté ici : 2 = +1 Remnant et +35 % densité, 3 = une Expedition de plus, 4 = encore un Remnant et +35 %.\n\nMARCHE À SUIVRE\n1. LIS chaque Remnant avant de chaîner : un mod qui tue ton build ruine toute la chaîne après lui.\n2. Place les explosifs pour couvrir coffres et Remnants utiles, dans un ordre que tu contrôles.\n3. Runes of Aldur Remnant : grave une recette runique dans les slots pour crafter l'item choisi; plus de slots = plus rare, vague ennemie plus dure si tu ajoutes un runeshape.\n4. Détone, tue ce qui sort, ramasse Verisium, runes, Alloys et Logbooks.\n5. Logbook : révèle une section d'océan avec des îles; Grand Expeditions et chefs de faction.\n6. Ordre de quête rapporté : Makoru, puis Vorana, Uhtred, Olroth (chaque chef donne le Logbook suivant).\n7. Olroth battu : Shattered Triskelion, répare-le au Verisium Anvil en The Triskelion Reforged, puis Verisium Crater et The Aberration.\n8. Saga omens : garantissent un chef précis dans le prochain Logbook.\n\nRÉCOMPENSES / FARM\nVerisium pour Runeforging/Runic Ward et monter des Uniques bas niveau; 100+ runes; Alloys; skills kalguurans. Bonne mécanique tôt : récompenses visibles avant le combat.\n\n⚠ PIÈGES\n• Le danger principal, c'est la gourmandise : un Remnant de trop.\n• Ne détonne jamais sans avoir lu les mods de Remnant de la chaîne.\n• Logbook cher + build pas prêt = clé gaspillée; vends-le au besoin.",
+   "uniques": [
+    {
+     "nom": "Medved's Felling",
+     "source": "Vorana",
+     "note": "Unique de chef de faction."
+    },
+    {
+     "nom": "Vorana's Siege",
+     "source": "Medved",
+     "note": "Lineage support de chef."
+    },
+    {
+     "nom": "Uhtred's Chalice / Rite / Constellation",
+     "source": "Uhtred",
+     "note": "Lineage supports d'Uhtred."
+    },
+    {
+     "nom": "Olrovasara",
+     "source": "Olroth",
+     "note": "Club lightning."
+    },
+    {
+     "nom": "Keeper of the Arc",
+     "source": "Olroth",
+     "note": "Unique d'Olroth."
+    },
+    {
+     "nom": "Svalinn",
+     "source": "Olroth",
+     "note": "Tower Shield recherché."
+    },
+    {
+     "nom": "Olroth's Resolve",
+     "source": "Olroth (très rare)",
+     "note": "Life Flask unique."
+    },
+    {
+     "nom": "Heroic Tragedy",
+     "source": "Olroth",
+     "note": "Jewel de notables."
+    },
+    {
+     "nom": "Duality",
+     "source": "The Aberration",
+     "note": "Quarterstaff Runic Ward / Combo."
+    },
+    {
+     "nom": "Eyes of the Runefather",
+     "source": "Verisium Anvil (Venerable Starlit Ore)",
+     "note": "Shield forgé, pas un drop direct."
+    },
+    {
+     "nom": "The Unleashed",
+     "source": "Verisium Anvil (Revered Starlit Ore)",
+     "note": "Armure forgée, pas un drop direct."
+    }
+   ],
+   "monnaies": [
+    {
+     "nom": "Expedition Tablet",
+     "icone": "",
+     "usage": "Ajoute une Expedition à une map, 10 utilisations; empilable.",
+     "source": "Drops, échange.",
+     "piege": "L'empilement documenté est propre à Expedition, ne le suppose pas ailleurs."
+    },
+    {
+     "nom": "Verisium",
+     "icone": "Verisium Alloys / Verisium Anvil",
+     "usage": "Runeforging, Runic Ward, monter des Uniques bas niveau.",
+     "source": "Coffres et monstres Expedition.",
+     "piege": "Exceptional Verisium vaut plus : vérifie avant de dépenser."
+    },
+    {
+     "nom": "Alloy",
+     "icone": "Verisium Alloys / Verisium Anvil",
+     "usage": "Craft runique au Verisium Anvil.",
+     "source": "Expedition et Logbooks.",
+     "piege": "Chaque Alloy a son effet : lis avant d'appliquer."
+    },
+    {
+     "nom": "Expedition Logbook",
+     "icone": "",
+     "usage": "Révèle une section d'océan et des îles.",
+     "source": "Monstres runiques et coffres.",
+     "piege": "Clé consommée : build prêt ou vends-la."
+    },
+    {
+     "nom": "Medved's / Vorana's / Uhtred's / Olroth's Saga",
+     "icone": "",
+     "usage": "Garantit le chef nommé dans le prochain Logbook.",
+     "source": "Expedition.",
+     "piege": "Utilise la Saga AVANT d'activer le Logbook."
+    },
+    {
+     "nom": "Shattered Triskelion",
+     "icone": "",
+     "usage": "Réparé au Verisium Anvil, ouvre la route de The Aberration.",
+     "source": "Olroth, garanti.",
+     "piege": "Ne le vends pas si tu vises le pinnacle."
+    },
+    {
+     "nom": "Crest (Medved / Vorana / Uhtred / Olroth)",
+     "icone": "",
+     "usage": "Transforme des Uniques au Verisium Anvil.",
+     "source": "Chefs de faction.",
+     "piege": "Vérifie la transformation exacte avant de l'utiliser sur un unique cher."
+    }
+   ]
+  },
+  {
+   "nom": "Abyss",
+   "badge": "CORE — TABLET",
+   "icone": "Essence of the Abyss",
+   "resume": "Fissures à refermer, os de Desecration, Abyssal Depths, Vessel of Kulemak.",
+   "texte": "C'EST QUOI\nUn puits avec des fissures. Les monstres près de l'Abyss sont affaiblis : tue-les pour refermer les fissures vers le puits. Le puits s'ouvre ensuite sur une grosse vague de monstres abyssaux, qui volent les mods des monstres affaiblis tués; un mod volé de Rare peut devenir un Abyssal Modifier.\n\nDÉBLOQUER / ACCÉDER\nFais un Abyss en map, puis Well of Souls (est). Ensuite Abyss Tablet dans le Map Device (10 utilisations).\n\nMARCHE À SUIVRE\n1. Tue les monstres affaiblis près des fissures pour les refermer une à une vers le puits.\n2. Puits ouvert : tue la vague abyssale, attention aux mods volés qui rendent les Rares très durs.\n3. Puits refermé : parfois un Abyssal Trove avec des os; le dernier Abyss de la zone peut ouvrir les Abyssal Depths.\n4. Abyssal Depths : descends, tue jusqu'au bout, ouvre le Large Abyssal Trove (Abyssal Eyes et Lineage Supports).\n5. Grandes craquelures d'Atlas complétées = Abyssal Depths garantis avec boss.\n6. Quête Abyssal Power : Vandroth (Dark Domain) et Tasgul (Lightless Void) donnent Kulemak's Invitation.\n7. Invitation au Well of Souls, saute dans le puits : Vessel of Kulemak. Phase pleine puissance = uniques les plus rares (Undying Hate, The Master's Reach). 3 points d'arbre Abyss par kill.\n\nRÉCOMPENSES / FARM\nOs de Desecration : Jawbone (armes/quivers), Rib (armures), Collarbone (bijoux), Cranium (jewels), Vertebrae (Waystones). Grades Gnawed (ilvl 64 max), Preserved, Ancient (mods niveau 40+).\n\n⚠ PIÈGES\n• Les mods Desecrated ne peuvent pas être Fractured en 1.0.\n• Omen of Light : ton prochain Annulment n'enlève que des mods Desecrated, parfait pour corriger un os raté.\n• Boss des Depths : une mort peut te coûter l'accès, entre préparé.",
+   "uniques": [
+    {
+     "nom": "Heart of the Well",
+     "source": "Lichborn Rogue Exiles",
+     "note": "Diamond jewel à mods Desecrated."
+    },
+    {
+     "nom": "Grip of Kulemak",
+     "source": "Vessel of Kulemak, garanti",
+     "note": "Ring Abyssal Wasting, mods Desecrated selon les Lichs volés."
+    },
+    {
+     "nom": "Darkness Enthroned",
+     "source": "Vessel of Kulemak",
+     "note": "Belt 2 sockets d'augment amplifiés."
+    },
+    {
+     "nom": "The Unborn Lich",
+     "source": "Vessel of Kulemak",
+     "note": "Unique du Vessel."
+    },
+    {
+     "nom": "Undying Hate",
+     "source": "Vessel pleine puissance (rare)",
+     "note": "Jewel de notables."
+    },
+    {
+     "nom": "The Master's Reach",
+     "source": "Vessel pleine puissance (rare)",
+     "note": "Ring très recherché."
+    },
+    {
+     "nom": "Tecrod's Revenge",
+     "source": "Large Abyssal Trove / Vessel",
+     "note": "Lineage support Abyss."
+    },
+    {
+     "nom": "Amanamu's Gaze / Kurgal's Gaze / Tecrod's Gaze / Ulaman's Gaze",
+     "source": "Large Abyssal Trove",
+     "note": "Abyssal Eyes, augments."
+    }
+   ],
+   "monnaies": [
+    {
+     "nom": "Abyss Tablet",
+     "icone": "",
+     "usage": "Ajoute des Abysses à une map, 10 utilisations.",
+     "source": "Drops, échange.",
+     "piege": "Vérifie les mods avant de payer cher."
+    },
+    {
+     "nom": "Jawbone",
+     "icone": "Jawbone",
+     "usage": "Desecrate une arme ou un quiver Rare.",
+     "source": "Abyssal Troves, Vessel (Ancient).",
+     "piege": "Grade Gnawed limité ilvl 64; Ancient pour le haut de gamme."
+    },
+    {
+     "nom": "Rib",
+     "icone": "Rib",
+     "usage": "Desecrate une armure Rare.",
+     "source": "Abyssal Troves, Vessel (Ancient).",
+     "piege": "Choisis 1 des 3 mods révélés; Omen of Abyssal Echoes permet un reroll."
+    },
+    {
+     "nom": "Collarbone",
+     "icone": "Collarbone",
+     "usage": "Desecrate amulette, ring ou belt Rare.",
+     "source": "Abyssal Troves, Vessel (Ancient).",
+     "piege": "Omens de Necromancy ciblent préfixe/suffixe."
+    },
+    {
+     "nom": "Cranium",
+     "icone": "Cranium",
+     "usage": "Desecrate un jewel Rare.",
+     "source": "Abyssal Troves.",
+     "piege": "Vérifie le jewel avant : le mod ajouté remplace une place."
+    },
+    {
+     "nom": "Vertebrae",
+     "icone": "Vertebrae",
+     "usage": "Desecrate un Waystone.",
+     "source": "Abyssal Troves.",
+     "piege": "Waystone seulement, pas l'équipement."
+    },
+    {
+     "nom": "Essence of the Abyss",
+     "icone": "Essence of the Abyss",
+     "usage": "Enlève un mod aléatoire, ajoute Mark of the Abyssal Lord garanti.",
+     "source": "Monstres Essence possédés par l'Abyss.",
+     "piege": "Mod enlevé aléatoire : jamais sur un item sans mod sacrifiable."
+    },
+    {
+     "nom": "Omen of Light",
+     "icone": "Omen of Light",
+     "usage": "Prochain Annulment : enlève seulement un mod Desecrated.",
+     "source": "Monstres abyssaux Rares.",
+     "piege": "Active-le juste avant l'Annulment, pas d'avance."
+    },
+    {
+     "nom": "Kulemak's Invitation",
+     "icone": "",
+     "usage": "Ouvre le Vessel of Kulemak au Well of Souls.",
+     "source": "Tasgul et Vandroth, garanti.",
+     "piege": "Vends-la si tu ne fais pas le boss."
+    },
+    {
+     "nom": "Omen of Abyssal Echoes",
+     "icone": "Omen of Abyssal Echoes",
+     "usage": "Reroll une fois les 3 choix de Desecration révélés.",
+     "source": "Monstres abyssaux Rares.",
+     "piege": "À activer avant de révéler les choix."
+    }
+   ]
+  },
+  {
+   "nom": "Incursion / Atziri's Temple (Fate of the Vaal)",
+   "badge": "CORE — TABLET",
+   "icone": "Orb of Extraction",
+   "resume": "Vaal Beacons, cristaux, salles à connecter, Architect puis Atziri, corruption endgame.",
+   "texte": "C'EST QUOI\nL'ancienne ligue Fate of the Vaal, maintenant dans le jeu de base. Dans les maps, des Vaal Beacons affligent les monstres : tue les monstres affligés pour charger les beacons et ramasser des Energised Crystals (stock max 60). Les cristaux ouvrent Atziri's Temple à Lira Vaal (nord-est), un temple que tu construis salle par salle.\n\nDÉBLOQUER / ACCÉDER\nPremière Temple Console pendant la quête Fate of the Vaal en Acte 4. En endgame : 6 Energised Crystals pour activer la console et entrer. Les maps dans Lira Vaal donnent toujours des cristaux.\n\nMARCHE À SUIVRE\n1. Dans les maps, tue les monstres affligés près des Vaal Beacons, ramasse les Energised Crystals jusqu'à au moins 12 si tu vises Atziri (deux visites).\n2. À la Temple Console (Lira Vaal), paie 6 cristaux, place les salles et connecte les salles bénéfiques adjacentes pour les monter de niveau (Tier 4 possible avec l'arbre d'Atlas).\n3. Construis un chemin jusqu'à l'Architect's Chamber, bats Xipocado, the Royal Architect.\n4. À la console de Xipocado, place la Royal Access Chamber près de ton chemin principal : c'est le clic que tout le monde oublie. Temple niveau 75+ requis pour cette étape.\n5. Sors, refais des cristaux au besoin, reviens : à chaque visite, des salles aléatoires se déstabilisent et sont perdues; battre l'Architect ou Atziri déstabilise plus.\n6. Chemin jusqu'à Atziri, the Red Queen, puis Atziri, the Fell Serpent (deux barres de vie).\n7. Atziri's Medallion au checkpoint : ouvre Atziri's Vault (un unique garanti du pool) et les Royal Troves (currency du Temple, dont Orb of Extraction possible).\n8. Extraction Chamber : l'Extraction Workbench récupère les augments non Socket-bound en détruisant l'équipement; tu peux prendre un Orb of Extraction à la place.\n\nRÉCOMPENSES / FARM\nCurrency de corruption endgame : Vaal Infusers (qualité au-delà du max, risque de corruption), Orbs of Sacrifice, Architect's Orb, Soul Cores d'Atziri (Socket-bound, bonus par item corrompu porté).\n\n⚠ PIÈGES\n• Orb of Extraction DÉTRUIT l'équipement et rend les augments non Socket-bound; les Socket-bound ne reviennent jamais. Jamais sur un item que tu gardes.\n• Architect's Orb et la corruption peuvent détruire ton item : endgame seulement, item sacrifiable.\n• Arrive avec 6 cristaux seulement = visite Architect payée, chemin d'Atziri cassé. Vise 12.\n• Planifie les connexions de salles AVANT d'entrer.",
+   "uniques": [
+    {
+     "nom": "Atziri's Step",
+     "source": "Atziri's Vault",
+     "note": "Boots Deflection."
+    },
+    {
+     "nom": "Drillneck",
+     "source": "Atziri's Vault",
+     "note": "Quiver Pierce."
+    },
+    {
+     "nom": "Atziri's Splendour",
+     "source": "Atziri's Vault",
+     "note": "Armure, 7 variantes."
+    },
+    {
+     "nom": "Atziri's Rule",
+     "source": "Atziri's Vault",
+     "note": "Staff sorts corrompus."
+    },
+    {
+     "nom": "Atziri's Contempt",
+     "source": "Atziri's Vault",
+     "note": "Spear."
+    },
+    {
+     "nom": "Flesh Crucible",
+     "source": "Atziri's Vault (rare)",
+     "note": "Jewel keystone."
+    },
+    {
+     "nom": "Atziri's Communion",
+     "source": "Atziri (très rare)",
+     "note": "Le gros prix du Temple, prix très volatile."
+    },
+    {
+     "nom": "Atziri's Impatience",
+     "source": "Atziri's Vault",
+     "note": "Unique du Vault."
+    },
+    {
+     "nom": "Zerphi's Infamy",
+     "source": "Atziri's Vault",
+     "note": "Unique du Vault."
+    },
+    {
+     "nom": "Hayoxi's Fulmination / Guatelitzi's Ablation",
+     "source": "Xipocado, Royal Architect",
+     "note": "Lineage supports de l'Architect."
+    }
+   ],
+   "monnaies": [
+    {
+     "nom": "Energised Crystal",
+     "icone": "",
+     "usage": "6 ouvrent le Temple; stock max 60.",
+     "source": "Vaal Beacons en maps, Lira Vaal garanti.",
+     "piege": "Vise 12 avant une tentative Atziri complète."
+    },
+    {
+     "nom": "Orb of Extraction",
+     "icone": "Orb of Extraction",
+     "usage": "Détruit l'équipement, rend les augments non Socket-bound (Idols, runes...).",
+     "source": "Extraction Chamber ou Royal Trove après Atziri.",
+     "piege": "Équipement détruit pour de bon; Socket-bound jamais rendu. Prix réel : environ 1-2 Divine, pas 33 Exalted."
+    },
+    {
+     "nom": "Architect's Orb",
+     "icone": "Architect's Orb",
+     "usage": "Modifie un item corrompu de façon imprévisible, ou le détruit.",
+     "source": "Royal Troves, Atziri.",
+     "piege": "Peut détruire l'item : sacrifiable seulement."
+    },
+    {
+     "nom": "Vaal Infuser",
+     "icone": "Vaal Orb",
+     "usage": "Monte la qualité au-delà du maximum, risque de corruption.",
+     "source": "Temple, Royal Troves.",
+     "piege": "Item déjà à qualité max ou au-dessus seulement."
+    },
+    {
+     "nom": "Orb of Sacrifice (Kamasa / Kopec / Yaomac / Yugul)",
+     "icone": "",
+     "usage": "Monte un enchantement de corruption, enlève un mod explicite aléatoire.",
+     "source": "Vault d'Atziri, chance.",
+     "piege": "Le mod enlevé est aléatoire : item avec mod sacrifiable."
+    },
+    {
+     "nom": "Vaal Cultivation Orb",
+     "icone": "",
+     "usage": "Reroll jusqu'à 2 mods d'un unique Vaal corrompu, ou remplace un unique par un unique corrompu de même classe.",
+     "source": "Royal Troves.",
+     "piege": "Résultat aléatoire; vérifie le prix avant."
+    },
+    {
+     "nom": "Atziri's Soul Core",
+     "icone": "Soul Cores",
+     "usage": "Augment Socket-bound : bonus par item corrompu porté.",
+     "source": "Temple d'Atziri.",
+     "piege": "Socket-bound : impossible à retirer une fois placé."
+    },
+    {
+     "nom": "Ancient Infuser",
+     "icone": "",
+     "usage": "Modifie un Tablet de façon imprévisible et le corrompt.",
+     "source": "Royal Troves.",
+     "piege": "Peut ruiner un bon Tablet."
+    },
+    {
+     "nom": "Crystallised Corruption",
+     "icone": "",
+     "usage": "Modifie une Skill Gem corrompue, ou la détruit.",
+     "source": "Royal Troves.",
+     "piege": "Gem sacrifiable seulement."
+    },
+    {
+     "nom": "Core Destabiliser",
+     "icone": "",
+     "usage": "Modifie un Soul Core, risque de destruction.",
+     "source": "Royal Troves.",
+     "piege": "Soul Core cher = risque cher."
+    },
+    {
+     "nom": "Vaal Siphoner",
+     "icone": "",
+     "usage": "Ajoute un seuil de kills à un bijou Rare corrompu, siphonne un mod et monte les autres.",
+     "source": "Royal Troves.",
+     "piege": "Lis l'effet complet dans le jeu avant d'utiliser."
+    }
+   ]
+  },
+  {
+   "nom": "Atlas, Precursor Fortress et Masters (bonus, pas une ligue)",
+   "badge": "BONUS ENDGAME",
+   "icone": "Grand Mirror",
+   "resume": "La carte du endgame : tours, forteresse, Arbiter, et les 3 Masters Hilda/Jado/Doryani.",
+   "texte": "C'EST QUOI\nPas une ligue : c'est le squelette du endgame. Après l'Acte 6, Doryani ouvre l'Atlas et le Map Device à la Ziggurat Refuge. Les Tablets des 6 mécaniques core (Breach, Delirium, Ritual, Expedition, Abyss, Temple) se mettent à côté du Waystone; un Tablet de base a 10 utilisations, les slots vides donnent du contenu aléatoire, remplir les slots concentre tes maps sur ce que tu farmes.\n\nMARCHE À SUIVRE\n1. Première Precursor Tower : tue le boss, active le Precursor Beacon, la zone se révèle, tu gagnes points d'Atlas et la Fortress monte.\n2. Fortress : Ancient Gateway, Eastern/Western Gateways, Enigma Chambers, Crisis Fragments, Burning Monolith, puis Arbiter of Ash.\n3. Ensuite Origin Tower, Patriarch/Matriarch Halls (Phyx/Phya), Origin Spark/Cradle/Core, Arbiter of Divinity.\n4. Arbre d'Atlas principal : 75 points via maps marquées Fortress, quête, tours et victoires d'Arbiter.\n5. Arbres de mécanique : pour Breach, Expedition, Delirium, Ritual, Abyss, 4 Books of Knowledge (I à IV, 2 points chacun) plus 3 points par kill de pinnacle (Expedition excepté pour ce changement).\n6. Masters : un seul actif à la fois, changement gratuit, 12 options chacun, jusqu'à 4 points. Hilda (sud-ouest, Great Beasts, boss de map puissant), Jado (boss mortels, maps Anomalie comme Sealed Vault), Doryani (Corrupted Nexus, corruption, survie, revive en plus).\n\nRÉCOMPENSES / FARM\nChoisis ton Master selon ce que tu farmes cette semaine, pas pour toujours : le changement est gratuit.\n\n⚠ PIÈGES\n• L'ordre exact de déblocage des Masters varie selon les guides : suis les quêtes affichées dans le jeu.\n• Slots de Tablet : jusqu'à 2 mods de Waystone = 1 slot, 3-5 mods = 2 slots, 6+ mods = 3 slots (rapporté par les guides).\n• Ne mets pas un Tablet cher dans une map que ton build ne peut pas finir.",
+   "uniques": [
+    {
+     "nom": "Morior Invictus",
+     "source": "Arbiter of Ash",
+     "note": "Armure de l'Arbiter."
+    },
+    {
+     "nom": "Prism of Belief",
+     "source": "Arbiter of Ash",
+     "note": "Unique de l'Arbiter."
+    },
+    {
+     "nom": "Uniques Arbiter of Divinity",
+     "source": "Arbiter of Divinity",
+     "note": "Pool de 6 uniques rapporté; noms à confirmer dans le jeu avant d'acheter une clé."
+    }
+   ],
+   "monnaies": [
+    {
+     "nom": "Waystone",
+     "icone": "",
+     "usage": "Ouvre une map sur l'Atlas; ses mods donnent les slots de Tablet.",
+     "source": "Maps et boss.",
+     "piege": "Plus de mods = plus de slots, mais map plus dure."
+    },
+    {
+     "nom": "Precursor Tablet (générique)",
+     "icone": "",
+     "usage": "Ajoute une mécanique à la map, 10 utilisations de base.",
+     "source": "Tours, drops, échange.",
+     "piege": "Même type empilé = plus de cette mécanique; bonus exacts surtout documentés pour Expedition."
+    },
+    {
+     "nom": "Crisis Fragment",
+     "icone": "",
+     "usage": "Progression dans la Precursor Fortress.",
+     "source": "Enigma Chambers et Fortress.",
+     "piege": "Garde-les pour la quête, ne les vends pas avant de savoir."
+    },
+    {
+     "nom": "Book of Knowledge (par mécanique)",
+     "icone": "",
+     "usage": "2 points d'arbre de la mécanique nommée.",
+     "source": "Quêtes endgame et pinnacles.",
+     "piege": "Chaque livre est lié à SA mécanique."
+    }
+   ]
+  },
+  {
+   "nom": "Trial of the Sekhemas et Trial of Chaos (bonus, pas une ligue)",
+   "badge": "BONUS ASCENDANCE",
+   "icone": "Soul Cores",
+   "resume": "Les 8 points d'Ascendance : Honour et reliques d'un côté, mods choisis de l'autre.",
+   "texte": "C'EST QUOI\nPas des ligues : les deux trials d'Ascendance. 8 points au total, 4 ascensions de 2 points. Tu peux mélanger les deux trials. Il n'y a pas de troisième trial en 1.0.\n\nTRIAL OF THE SEKhemas — MARCHE À SUIVRE\n1. Acte 2, Traitor's Passage : bats Balbala, the Traitor, prends Balbala's Barya et ta première Relic.\n2. Utilise la Barya sur la Desert Map en ville : le trial s'ouvre.\n3. Honour = basé sur Life + Energy Shield; à 0 Honour, la run échoue même si tu es vivant.\n4. Choisis tes salles sur la carte du trial : boons, afflictions, Sacred Water, marchand. Évite les afflictions qui drainent l'Honour.\n5. Boss du premier étage Rattlecage : 2 points d'Ascendance, réclame-les à l'Altar of Ascendancy avant de partir.\n6. Djinn Barya plus haut niveau = plus d'étages; 4 étages = Zarokh, the Temporal pour les derniers points.\n7. Uniques de Zarokh : plusieurs exigent une relique précise dans l'autel AVANT la run (Temporalis = The Last Flame, Honour max 1; Sandstorm Visage = The Changing Seasons; Against the Darkness = The Desperate Alliance).\n\nTRIAL OF CHAOS — MARCHE À SUIVRE\n1. Acte 3, Chimeral Wetlands : bats Xyclucian, the Chimera, prends le Chimeral Inscribed Ultimatum.\n2. Entrée Temple of Chaos dans la même zone; mets l'Ultimatum dans la statue.\n3. Avant chaque salle, choisis 1 mod parmi 3 : les mods s'empilent toute la run. Choisis le moins dangereux pour TON build.\n4. Récompenses payées à la fin seulement; continuer après 10 salles = pari, le Trialmaster double ou garde tout.\n5. Trois Fates (Cowardly, Deadly, Victorious) des boss de salle 10 ouvrent le Trialmaster pour les derniers points.\n\n⚠ PIÈGES\n• Lis la clé avant d'entrer : elle dit si elle donne des points d'Ascendance et combien d'étages/salles.\n• Réclame tes points à l'Altar avant de quitter le trial.\n• Relique Zarokh oubliée = unique impossible, même avec un kill parfait.",
+   "uniques": [
+    {
+     "nom": "Temporalis",
+     "source": "Zarokh + relique The Last Flame",
+     "note": "Armure cooldown; Honour max 1 pendant la run."
+    },
+    {
+     "nom": "Sandstorm Visage",
+     "source": "Zarokh + The Changing Seasons",
+     "note": "Casque crit; Honour non restaurable."
+    },
+    {
+     "nom": "Against the Darkness",
+     "source": "Zarokh + The Desperate Alliance",
+     "note": "Jewel de notables."
+    },
+    {
+     "nom": "Grand Spectrum (Emerald / Ruby / Sapphire)",
+     "source": "Zarokh",
+     "note": "Jewels Grand Spectrum."
+    },
+    {
+     "nom": "Safrin's Resolve / Eshtera's Path / Zaida's Longevity",
+     "source": "Zarokh + The Burden of Leadership",
+     "note": "Rings Sekhema."
+    },
+    {
+     "nom": "Glimpse of Chaos",
+     "source": "Trialmaster",
+     "note": "Casque du Trialmaster."
+    },
+    {
+     "nom": "Mahuxotl's Machination",
+     "source": "Trialmaster",
+     "note": "Shield du Trialmaster."
+    },
+    {
+     "nom": "Hateforge",
+     "source": "Trialmaster",
+     "note": "Gants du Trialmaster."
+    },
+    {
+     "nom": "Zerphi's Genesis",
+     "source": "Trialmaster",
+     "note": "Belt du Trialmaster."
+    },
+    {
+     "nom": "The Adorned",
+     "source": "Trialmaster",
+     "note": "Jewel du Trialmaster."
+    }
+   ],
+   "monnaies": [
+    {
+     "nom": "Balbala's Barya / Djinn Barya",
+     "icone": "",
+     "usage": "Clé du Trial of the Sekhemas; le niveau décide des étages.",
+     "source": "Balbala, puis drops endgame.",
+     "piege": "Une Barya aléatoire se perd si tu échoues; lis son niveau."
+    },
+    {
+     "nom": "Relic",
+     "icone": "",
+     "usage": "Modifie ta run Sekhemas (Honour, vie, dégâts...).",
+     "source": "Balbala, trial, Zarokh.",
+     "piege": "Les reliques uniques de Zarokh rendent la run beaucoup plus dure."
+    },
+    {
+     "nom": "Sacred Water",
+     "icone": "",
+     "usage": "Monnaie du marchand dans le trial.",
+     "source": "Salles du trial.",
+     "piege": "Dépense-la dans la run, elle ne sort pas avec toi."
+    },
+    {
+     "nom": "Chimeral Inscribed Ultimatum / Inscribed Ultimatum",
+     "icone": "",
+     "usage": "Clé du Trial of Chaos; nombre de salles écrit dessus.",
+     "source": "Xyclucian, drops endgame.",
+     "piege": "10 salles pour les grosses étapes; lis la clé."
+    },
+    {
+     "nom": "Cowardly Fate / Deadly Fate / Victorious Fate",
+     "icone": "",
+     "usage": "Les trois ouvrent le Trialmaster.",
+     "source": "Boss de salle 10 du Trial of Chaos.",
+     "piege": "Un Fate par boss précis; il faut les trois."
+    },
+    {
+     "nom": "Soul Core",
+     "icone": "Soul Cores",
+     "usage": "Augment à socket, droppe fort au Trial of Chaos.",
+     "source": "Trial of Chaos surtout.",
+     "piege": "Plusieurs sont Limit 1; vérifie avant d'en acheter deux."
+    }
+   ]
+  }
+ ]
+}

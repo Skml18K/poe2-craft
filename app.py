@@ -137,6 +137,32 @@ def mode_test():
     ligue = ov.charger_json("ligue.json")
     print(f"\nLigue : {ligue['ligue']} ({len(ligue['sections'])} rubriques, "
           f"vérifiée {ligue['verifie_le']})")
+    mecs = ligue.get("mecaniques", [])
+    assert len(mecs) == 9, [m["nom"] for m in mecs]
+    for m in mecs:
+        assert "MARCHE À SUIVRE" in m["texte"] or "MARCHE À SUIVRE" in m["texte"].upper(), m["nom"]
+        assert m["uniques"] and m["monnaies"], m["nom"]
+    print("Astuces ligues :", len(mecs), "mécaniques,",
+          sum(len(m["uniques"]) for m in mecs), "uniques,",
+          sum(len(m["monnaies"]) for m in mecs), "orbs/monnaies")
+    # MK31 : prix par unité, pas par pile (bug stackSize)
+    import prix as _prix
+    class _FauxClient:
+        def reste_limite(self): return 0
+        def rechercher(self, q):
+            ann = lambda amt, cur, pile: {"listing": {"price": {"amount": amt, "currency": cur}}, "item": {"stackSize": pile}}
+            if q.get("type") == "Divine Orb":
+                return "x", 3, [ann(600, "exalted", 5), ann(610, "exalted", 3), ann(590, "exalted", 1)]
+            if q.get("type") == "Orb of Extraction":
+                return "x", 3, [ann(1, "divine", 3), ann(1, "divine", 1), ann(2, "divine", 2)]
+            return "x", 0, []
+    _prix._cache_prix.clear(); _prix._taux_cache.update(quand=0.0, valeurs={})
+    taux = _prix.taux_change(_FauxClient(), devises={"divine"})
+    assert taux["divine"] == 600, taux
+    cout = _prix.cout_materiau(_FauxClient(), "Orb of Extraction")
+    assert cout == 600, cout
+    print("Prix MK31 par unité : Divine =", taux["divine"],
+          "Exalted, Orb of Extraction =", cout, "Exalted")
     cyclone = ov.charger_json("build_cyclone.json")
     print("Build :", ", ".join(r["titre"] for r in cyclone["rubriques"]))
     print(f"Astuces : {len(texte_astuces())} fiches")
@@ -673,7 +699,7 @@ def mode_fenetre():
         ("Items blancs", "Items blancs", "bases Normal", "Stellar Amulet"),
         ("Matériaux", "Matériaux", "orbs, essences…", "Exalted Orb"),
         ("Astuces", "Astuces", "craft & trade", "Simulacrum"),
-        ("Ligue", "Ligue", "Conquerors", "Bat Idol"),
+        ("Ligue", "Ligues", "astuces + uniques", "Bat Idol"),
         ("Historique", "Historique", "items vérifiés", "Grand Mirror"),
         ("Idols (bientôt)", "Idols", "bientôt", "Rite of Passage"),
     ]
@@ -1615,15 +1641,77 @@ def mode_fenetre():
                       "claire ici, avec l'avertissement si elle n'est "
                       "plus valable dans la ligue.", entrees_a)
 
-    # Ligue
+    # Astuces ligues (MK31) : toutes les mécaniques en vigueur,
+    # chacune avec marche à suivre, uniques associés et
+    # orbs/monnaies associés, en liste accessible au clic.
     ligue = ov.charger_json("ligue.json")
+    stats_connues = {u["nom"]: u for u in data_u["uniques_recherches"]}
+    entrees_l = [entree(
+        "Choisis ta mécanique — les 7 en vigueur + 2 bonus",
+        "ASTUCES LIGUES — TOUT CE QUI EST EN VIGUEUR\n\n"
+        "Ligue actuelle : Conquerors of Wraeclast.\n"
+        "6 mécaniques core avec Tablet : Breach, Delirium, Ritual, "
+        "Expedition, Abyss, Incursion / Atziri's Temple.\n"
+        "2 fiches bonus qui ne sont pas des ligues : Atlas / "
+        "Precursor Fortress / Masters, et les Trials d'Ascendance.\n\n"
+        "Pour chaque mécanique, dans la liste à gauche :\n"
+        "1. La fiche complète : c'est quoi, débloquer, marche à "
+        "suivre numérotée, récompenses, farm, pièges en rouge.\n"
+        "2. ★ Ses uniques associés : où ils tombent, à quoi ils "
+        "servent, stats min-max au clic quand elles sont vérifiées "
+        "dans l'application.\n"
+        "3. ◈ Ses orbs et monnaies : à quoi ça sert, où ça tombe, "
+        "quand l'utiliser, le piège à éviter.\n\n"
+        "Noms du jeu en anglais, explications en français. "
+        "Aucun prix écrit ici : ils bougent chaque jour, vérifie "
+        "avec Analyser / la file de prix.",
+        nom_icone="Bat Idol", sous="7 mécaniques + 2 bonus",
+        badge_texte="ASTUCES LIGUES", couleur=OR, symbole="♜")]
+    for m in ligue.get("mecaniques", []):
+        avant, sep, apres = m["texte"].partition("⚠")
+        contenu_mec = [(m["nom"] + "\n\n", "titre"), (avant, None)]
+        if sep:
+            contenu_mec.append(("⚠" + apres, "obligatoire"))
+        entrees_l.append(entree(
+            m["nom"], contenu_mec,
+            nom_icone=m.get("icone"), sous=m["resume"],
+            badge_texte=m["badge"], couleur=OR, symbole="♜"))
+        for u in m["uniques"]:
+            connu = stats_connues.get(u["nom"])
+            if connu:
+                contenu_u = ov.texte_unique(connu, data_u["paliers"])
+                contenu_u += (f"\n\nSource ({m['nom']}) : {u['source']}"
+                              f"\n{u['note']}")
+            else:
+                contenu_u = (f"{u['nom']}\n\nMécanique : {m['nom']}\n"
+                             f"Où ça tombe : {u['source']}\n\n{u['note']}"
+                             "\n\nStats complètes min-max : pas encore "
+                             "vérifiées dans l'application pour cet "
+                             "unique, rien d'inventé. Colle-le dans "
+                             "Analyser (Ctrl+C dans le jeu) pour le "
+                             "verdict et le prix du jour.")
+            entrees_l.append(entree(
+                f"★ {u['nom']}", contenu_u, nom_icone=u["nom"],
+                sous=f"Unique — {u['source']}",
+                badge_texte="UNIQUE", couleur=OR, symbole="★"))
+        for mo in m["monnaies"]:
+            contenu_m = [(f"{mo['nom']}\n\n", "titre"),
+                         (f"Mécanique : {m['nom']}\n\n"
+                          f"À quoi ça sert : {mo['usage']}\n\n"
+                          f"Où ça tombe : {mo['source']}\n\n", None),
+                         (f"⚠ Piège : {mo['piege']}", "obligatoire")]
+            entrees_l.append(entree(
+                f"◈ {mo['nom']}", contenu_m,
+                nom_icone=mo.get("icone") or mo["nom"],
+                sous=f"Orb / monnaie — {m['nom'].split(' —')[0]}",
+                badge_texte="ORB", symbole="◈"))
     icones_ligue = ["Rite of Passage", "Bat Idol", "Grand Mirror",
                     "Reforging (Forgemarks / Bloodvials)", "Chaos Orb",
                     "Divine Orb", "Omen of Whittling", "Exalted Orb"]
-    entrees_l = []
     for i, s in enumerate(ligue["sections"]):
         entrees_l.append(entree(
-            s["titre"], [(s["titre"] + "\n\n", "titre"), (s["texte"], None)],
+            "Conquerors — " + s["titre"],
+            [(s["titre"] + "\n\n", "titre"), (s["texte"], None)],
             nom_icone=icones_ligue[i % len(icones_ligue)],
             sous=ligue["ligue"], badge_texte="LIGUE", couleur=OR,
             symbole="♜"))
@@ -1634,9 +1722,10 @@ def mode_fenetre():
         + "\n\nSources :\n- " + "\n- ".join(ligue["sources"]),
         nom_icone="Grand Mirror", symbole="♜"))
     page_liste_detail(
-        "Ligue", f"Ligue — {ligue['ligue']}",
-        f"Depuis le {ligue['debut']} : la mécanique, quoi faire, "
-        "comment, ce qui est important, dans quel ordre.",
+        "Ligue", "Astuces ligues — toutes les mécaniques en vigueur",
+        "Conquerors of Wraeclast + Breach, Delirium, Ritual, "
+        "Expedition, Abyss, Atziri's Temple : marche à suivre, "
+        "uniques et orbs de chaque mécanique, au clic.",
         entrees_l)
 
     # Historique persistant, partagé avec l'overlay

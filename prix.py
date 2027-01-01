@@ -816,9 +816,15 @@ def taux_change(client, devises=None, forcer=False):
                 prix = (a.get("listing") or {}).get("price") or {}
                 if prix.get("currency") != "exalted":
                     continue
-                pile = (a.get("item") or {}).get("stackSize") or 1
-                if prix.get("amount") and pile:
-                    unitaires.append(prix["amount"] / pile)
+                # MK31 : sur trade2, le montant d'une annonce de
+                # currency/matériau empilable est le prix PAR UNITÉ,
+                # pas le prix de la pile (vérifié le 1er janvier
+                # 2027 : Orb of Extraction à 1 Divine en piles de
+                # 1, 2 et 3). Diviser par stackSize donnait des taux
+                # faux (Divine à 80 Exalted, Orb of Extraction à
+                # 33 Exalted au lieu d'environ 1-2 Divine).
+                if prix.get("amount"):
+                    unitaires.append(prix["amount"])
             propres, _e = _nettoyer_prix(unitaires)
             if propres:
                 valeurs[devise] = _mediane(propres[:6])
@@ -1417,8 +1423,9 @@ def cout_materiau(client, nom):
         for a in annonces:
             p = (a.get("listing") or {}).get("price") or {}
             if p.get("currency") in taux and p.get("amount"):
-                pile = (a.get("item") or {}).get("stackSize") or 1
-                prix.append(p["amount"] * taux[p["currency"]] / pile)
+                # MK31 : montant par unité, pas par pile (voir
+                # taux_change). Ne pas diviser par stackSize.
+                prix.append(p["amount"] * taux[p["currency"]])
         propres, _e = _nettoyer_prix(prix)
         if propres:
             valeur = _mediane(propres[:6])
