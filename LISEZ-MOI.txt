@@ -598,3 +598,22 @@ MK31 — ASTUCES LIGUES (1er janvier 2027)
   de la pile). Exemple : Orb of Extraction vaut environ
   1-2 Divine Orbs, pas 33 Exalted Orbs. Corrigé.
 - Mise à jour automatique via GitHub, rien à télécharger.
+
+MK32 — TON BUILD DEVIENT LA VARIANTE SPEED (NO JEWEL) (1er janvier 2027)
+- À ta demande, le build affiché dans l'application est remplacé :
+  ce n'est plus la late endgame, c'est la variante Speed (NO JEWEL)
+  de ronarray, sans les jewels chers Flesh Crucible et Megalomaniac.
+- Casque : Constricting Command avec le roll « 4 fewer enemies to
+  be Surrounded » — pas 5, le 5 ne fonctionne pas.
+- Blood Magic est pris dans l'arbre : plus besoin de Blood Price.
+- The Fallen Formation (Enduring Legacy niveau 18+) met tes
+  Banners en aura permanente : plus aucun clic de Banner.
+- Bat Idol dans les bottes : Blood Ground en bougeant, Cyclone
+  reste en Blood Stance tout seul, un bouton en map. Sans Bat
+  Idol : Sevira's Devotion dans Herald of Blood.
+- Épée : +3 à +5 niveaux, 700+ PDPS, Attack Speed en bonus.
+  Le craft complet est dans la pièce Weapon et dans tes Astuces.
+- Gems, arbre (complet vers niveau 98), notables, ascendancy,
+  comment ça se joue et prix vérifiés le 1er janvier 2027 : tout
+  est dans l'onglet Mon craft / Build.
+- Mise à jour automatique via GitHub, rien à télécharger.

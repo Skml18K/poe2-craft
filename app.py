@@ -165,6 +165,24 @@ def mode_test():
           "Exalted, Orb of Extraction =", cout, "Exalted")
     cyclone = ov.charger_json("build_cyclone.json")
     print("Build :", ", ".join(r["titre"] for r in cyclone["rubriques"]))
+    # MK32 : le build affiché est la variante Speed (NO JEWEL).
+    assert build["id"] == "cyclone-duelist-speed-no-jewel-ronarray", build["id"]
+    assert "Speed (NO JEWEL)" in build["nom"], build["nom"]
+    texte_build = json.dumps(build, ensure_ascii=False) + \
+        json.dumps(cyclone, ensure_ascii=False)
+    for requis in ("Constricting Command", "4 fewer enemies",
+                   "The Fallen Formation", "Enduring Legacy",
+                   "Bat Idol", "Sevira's Devotion", "Ryslatha's Coil",
+                   "Greentusk", "Blood Magic", "Surrounded",
+                   "700+ PDPS", "Pale Sovereign's Demand",
+                   "Medved's Felling", "Vorana's Siege",
+                   "Defiance Banner", "War Banner", "niveau 98"):
+        assert requis in texte_build, requis
+    assert "Blood Price (Blood Magic)" not in texte_build
+    assert "Berek's Grip" not in texte_build
+    print("Build MK32 Speed (NO JEWEL) :", build["nom"],
+          "| pièces :", len(build["pieces"]),
+          "| rubriques :", len(cyclone["rubriques"]))
     print(f"Astuces : {len(texte_astuces())} fiches")
     detail = ov.detail_historique(item, verdict, contenu, None)
     assert detail["stats"], "stats vides"
@@ -1273,11 +1291,13 @@ def mode_fenetre():
         fen.after(60000, verifier_connexion)
 
     # ---------- Mon craft / Build : équipement visuel + matières ----------
+    # MK32 : icônes des pièces speed quand on les a (The Fallen
+    # Formation, Bat Idol), génériques du slot sinon.
     ICONES_SLOT = {"Weapon (set 1)": "Vampiric Longsword",
-                   "Boots": "Blacksteel Sabatons", "Ring": "Iron Ring",
+                   "Boots": "Bat Idol", "Ring": "Iron Ring",
                    "Gloves": "Embroidered Gloves",
                    "Helmet": "Gladiatorial Helm",
-                   "Body Armour": "Gladiator Armour",
+                   "Body Armour": "The Fallen Formation",
                    "Amulet": "Stellar Amulet", "Belt": "Heavy Belt"}
     page = pages["Mon craft / Build"]
     page.columnconfigure(0, weight=1)
@@ -1341,13 +1361,15 @@ def mode_fenetre():
                     "Amulet": (0, 2, 1), "Body Armour": (1, 1, 1),
                     "Ring": (1, 2, 1), "Gloves": (2, 0, 1),
                     "Belt": (2, 1, 1), "Boots": (2, 2, 1)}
-    BASES_COURTES = {"Weapon (set 1)": "Two Hand Sword · ilvl 82",
-                     "Boots": "Armour Boots", "Ring": "Iron Ring",
-                     "Gloves": "Armour Gloves",
-                     "Helmet": "Armour / Evasion",
-                     "Body Armour": "Gladiator Armour",
-                     "Amulet": "Stellar / Solar Amulet",
-                     "Belt": "Heavy / Plate Belt"}
+    # MK32 : bases courtes de la variante Speed (NO JEWEL).
+    BASES_COURTES = {"Weapon (set 1)": "Two Hand Sword · 700+ PDPS",
+                     "Boots": "Rare Boots + Bat Idol",
+                     "Ring": "Rare Ring · resistances / leech",
+                     "Gloves": "Rare Gloves · +1 Melee",
+                     "Helmet": "Constricting Command · roll 4",
+                     "Body Armour": "The Fallen Formation · EL 18+",
+                     "Amulet": "Rare Amulet · +levels / Spirit",
+                     "Belt": "Ryslatha's Coil"}
 
     ABREGES = {"Résistances (Fire/Cold/Lightning)": "Resistances",
                "Résistances": "Resistances",

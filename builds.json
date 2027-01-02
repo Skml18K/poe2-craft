@@ -1,56 +1,39 @@
 {
  "builds": [
   {
-   "ascendance": "Knight -> Master at Arms",
-   "auteur": "FGKorbyn21 (snapshots niveau 28 à 73) / Ronarray (version endgame physique)",
+   "ascendance": "Master at Arms",
+   "auteur": "ronarray (variante Speed NO JEWEL, guide mis à jour le 30 décembre 2026)",
    "classe": "Duelist",
-   "id": "cyclone-duelist-fgkorbyn21",
-   "nom": "Cyclone Duelist (Master at Arms)",
+   "id": "cyclone-duelist-speed-no-jewel-ronarray",
+   "nom": "Cyclone Duelist — Speed (NO JEWEL)",
    "pieces": [
     {
-     "base": "Two Hand Sword, item level 82 visé pour le craft endgame",
-     "etapes": [
-      {
-       "action": "Base Normal ilvl 82 -> Orb of Transmutation ; garder seulement si le 1er mod est un mod cible",
-       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
-      },
-      {
-       "action": "Orb of Augmentation pour le 2e mod Magic",
-       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
-      },
-      {
-       "action": "Essence (Greater) pour passer Rare avec un mod garanti, ou Regal Orb si les 2 mods Magic sont déjà bons",
-       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
-      },
-      {
-       "action": "Exalted Orbs pour remplir, avec Omen of Sinistral/Dextral Exaltation pour forcer prefix ou suffix",
-       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
-      },
-      {
-       "action": "Chaos Orb (+ Omen of Whittling / Erasure) seulement s'il reste un seul mauvais mod et que les bons sont déjà là",
-       "pourquoi": "ça remplace un mod au hasard ; on ne l'utilise que quand presque tout est bon, sinon on risque de perdre un bon mod."
-      },
-      {
-       "action": "Perfect Essence of Battle en finition si un prefix peut être sacrifié (+niveaux Attack Skills)",
-       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
-      }
-     ],
      "id": "epee-2m",
-     "mods_a_eviter": [
-      "% increased Spell Damage",
-      "Adds \\d+ to \\d+ Fire Damage to Spells",
-      "increased Mana Regeneration"
-     ],
+     "slot": "Weapon (set 1)",
+     "priorite": 2,
+     "base": "Speed (NO JEWEL) : Two Hand Sword, +3 to +5 to Level of all Melee/Attack Skills, 700+ PDPS ; Attack Speed en bonus seulement",
      "mods_cibles": [
+      {
+       "id": "levels_attack",
+       "libelle": "+3 to +5 to Level of all Melee/Attack Skills",
+       "motifs": [
+        "to Level of all Melee Skills",
+        "to Level of all Attack Skills"
+       ],
+       "obligatoire": true,
+       "type": "suffix",
+       "min": 3,
+       "note": "Priorité 1 de l'épée speed ; +3 garanti par Perfect Essence of Battle, +5 naturel non forçable"
+      },
       {
        "id": "phys_pct",
        "libelle": "% increased Physical Damage",
-       "min": 150,
        "motifs": [
         "% increased Physical Damage"
        ],
        "obligatoire": true,
-       "type": "prefix"
+       "type": "prefix",
+       "min": 150
       },
       {
        "id": "flat_phys",
@@ -63,88 +46,185 @@
       },
       {
        "id": "attack_speed",
-       "libelle": "% increased Attack Speed",
-       "min": 15,
+       "libelle": "% increased Attack Speed (bonus)",
        "motifs": [
         "% increased Attack Speed"
        ],
-       "obligatoire": true,
-       "type": "suffix"
-      },
-      {
-       "id": "crit_chance",
-       "libelle": "% increased Critical Hit Chance",
-       "motifs": [
-        "% increased Critical Hit Chance"
-       ],
        "obligatoire": false,
        "type": "suffix"
-      },
-      {
-       "id": "levels_attack",
-       "libelle": "+3 to Level of all Melee Skills (late endgame; +2 = étape intermédiaire)",
-       "motifs": [
-        "to Level of all Melee Skills",
-        "to Level of all Attack Skills"
-       ],
-       "note": "Perfect Essence of Battle sur arme melee 2 mains (source games.gg)",
-       "obligatoire": true,
-       "type": "prefix",
-       "min": 2
       }
      ],
-     "priorite": 1,
-     "slot": "Weapon (set 1)"
-    },
-    {
-     "base": "Boots Armour/Evasion ilvl 82 — late endgame : 30%+ Movement Speed, Life, resistances (Wake of Destruction retirées quand Berek's Grip est porté)",
+     "mods_a_eviter": [
+      "% increased Spell Damage",
+      "Adds \\d+ to \\d+ Fire Damage to Spells",
+      "increased Mana Regeneration"
+     ],
      "etapes": [
       {
-       "action": "Transmutation -> garder seulement si Movement Speed ou Life",
-       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+       "action": "Base Greatsword item level 81+ avec déjà un gros % increased Physical Damage : achète-la, pas fractured, pas crafted",
+       "pourquoi": "c'est la partie chère du craft ; partir d'une base faible plafonne les 700+ PDPS visés."
       },
       {
-       "action": "Augmentation -> Regal/Essence",
-       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
+       "action": "Greater Essence of Abrasion sur la base",
+       "pourquoi": "elle garantit le flat Physical Damage au lieu de laisser le hasard décider."
       },
       {
-       "action": "Exalted avec omens pour viser suffixes de résistance",
-       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
+       "action": "Omen of Sinistral Necromancy + Preserved Jawbone + Omen of Abyssal Echoes, puis révèle au Well of Souls en visant le hybrid % Physical Damage + Accuracy",
+       "pourquoi": "Sinistral vise un prefix ; Abyssal Echoes donne un deuxième choix de révélation pour le 3e prefix."
       },
       {
-       "action": "Chaos seulement si 3+ bons mods et 1 mauvais",
-       "pourquoi": "ça remplace un mod au hasard ; on ne l'utilise que quand presque tout est bon, sinon on risque de perdre un bon mod."
+       "action": "Omen of Greater Exaltation + Greater Exalted Orb pour remplir les suffixes",
+       "pourquoi": "les prefixes sont pleins, donc les nouveaux mods tombent en suffixes sans omen de côté supplémentaire."
+      },
+      {
+       "action": "Astrid's Creativity dans un socket, puis Perfect Essence of Battle sur l'épée pleine",
+       "pourquoi": "Astrid's Creativity permet un 2e mod crafted ; Perfect Essence of Battle garantit +3 to Level of all Attack Skills en enlevant un suffixe au hasard, tes prefixes de dégâts sont protégés. Risque : 1 chance sur 3 de perdre Attack Speed si c'est un des suffixes."
+      },
+      {
+       "action": "Finition au bench : Bloodvial of Komaki sur un suffixe mort (meilleur pour Cyclone), ou Sanguine Iron si tu vises Attack Speed / Maximum Rage",
+       "pourquoi": "Bloodvial of Komaki donne un mod spécial type splash ou Sand Discs vampiriques ; Sanguine Iron reroll en mod normal. Le +5 Melee naturel ne se force pas : méthode mirror Whittling + Chaos, environ 200 essais."
       }
-     ],
-     "id": "bottes",
-     "mods_a_eviter": [
-      "increased Mana Regeneration",
-      "increased Energy Shield"
-     ],
+     ]
+    },
+    {
+     "id": "casque",
+     "slot": "Helmet",
+     "priorite": 1,
+     "base": "Speed (NO JEWEL) : Constricting Command avec le roll « Require 4 fewer enemies to be Surrounded » — pas 5, le 5 ne fonctionne pas pour ce tech",
      "mods_cibles": [
       {
-       "id": "move_speed",
-       "libelle": "% increased Movement Speed",
-       "min": 30,
+       "id": "surrounded",
+       "libelle": "Require 4 fewer enemies to be Surrounded",
        "motifs": [
-        "% increased Movement Speed"
+        "fewer enemies to be Surrounded"
        ],
        "obligatoire": true,
-       "type": "prefix"
+       "type": "suffix",
+       "note": "Le roll exact 4 active le tech Surrounded plus souvent ; ne paie pas pour un roll 5"
       },
       {
        "id": "life",
        "libelle": "+# to maximum Life",
-       "min": 60,
        "motifs": [
         "to maximum Life"
        ],
-       "obligatoire": true,
+       "obligatoire": false,
        "type": "prefix"
       },
       {
        "id": "resist",
-       "libelle": "Résistances (Fire/Cold/Lightning)",
+       "libelle": "Resistances",
+       "motifs": [
+        "% to (Fire|Cold|Lightning) Resistance"
+       ],
+       "obligatoire": false,
+       "type": "suffix"
+      }
+     ],
+     "mods_a_eviter": [
+      "Require 5 fewer enemies to be Surrounded",
+      "increased Energy Shield",
+      "Spell Damage"
+     ],
+     "etapes": [
+      {
+       "action": "Achète Constricting Command en filtrant exactement « 4 fewer enemies to be Surrounded » sur PoE Trade",
+       "pourquoi": "c'est la pièce qui allume le tech Surrounded de la variante speed : vitesse, survie et dégâts quand les ennemis sont proches."
+      },
+      {
+       "action": "Refuse le roll 5 même s'il semble meilleur",
+       "pourquoi": "dans ce build, le 5 ne fonctionne pas ; payer plus cher pour lui, c'est payer pour rien."
+      },
+      {
+       "action": "Complète Life et resistances sur les autres pièces",
+       "pourquoi": "le casque unique ne porte pas toutes tes défenses ; les anneaux et bottes doivent compenser."
+      }
+     ]
+    },
+    {
+     "id": "armure",
+     "slot": "Body Armour",
+     "priorite": 3,
+     "base": "Speed (NO JEWEL) : The Fallen Formation, Enduring Legacy niveau 18 minimum — tes Banners deviennent des auras permanentes, plus besoin de les placer",
+     "mods_cibles": [
+      {
+       "id": "enduring",
+       "libelle": "Enduring Legacy (niveau 18+)",
+       "motifs": [
+        "Enduring Legacy"
+       ],
+       "obligatoire": true,
+       "type": "suffix",
+       "note": "Niveau 18 minimum demandé par le guide speed ; plus le niveau est haut, moins l'aura est réduite"
+      },
+      {
+       "id": "spirit",
+       "libelle": "+# to Spirit",
+       "motifs": [
+        "to Spirit"
+       ],
+       "obligatoire": false,
+       "type": "prefix"
+      },
+      {
+       "id": "defences",
+       "libelle": "% increased Armour and Evasion",
+       "motifs": [
+        "% increased Armour",
+        "% increased Evasion"
+       ],
+       "obligatoire": false,
+       "type": "prefix"
+      }
+     ],
+     "mods_a_eviter": [
+      "increased Mana Regeneration",
+      "Spell Damage"
+     ],
+     "etapes": [
+      {
+       "action": "Achète The Fallen Formation avec Enduring Legacy niveau 18 ou plus ; vérifie le niveau sur l'item avant de payer",
+       "pourquoi": "c'est la pièce la plus chère du cœur speed ; un niveau trop bas rend les auras de Banner trop faibles."
+      },
+      {
+       "action": "Mets Defiance Banner et War Banner dans Enduring Legacy",
+       "pourquoi": "les deux auras te suivent en permanence pendant que tu tournes, sans clic et sans Glory à gérer."
+      },
+      {
+       "action": "Si l'armure a seulement 2 sockets utilisables : Soul Core of Jiquani + Amanamu's Gaze",
+       "pourquoi": "ce sont les deux socketables à garder en priorité quand tu ne peux pas payer la version 3 sockets."
+      }
+     ]
+    },
+    {
+     "id": "bottes",
+     "slot": "Boots",
+     "priorite": 4,
+     "base": "Speed (NO JEWEL) : bottes rares 30%+ Movement Speed, Life, resistances, avec Bat Idol dans un socket — Blood Ground en bougeant = Blood Stance permanent",
+     "mods_cibles": [
+      {
+       "id": "move_speed",
+       "libelle": "% increased Movement Speed",
+       "motifs": [
+        "% increased Movement Speed"
+       ],
+       "obligatoire": true,
+       "type": "prefix",
+       "min": 30
+      },
+      {
+       "id": "life",
+       "libelle": "+# to maximum Life",
+       "motifs": [
+        "to maximum Life"
+       ],
+       "obligatoire": true,
+       "type": "prefix",
+       "min": 60
+      },
+      {
+       "id": "resist",
+       "libelle": "Resistances",
        "motifs": [
         "% to (Fire|Cold|Lightning) Resistance"
        ],
@@ -152,46 +232,47 @@
        "type": "suffix"
       },
       {
-       "id": "armour",
-       "libelle": "Armour",
+       "id": "bat_idol",
+       "libelle": "Bat Idol socketé (Blood Ground while moving)",
        "motifs": [
-        "% increased Armour",
-        "\\+\\d+ to Armour"
+        "Blood Ground while moving",
+        "Bat Idol"
        ],
-       "obligatoire": false,
-       "type": "prefix"
+       "obligatoire": true,
+       "type": "suffix",
+       "note": "Sans Bat Idol : Sevira's Devotion dans Herald of Blood à la place de Brutality II"
       }
      ],
-     "priorite": 2,
-     "slot": "Boots"
-    },
-    {
-     "base": "Late endgame : Berek's Grip (Shocked Ground permanent) + un anneau rare flat Physical Damage / Life / Life Leech / resistances",
-     "etapes": [
-      {
-       "action": "Transmutation/Augmentation : garder seulement si flat physical ou life",
-       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
-      },
-      {
-       "action": "Essence/Regal puis Exalted ciblés par omens",
-       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
-      },
-      {
-       "action": "Abandonner tôt : un anneau sans flat physical après le Regal ne vaut pas des Exalted",
-       "pourquoi": "ça transforme l'item Magic en rare et ajoute un mod ; on ne le fait que si les mods déjà là sont bons."
-      }
-     ],
-     "id": "anneau",
      "mods_a_eviter": [
       "increased Mana Regeneration",
-      "Spell Damage"
+      "increased Energy Shield"
      ],
+     "etapes": [
+      {
+       "action": "Bottes rares d'abord : 30%+ Movement Speed, Life, resistances, et un socket libre pour l'idol",
+       "pourquoi": "la vitesse de déplacement, c'est ton clear ; le socket libre évite de payer un Artificer's Orb plus tard."
+      },
+      {
+       "action": "Socket Bat Idol dans les bottes",
+       "pourquoi": "en avançant, tu laisses du Blood Ground sous tes pieds : Cyclone reste en Blood Stance tout seul, un bouton en map. Attention : tourner sur place sans bouger ne crée pas le Blood Ground."
+      },
+      {
+       "action": "Pas encore de Bat Idol ? Mets Sevira's Devotion dans Herald of Blood à la place de Brutality II",
+       "pourquoi": "les explosions laissent des flaques de sang ; en roulant dessus tu récupères Blood Stance, mais ça dépend des kills, donc ça peut couper."
+      }
+     ]
+    },
+    {
+     "id": "ceinture",
+     "slot": "Belt",
+     "priorite": 5,
+     "base": "Speed (NO JEWEL) : Ryslatha's Coil — gros dégâts physiques ; Mageblood seulement plus tard si tu as la currency (survie et vitesse, un peu moins de dégâts)",
      "mods_cibles": [
       {
-       "id": "flat_phys_atk",
-       "libelle": "Adds # to # Physical Damage to Attacks",
+       "id": "phys",
+       "libelle": "Physical Damage (Ryslatha's Coil)",
        "motifs": [
-        "Physical Damage to Attacks"
+        "Physical Damage"
        ],
        "obligatoire": true,
        "type": "prefix"
@@ -202,44 +283,39 @@
        "motifs": [
         "to maximum Life"
        ],
-       "obligatoire": true,
+       "obligatoire": false,
        "type": "prefix"
       },
       {
        "id": "resist",
-       "libelle": "Résistances",
+       "libelle": "Resistances",
        "motifs": [
         "% to (Fire|Cold|Lightning|Chaos) Resistance"
        ],
        "obligatoire": false,
        "type": "suffix"
-      },
-      {
-       "id": "attributes",
-       "libelle": "Force/Dextérité",
-       "motifs": [
-        "to (Strength|Dexterity)"
-       ],
-       "obligatoire": false,
-       "type": "suffix"
       }
      ],
-     "priorite": 3,
-     "slot": "Ring"
-    },
-    {
-     "base": "Gloves Armour ilvl 82 — late endgame : +1 to Level of all Melee Skills, flat Physical Damage, Attack Speed, Life",
+     "mods_a_eviter": [
+      "increased Mana Regeneration",
+      "Spell Damage"
+     ],
      "etapes": [
       {
-       "action": "Même recette : Transmutation -> Augmentation -> Essence/Regal -> Exalted + omens",
-       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+       "action": "Achète Ryslatha's Coil, roll correct suffit",
+       "pourquoi": "elle donne beaucoup de dégâts pour pas cher ; c'est un unique à acheter, pas à crafter."
+      },
+      {
+       "action": "Mageblood seulement en upgrade tardif, si la currency suit",
+       "pourquoi": "tu perds un peu de dégâts de Ryslatha's Coil, tu gagnes survie et vitesse avec les flasks permanents."
       }
-     ],
+     ]
+    },
+    {
      "id": "gants",
-     "mods_a_eviter": [
-      "Spell Damage",
-      "Mana Regeneration"
-     ],
+     "slot": "Gloves",
+     "priorite": 6,
+     "base": "Speed (NO JEWEL) : gants rares +1 to Level of all Melee Skills, Attack Speed, Life, resistances",
      "mods_cibles": [
       {
        "id": "levels_melee",
@@ -248,16 +324,8 @@
         "to Level of all Melee Skills"
        ],
        "obligatoire": true,
-       "type": "prefix"
-      },
-      {
-       "id": "flat_dmg_atk",
-       "libelle": "Flat damage to Attacks",
-       "motifs": [
-        "Damage to Attacks"
-       ],
-       "obligatoire": true,
-       "type": "prefix"
+       "type": "prefix",
+       "min": 1
       },
       {
        "id": "attack_speed",
@@ -279,195 +347,42 @@
       },
       {
        "id": "resist",
-       "libelle": "Résistances",
+       "libelle": "Resistances",
        "motifs": [
         "% to (Fire|Cold|Lightning) Resistance"
-       ],
-       "obligatoire": false,
-       "type": "suffix"
-      }
-     ],
-     "priorite": 4,
-     "slot": "Gloves"
-    },
-    {
-     "id": "casque",
-     "slot": "Helmet",
-     "priorite": 5,
-     "base": "Late endgame : Blood Price (180-220 Life, Blood Magic) — le rare Life/resistances sert avant",
-     "etapes": [
-      {
-       "action": "Transmutation -> garder seulement si Life ou une résistance",
-       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
-      },
-      {
-       "action": "Augmentation -> Essence of the Body (Greater : +120-139 Life sur helmet) ou Regal si les 2 mods Magic sont bons",
-       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
-      },
-      {
-       "action": "Exalted avec Omen of Dextral Exaltation pour forcer des suffixes de résistance",
-       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
-      },
-      {
-       "action": "Chaos + Omen of Whittling seulement si 3+ bons mods et 1 mauvais",
-       "pourquoi": "ça remplace un mod au hasard ; on ne l'utilise que quand presque tout est bon, sinon on risque de perdre un bon mod."
-      },
-      {
-       "action": "Finition : socket (Artificer's Orb) + Body Rune / Iron Rune, qualité",
-       "pourquoi": "qualité, socket et rune sont des bonus sûrs, sans hasard, une fois les mods réglés."
-      }
-     ],
-     "mods_cibles": [
-      {
-       "id": "life",
-       "libelle": "+# to maximum Life",
-       "min": 80,
-       "motifs": [
-        "to maximum Life"
-       ],
-       "obligatoire": true,
-       "type": "prefix"
-      },
-      {
-       "id": "resist",
-       "libelle": "Résistances (Fire/Cold/Lightning)",
-       "motifs": [
-        "% to (Fire|Cold|Lightning) Resistance"
-       ],
-       "obligatoire": true,
-       "type": "suffix"
-      },
-      {
-       "id": "defences",
-       "libelle": "% increased Armour and Evasion",
-       "motifs": [
-        "% increased Armour",
-        "% increased Evasion"
-       ],
-       "obligatoire": false,
-       "type": "prefix"
-      },
-      {
-       "id": "strength",
-       "libelle": "+# to Strength",
-       "motifs": [
-        "to Strength"
        ],
        "obligatoire": false,
        "type": "suffix"
       }
      ],
      "mods_a_eviter": [
-      "increased Energy Shield",
-      "increased Mana Regeneration",
-      "Spell Damage"
-     ]
-    },
-    {
-     "id": "armure",
-     "slot": "Body Armour",
-     "priorite": 6,
-     "base": "Body armour Armour/Evasion (Str/Dex, ex. Gladiator Armour), ilvl élevé. Iron Reflexes convertit l'Evasion en Armour. Cible endgame des guides : ~40 Spirit + Life.",
+      "Spell Damage",
+      "Mana Regeneration"
+     ],
      "etapes": [
       {
-       "action": "Transmutation -> garder seulement si Life, Spirit ou % défenses",
-       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
+       "action": "Pars d'une base de gants item level élevé et vise d'abord +1 to Level of all Melee Skills",
+       "pourquoi": "les niveaux de skills montent Cyclone directement ; c'est le mod qui fait la valeur des gants."
       },
       {
-       "action": "Augmentation -> Essence of the Body (Greater : +120-139 Life) pour passer Rare, ou Regal",
-       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
+       "action": "Transmutation -> Augmentation -> Essence/Regal -> Exalted avec Omen of Dextral Exaltation pour les suffixes",
+       "pourquoi": "Dextral force le côté suffix : Attack Speed et resistances vivent là."
       },
       {
-       "action": "Perfect Essence of the Body en finition possible : (8-10)% increased maximum Life sur body armour (remplace un mod aléatoire : protéger les bons avec Omen of Sinistral/Dextral Crystallisation)",
-       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
-      },
-      {
-       "action": "Exalted + omens pour les suffixes de résistance",
-       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
-      },
-      {
-       "action": "Finition : 2 sockets possibles (Artificer's Orb) + Body Rune (+Life), qualité",
-       "pourquoi": "qualité, socket et rune sont des bonus sûrs, sans hasard, une fois les mods réglés."
+       "action": "Arrête dès que +1 Melee, Attack Speed et Life sont là",
+       "pourquoi": "un +2 Melee coûte beaucoup plus cher ; en speed sans jewel, l'argent va mieux dans The Fallen Formation et Bat Idol."
       }
-     ],
-     "mods_cibles": [
-      {
-       "id": "life",
-       "libelle": "+# to maximum Life",
-       "min": 80,
-       "motifs": [
-        "to maximum Life"
-       ],
-       "obligatoire": true,
-       "type": "prefix"
-      },
-      {
-       "id": "spirit",
-       "libelle": "+# to Spirit",
-       "min": 40,
-       "motifs": [
-        "to Spirit"
-       ],
-       "obligatoire": true,
-       "type": "prefix"
-      },
-      {
-       "id": "resist",
-       "libelle": "Résistances (Fire/Cold/Lightning)",
-       "motifs": [
-        "% to (Fire|Cold|Lightning) Resistance"
-       ],
-       "obligatoire": false,
-       "type": "suffix"
-      },
-      {
-       "id": "defences",
-       "libelle": "% increased Armour and Evasion",
-       "motifs": [
-        "% increased Armour",
-        "% increased Evasion"
-       ],
-       "obligatoire": false,
-       "type": "prefix"
-      }
-     ],
-     "mods_a_eviter": [
-      "increased Energy Shield",
-      "increased Mana Regeneration",
-      "Spell Damage"
      ]
     },
     {
      "id": "amulette",
      "slot": "Amulet",
      "priorite": 7,
-     "base": "Stellar/Solar Amulet — late endgame : +2 to Level of all Melee Skills, Life, attributs; anoint Bestial Rage",
-     "etapes": [
-      {
-       "action": "Transmutation -> garder seulement si Life, attributs ou +niveaux",
-       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
-      },
-      {
-       "action": "Augmentation -> Essence of the Body (Greater : +100-119 Life sur amulet) ou Regal",
-       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
-      },
-      {
-       "action": "Exalted + Omen of Dextral Exaltation pour attributs/résistances en suffix",
-       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
-      },
-      {
-       "action": "Desecration (Collarbone au Well of Souls) pour tenter un mod desecrated, Omen of Light pour l'enlever si mauvais",
-       "pourquoi": "ça ajoute un mod spécial caché et tu choisis parmi 3 options ; si c'est mauvais, l'Omen of Light l'enlève sans toucher au reste."
-      },
-      {
-       "action": "Catalyst de qualité selon le type de mod à bonifier (vérifier le tooltip en jeu)",
-       "pourquoi": "la qualité de bijou bonifie les mods du type visé ; à mettre quand l'item est presque fini."
-      }
-     ],
+     "base": "Speed (NO JEWEL) : amulette rare + to Level of Skills, Spirit, Life, % Armour ; anoint Bestial Rage",
      "mods_cibles": [
       {
-       "id": "levels_melee",
-       "libelle": "+2 to Level of all Melee Skills",
+       "id": "levels",
+       "libelle": "+ to Level of all Melee Skills",
        "motifs": [
         "to Level of all Melee Skills"
        ],
@@ -476,29 +391,29 @@
        "min": 2
       },
       {
-       "id": "life",
-       "libelle": "+# to maximum Life",
-       "min": 60,
+       "id": "spirit",
+       "libelle": "+# to Spirit",
        "motifs": [
-        "to maximum Life"
+        "to Spirit"
        ],
        "obligatoire": true,
        "type": "prefix"
       },
       {
-       "id": "attributes",
-       "libelle": "Force/Dextérité/tous attributs",
+       "id": "life",
+       "libelle": "+# to maximum Life",
        "motifs": [
-        "to (Strength|Dexterity|all Attributes)"
+        "to maximum Life"
        ],
        "obligatoire": false,
-       "type": "suffix"
+       "type": "prefix",
+       "min": 60
       },
       {
-       "id": "resist",
-       "libelle": "Résistances",
+       "id": "armour",
+       "libelle": "% increased Armour",
        "motifs": [
-        "% to (Fire|Cold|Lightning|Chaos) Resistance"
+        "% increased Armour"
        ],
        "obligatoire": false,
        "type": "suffix"
@@ -508,40 +423,40 @@
       "Spell Damage",
       "increased Mana Regeneration",
       "to Level of all Spell Skills"
+     ],
+     "etapes": [
+      {
+       "action": "Vise dans cet ordre : +niveaux de skills, puis Spirit, puis Life, puis % Armour",
+       "pourquoi": "les niveaux montent Cyclone, le Spirit fait rentrer Herald of Blood, Berserk et les Banners."
+      },
+      {
+       "action": "Anoint Bestial Rage quand l'amulette est définitive",
+       "pourquoi": "l'anoint est une finition : le mettre sur une amulette temporaire, c'est le payer deux fois."
+      },
+      {
+       "action": "Unleash n'est pas requis sur l'amulette du guide",
+       "pourquoi": "si tu vois Unleash sur une annonce, ce n'est pas un mod à payer plus cher pour ce build."
+      }
      ]
     },
     {
-     "id": "ceinture",
-     "slot": "Belt",
+     "id": "anneau",
+     "slot": "Ring",
      "priorite": 8,
-     "base": "Late endgame : Ryslatha's Coil — le rare Life/resistances sert avant",
-     "etapes": [
-      {
-       "action": "Transmutation -> garder seulement si Life ou résistance",
-       "pourquoi": "c'est l'orb le moins cher pour commencer ; si le premier mod n'est pas bon, on jette la base sans avoir presque rien dépensé."
-      },
-      {
-       "action": "Augmentation -> Essence of the Body (Greater : +120-139 Life sur belt) ou Regal",
-       "pourquoi": "un item Magic peut avoir 2 mods ; le 2e mod gratuit décide si ça vaut la peine de passer Rare."
-      },
-      {
-       "action": "Exalted + Omen of Dextral Exaltation pour les suffixes (résistances, Strength)",
-       "pourquoi": "ça ajoute un mod à un item Rare ; l'omen force le bon côté (prefix ou suffix) pour ne pas gaspiller l'orb du mauvais côté."
-      },
-      {
-       "action": "Chaos + Omen of Whittling seulement si 3+ bons mods et 1 mauvais",
-       "pourquoi": "ça remplace un mod au hasard ; on ne l'utilise que quand presque tout est bon, sinon on risque de perdre un bon mod."
-      },
-      {
-       "action": "Perfect Essence of Insulation possible en finition : (26-30)% of Fire Damage taken Recouped as Life sur belt (remplace un mod aléatoire)",
-       "pourquoi": "l'Essence garantit un mod précis au lieu de laisser le hasard décider comme un Regal."
-      }
-     ],
+     "base": "Speed (NO JEWEL) : deux anneaux rares, beaucoup de resistances, Life, Life Leech sur UN anneau, flat Physical Damage ; rarity seulement si tu veux",
      "mods_cibles": [
+      {
+       "id": "resist",
+       "libelle": "Resistances (beaucoup)",
+       "motifs": [
+        "% to (Fire|Cold|Lightning|Chaos) Resistance"
+       ],
+       "obligatoire": true,
+       "type": "suffix"
+      },
       {
        "id": "life",
        "libelle": "+# to maximum Life",
-       "min": 90,
        "motifs": [
         "to maximum Life"
        ],
@@ -549,28 +464,19 @@
        "type": "prefix"
       },
       {
-       "id": "resist",
-       "libelle": "Résistances (Fire/Cold/Lightning)",
+       "id": "leech",
+       "libelle": "Life Leech (sur un anneau)",
        "motifs": [
-        "% to (Fire|Cold|Lightning) Resistance"
+        "Leech"
        ],
        "obligatoire": true,
        "type": "suffix"
       },
       {
-       "id": "strength",
-       "libelle": "+# to Strength",
+       "id": "flat_phys_atk",
+       "libelle": "Adds # to # Physical Damage to Attacks",
        "motifs": [
-        "to Strength"
-       ],
-       "obligatoire": false,
-       "type": "suffix"
-      },
-      {
-       "id": "armour",
-       "libelle": "+# to Armour",
-       "motifs": [
-        "to Armour"
+        "Physical Damage to Attacks"
        ],
        "obligatoire": false,
        "type": "prefix"
@@ -578,24 +484,32 @@
      ],
      "mods_a_eviter": [
       "increased Mana Regeneration",
-      "increased Energy Shield",
       "Spell Damage"
+     ],
+     "etapes": [
+      {
+       "action": "Anneaux rares pas chers d'abord : resistances et Life avant tout",
+       "pourquoi": "tes uniques speed donnent peu de resistances ; les anneaux bouchent les trous pour arriver à 75%."
+      },
+      {
+       "action": "Life Leech sur un seul anneau",
+       "pourquoi": "un anneau avec leech suffit pour entretenir ta vie en tournant ; le deuxième sert aux resistances et au flat Physical Damage."
+      },
+      {
+       "action": "Flat Physical Damage et rarity en bonus seulement",
+       "pourquoi": "ne paie pas le prix fort pour la rarity tant que le cœur speed n'est pas complet."
+      }
      ]
     }
    ],
    "sources": [
-    "https://poeatlasplanner.com/poe2/builds/fgkorbyn21-cyclone",
-    "https://www.vietrpg.com/en/guides/path-of-exile-2/builds/cyclone-master-at-arms-duelist-build",
-    "https://mobalytics.gg/poe-2/profile/mobauser-hl9ebl/builds/0221d211-5db5-4602-ba58-560d465b8a2d",
-    "https://raiddex.com/en/path-of-exile-2/builds/cyclone-master-at-arms?variant=2",
-    "https://worstguidesever.com/poe2-cyclone-duelist-build/",
-    "https://exilesbase.com/poe2/build/trinity-cyclone-charged-slash-master-at-arms-duelist-B9NqAaj19t"
+    "https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter"
    ]
   }
  ],
  "note": "Schéma : builds -> pièces -> mods cibles -> étapes de craft. Ajouter un build = ajouter une entrée dans builds, même structure.",
- "patch": "1.0.0 (Conquerors of Wraeclast, 11 décembre 2026)",
- "version": "0.3.0",
+ "patch": "1.0.1 (Conquerors of Wraeclast) — variante Speed (NO JEWEL) vérifiée le 1er janvier 2027",
+ "version": "0.4.0",
  "note_debutant": "Chaque étape dit QUOI faire et POURQUOI, en langage simple : l'application doit être utilisable même si on n'a jamais fait de crafting dans PoE2.",
  "cibles_revente": {
   "note": "Cibles de craft POUR REVENTE : items qui ne servent pas au build de Sebastien mais que d'autres joueurs achètent. 28 cibles (pièce + archétype) couvrant les builds les plus joués du patch 1.0 / Conquerors of Wraeclast (ladder poe.ninja fin décembre 2026 : Master at Arms ~23 %, Acolyte of Chayula ~14 %, Infiltrator ~8-9 %, Knight, Deadeye, Gemling, Infernalist ~5-7 % chacun) plus les pièces universelles en demande. Aucun prix en Divine n'est promis : un item peut valoir cher SI les mods visés sortent, et le vrai prix se vérifie sur le site de trade officiel avant de vendre.",
